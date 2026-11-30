@@ -333,21 +333,11 @@
   "id": "nvidia/nemotron-3.5-lightning",
   "nom": "NVIDIA: Nemotron 3.5 Lightning",
   "fournisseur": "nvidia",
-  "entree": 0.05,
+  "entree": 0.07,
   "sortie": 0.2,
   "contexte": 1048576,
   "cree": 1786452751,
-  "evolution": ""
- },
- {
-  "id": "nvidia/nemotron-3.5-content-safety",
-  "nom": "NVIDIA: Nemotron 3.5 Content Safety",
-  "fournisseur": "nvidia",
-  "entree": 0.2,
-  "sortie": 0.2,
-  "contexte": 131072,
-  "cree": 1780581864,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.05 / 0.2 $)"
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -357,6 +347,16 @@
   "sortie": 2.15,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": "prix modifié (avant 0.5 / 2.2 $)"
+  "evolution": ""
+ },
+ {
+  "id": "nvidia/nemotron-3-super-120b-a12b",
+  "nom": "NVIDIA: Nemotron 3 Super",
+  "fournisseur": "nvidia",
+  "entree": 0.075,
+  "sortie": 0.4,
+  "contexte": 262144,
+  "cree": 1773245239,
+  "evolution": "Nouveau"
  }
 ]
