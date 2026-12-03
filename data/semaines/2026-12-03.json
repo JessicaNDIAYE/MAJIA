@@ -1,0 +1,469 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "categorie": "modele",
+   "resume": "Mise à jour de Claude Code (v2.1.335) ajoutant la commande `claude mcp add --web` pour intégrer un serveur MCP distant comme connecteur claude.ai, ainsi que des améliorations de l'interface TUI.",
+   "specificites": [
+    "Support des serveurs MCP distants via l'interface en ligne de commande",
+    "Ajout de l'autocomplétion Tab pour /model, /effort, /mcp, /advisor, /tui et /color",
+    "Fonctionnalité 'click to view' pour afficher les fichiers directement à côté du chat sur les terminaux de 110 colonnes ou plus"
+   ],
+   "pourquoi": "Essentiel pour optimiser vos intégrations MCP et vos flux de travail de développement d'agents LLM en local.",
+   "titre": "Claude Code v2.1.335",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.00550",
+   "categorie": "article",
+   "resume": "Proposition de Native Compressed Attention (NCA), un mécanisme d'attention entraînable avec compression KV non uniforme permettant d'adapter des modèles existants via un entraînement court.",
+   "specificites": [
+    "Contourne les limites de la compression KV sans adaptation (training-free)",
+    "Réduit l'empreinte mémoire du cache KV pour les charges de travail d'agents à contexte long",
+    "Permet de servir un plus grand nombre de requêtes simultanées sur GPU"
+   ],
+   "pourquoi": "Apporte une solution technique concrète pour réduire les goulots d'étranglement de la mémoire GPU lors de l'exécution d'agents LLM à long contexte.",
+   "titre": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+   "url": "https://arxiv.org/abs/2612.00550",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.00339",
+   "categorie": "article",
+   "resume": "Étude sur le routage conjoint des requêtes LLM et l'injection de documents ou fichiers de compétences, soulignant que le choix du modèle et du document sont interdépendants.",
+   "specificites": [
+    "Met en évidence qu'un même document peut aider un LLM et en nuire à un autre",
+    "Constate que les routeurs traditionnels choisissent le modèle avant de voir l'effet du document",
+    "Optimise l'efficacité et l'évolutivité des systèmes agentiques"
+   ],
+   "pourquoi": "Permet d'améliorer l'architecture de vos pipelines RAG en couplant intelligemment le choix du modèle et la sélection des documents.",
+   "titre": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+   "url": "https://arxiv.org/abs/2612.00339",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+   "categorie": "monitoring",
+   "resume": "Sortie de Langfuse v4.92.0 intégrant de nouvelles fonctionnalités d'évaluation, la gestion des groupes SCIM et des garde-fous de mots-clés non-ASCII dans la passerelle AI Gateway.",
+   "specificites": [
+    "Initialisation de modèles de décision (evals) sur les messages de trace avec une seule clé de messages",
+    "Support des garde-fous de mots-clés non-ASCII dans l'AI Gateway",
+    "Ajout des groupes SCIM et de leur interface utilisateur"
+   ],
+   "pourquoi": "Améliore l'observabilité et le monitoring de vos pipelines IA avec des outils de traçage et de garde-fous renforcés.",
+   "titre": "Langfuse v4.92.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+   "source": "Langfuse (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONktwMmJ2TzcySjJOQ0daaE9DS0NsdzVGYU5IOXRydGZzNkVmZ2o5ZkxwREM2ckZKZWNHZHV5YVpVU3pyekFGanpWd3VwRDdjdFROOHc4Uy1WT05EVUVvV050RHpSNHY1eVlxNVN2RVZlOTJ5ZmxmWWpiRldwaHNhWUNRLUdHR0hxN184MVd0OXNIbW5RaXc?oc=5",
+   "categorie": "modele",
+   "resume": "Fireworks AI intègre le modèle DeepSeek V4.1 Flash 1017 en mode ultra-rapide hors de la phase de prévisualisation.",
+   "specificites": [
+    "Modèle optimisé pour l'inférence ultra-rapide",
+    "Fenêtre de contexte de 1 048 576 tokens",
+    "Tarif d'entrée très bas à 0,02 $ et sortie à 0,20 $ par million de tokens"
+   ],
+   "pourquoi": "Offre une alternative extrêmement économique pour le traitement de larges contextes dans vos pipelines RAG et agents.",
+   "titre": "Fireworks AI Takes DeepSeek V4.1 Flash 1017 Ultra-Fast Out of Preview - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONktwMmJ2TzcySjJOQ0daaE9DS0NsdzVGYU5IOXRydGZzNkVmZ2o5ZkxwREM2ckZKZWNHZHV5YVpVU3pyekFGanpWd3VwRDdjdFROOHc4Uy1WT05EVUVvV050RHpSNHY1eVlxNVN2RVZlOTJ5ZmxmWWpiRldwaHNhWUNRLUdHR0hxN184MVd0OXNIbW5RaXc?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.00235",
+   "categorie": "comparatif",
+   "resume": "Audit indépendant évaluant la calibration des probabilités de modèles de décision System-One (Laya) et de LLM ouverts (Qwen3-8B) pour des tâches de triage automatisé.",
+   "specificites": [
+    "Évaluation sur CLINC150, Banking77 et MASSIVE (11 langues, 35 configurations)",
+    "Analyse de la fiabilité des probabilités de retour (calibration)",
+    "Compare les performances de modèles de décision dédiés face aux LLM généralistes"
+   ],
+   "pourquoi": "Permet de choisir rigoureusement un modèle de classification ou de routage pour automatiser le triage dans vos agents.",
+   "titre": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+   "url": "https://arxiv.org/abs/2612.00235",
+   "source": "arXiv cs.LG"
+  },
+  {
+   "id": "https://huggingface.co/blog/allenai/molmoweb2",
+   "categorie": "modele",
+   "resume": "Sortie de MolmoWeb 2 par AllenAI, axé sur l'avancement des agents web visuels ouverts utilisant l'apprentissage par renforcement.",
+   "specificites": [
+    "Modèle multimodal orienté web",
+    "Entraîné par apprentissage par renforcement pour les tâches d'agents visuels",
+    "Approche open-weights pour l'automatisation de navigation"
+   ],
+   "pourquoi": "Permet de concevoir des agents web capables d'interagir visuellement avec des interfaces HTML complexes.",
+   "titre": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face Blog"
+  }
+ ],
+ "tendance": "La journée est marquée par l'optimisation des architectures d'agents à long contexte (compression KV, routage intelligent des documents) et l'essor de modèles ouverts ultra-rapides (DeepSeek, Nvidia Nemotron). En parallèle, l'automatisation du parsing web et de la curation de données textuelles par IA se structure avec des approches génératives natives.",
+ "comparatif": "- **Modèles les moins chers (Entrée < 0,10 $ / Sortie < 0,50 $ / M tokens) :**\n  - DeepSeek: DeepSeek V4.1 Flash 1017 (Entrée : 0,02 $, Sortie : 0,20 $, Contexte : 1 048 576 tokens)\n  - DeepSeek: DeepSeek V4.1 Flash (Entrée : 0,051 $, Sortie : 0,48 $, Contexte : 1 048 576 tokens)\n  - Nvidia: Nemotron 3.5 Lightning (Entrée : 0,05 $, Sortie : 0,16 $, Contexte : 1 048 576 tokens)\n  - Nvidia: Nemotron 3 Super (Entrée : 0,075 $, Sortie : 0,40 $, Contexte : 262 144 tokens)\n  - Meta: Llama 4 Scout (Entrée : 0,10 $, Sortie : 0,30 $, Contexte : 1 310 720 tokens)\n  - Anthropic: Claude Haiku 5.5 (Entrée : 0,10 $, Sortie : 0,50 $, Contexte : 1 000 000 tokens)\n  - Mistral: Mistral Small 4 (Entrée : 0,15 $, Sortie : 0,60 $, Contexte : 262 144 tokens)\n  - Qwen: Qwen3.8 Omni Flash (Entrée : 0,15 $, Sortie : 0,47 $, Contexte : 1 000 000 tokens)\n  - Nvidia: Nemotron 3.5 Super VL (Entrée : 0,15 $, Sortie : 0,47 $, Contexte : 1 048 576 tokens)\n\n- **Meilleur rapport qualité/prix pour les Agents et le RAG (Grand contexte > 1M tokens) :**\n  - Le DeepSeek V4.1 Flash 1017 offre un rapport imbattable à 0,02 $ en entrée et 0,20 $ en sortie pour 1M de tokens, idéal pour les gros volumes.\n  - Le Nvidia Nemotron 3.5 Lightning propose une alternative très économique pour l'inférence à grande échelle (0,05 $ / 0,16 $).\n  - Google Gemini 4 Hydrogen (1,50 $ / 7,50 $) et OpenAI GPT-6.2 Sol (2,00 $ / 10,00 $) se positionnent sur le segment haut de gamme des modèles de raisonnement à grande échelle.\n\n- **Meilleur rapport qualité/prix pour le Scraping et l'Extraction Web :**\n  - Pour les tâches de parsing et d'extraction structurée nécessitant de grands contextes HTML, DeepSeek V4.1 Flash (0,051 $ / 0,48 $) ou Qwen3.8 Omni Flash (0,15 $ / 0,47 $) maximisent la rentabilité sur 1M de tokens.\n  - Pour des tâches complexes exigeant une forte précision visuelle/multimédia, DeepSeek V4 Flash Vision Exp (0,216 $ / 0,647 $) ou Mistral Pixtral Large 2502 (2,00 $ / 6,00 $) s'avèrent pertinents.\n\n- **Changements récents de prix :**\n  - DeepSeek V4.1 Flash a vu son tarif ajusté à 0,051 $ / 0,48 $ (contre 0,051 / 0,567 $ auparavant).\n  - DeepSeek V4 Pro 0813 a vu son tarif d'entrée modifié à 0,248 $ (contre 0,111 $ avant), tandis que la sortie reste fixée à 4,40 $ (contre 4,30 $).\n  - Nvidia Nemotron 3.5 Lightning a baissé à 0,05 $ / 0,16 $ (contre 0,07 / 0,20 $).",
+ "date": "2026-12-03",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "nom": "Anthropic: Claude Haiku 5.5",
+   "fournisseur": "anthropic",
+   "entree": 0.1,
+   "sortie": 0.5,
+   "contexte": 1000000,
+   "cree": 1791397883,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.5",
+   "nom": "Anthropic: Claude Sonnet 5.5",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1790618686,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-opus-5.5",
+   "nom": "Anthropic: Claude Opus 5.5",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1790094732,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "nom": "OpenAI: GPT-6.2 Sol",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938371,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-omni-1.2-flash",
+   "nom": "Google: Gemini Omni 1.2 Flash",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 9.0,
+   "contexte": 131072,
+   "cree": 1793898961,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.02,
+   "sortie": 0.2,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.051,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": "prix modifié (avant 0.051 / 0.567 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
+   "fournisseur": "deepseek",
+   "entree": 0.248,
+   "sortie": 4.4,
+   "contexte": 1048576,
+   "cree": 1786549364,
+   "evolution": "prix modifié (avant 0.111 / 4.3 $)"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-0902",
+   "nom": "Qwen: Qwen3.8 Max (0902)",
+   "fournisseur": "qwen",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 1000000,
+   "cree": 1788469704,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.05,
+   "sortie": 0.16,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.07 / 0.2 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.5,
+   "sortie": 2.15,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
