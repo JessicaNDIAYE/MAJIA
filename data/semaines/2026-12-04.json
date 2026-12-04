@@ -1,0 +1,539 @@
+{
+ "selection": [
+  {
+   "id": "https://arxiv.org/abs/2612.04590",
+   "categorie": "article",
+   "resume": "Cet article analyse la traçabilité et l'auditabilité des appels d'outils au sein du Model Context Protocol (MCP) face au partage et à la mise en cache de requêtes. Les auteurs distinguent formellement la requête initiale, l'exécution réelle et la livraison du résultat pour identifier les failles des systèmes de traçabilité actuels.",
+   "specificites": [
+    "Met en évidence le manque de granularité des traces MCP natives lors de lectures partagées ou réutilisées en cache",
+    "Définit une séparation stricte entre l'émetteur du besoin, le worker qui exécute l'appel système et les consommateurs du cache",
+    "Propose un protocole de vérification croisant appels d'outils, descripteurs de fichiers et écritures/lectures de cache"
+   ],
+   "pourquoi": "Essentiel pour auditer rigoureusement les pipelines MCP et éviter les incohérences d'état dues au caching dans les agents de production.",
+   "titre": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+   "url": "https://arxiv.org/abs/2612.04590",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.04470",
+   "categorie": "article",
+   "resume": "L'article présente TagOut, une méthode d'exécution sans réentraînement pour restreindre dynamiquement l'accès aux outils des agents LLM. Elle supprime les définitions des outils interdits du contexte tout en injectant une redirection explicite pour éviter les refus abusifs ou les fausses promesses d'exécution.",
+   "specificites": [
+    "Méthode training-free maintenant une liste unique d'outils autorisés à chaud",
+    "Supprime le prompt bloquant qui induit un sur-refus (over-refusal) ou des hallucinations de réalisation d'actions",
+    "Compatible avec les sessions restreintes (modes lecture seule, sessions sans mémoire persistante)"
+   ],
+   "pourquoi": "Permet de basculer dynamiquement le catalogue d'outils de vos agents (ex. mode lecture seule) sans dégrader le raisonnement du LLM.",
+   "titre": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+   "url": "https://arxiv.org/abs/2612.04470",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.04571",
+   "categorie": "article",
+   "resume": "Ce papier introduit TURF (Trajectory Uncertainty via Risk Fusion), une méthode sans entraînement quantifiant l'incertitude et le risque d'échec des agents utilisant des outils. La technique combine la dispersion des états d'exécution observables et le désaccord sémantique des réponses générées sur plusieurs rollouts.",
+   "specificites": [
+    "Détecte les faux succès où l'agent prétend avoir réussi malgré une commande shell ou requête SQL défaillante",
+    "Approche sans fine-tuning basée sur la fusion de la variance d'état et de la divergence sémantique",
+    "Supporte deux politiques d'échantillonnage pour s'adapter aux contraintes de budget de calcul"
+   ],
+   "pourquoi": "Idéal pour implémenter une métrique d'observabilité fiable sur vos agents de text-to-SQL et d'automatisation système.",
+   "titre": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+   "url": "https://arxiv.org/abs/2612.04571",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "categorie": "modele",
+   "resume": "Google déploie en préversion la possibilité de modifier les instructions système et les outils disponibles au cours d'une même session de conversation dans l'API Gemini. Cette flexibilité évite de devoir réinitialiser le contexte ou relancer une session complète pour faire évoluer le rôle du modèle.",
+   "specificites": [
+    "Mise à jour dynamique à chaud des instructions système en plein fil de discussion",
+    "Altération de la liste des schémas d'outils (tool calling) sans rupture de session",
+    "Réduction des coûts de contexte en évitant la duplication de prompts pour des agents à étapes séquentielles"
+   ],
+   "pourquoi": "Permet de construire des agents multi-étapes réutilisant le même cache de contexte tout en restreignant les outils selon la phase du workflow.",
+   "titre": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI Blog"
+  },
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "categorie": "modele",
+   "resume": "La version v2.1.336 de Claude Code intègre le support d'URL de base personnalisées pour plusieurs fournisseurs cloud en entreprise. Elle améliore également la gestion des hooks et l'authentification par fournisseur d'identité via un proxy Amazon Bedrock.",
+   "specificites": [
+    "Support des base URLs pour Bedrock, Mantle, Google Cloud Agent Platform et Microsoft Foundry",
+    "Authentification IdP via commande `/login` avec callback configuré en console d'administration",
+    "Gestion unifiée des hooks et ligne de statut depuis l'Enterprise Admin Console"
+   ],
+   "pourquoi": "Facilite le déploiement d'agents de code Claude sur vos infrastructures cloud privées (Bedrock/GCP) avec routage réseau maîtrisé.",
+   "titre": "Claude Code v2.1.336",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+   "categorie": "comparatif",
+   "resume": "Un banc d'essai évaluant 9 modèles de frontière sur des tâches réelles de débogage logiciel montre que Gemini 4 Neon arrive en tête, tandis qu'Amazon Ergo affiche un coût par tâche 6,5 fois inférieur à Qwen. L'étude souligne qu'un même piège d'implémentation a mis en échec l'ensemble des modèles testés.",
+   "specificites": [
+    "Gemini 4 Neon en tête sur la précision globale en débogage de code complexe",
+    "Amazon Ergo surpasse le rapport efficacité/coût en étant 6,5x moins cher que les modèles Qwen équivalents",
+    "Mise en évidence d'une limitation collective sur un cas particulier de piège logique"
+   ],
+   "pourquoi": "Donne un repère chiffré pour arbitrer entre précision pure (Gemini 4 Neon) et coût d'exécution en masse pour les pipelines d'analyse de code.",
+   "titre": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhNkdqcEtMTjFTdHdlRXBSQmtpUS1QTGkyMG1WZHR4b2JSTkF3NnhmTUZJM2xYTUhoalJ4ZXdUOWtTSDN2ZlZ3cUdFc0NJaGluTVRPVzB1UDNPMlNsemNLN0ZiMHBrazluZWpsdmhkSWVQS3NGZFZSR05kb1BXblk?oc=5",
+   "categorie": "comparatif",
+   "resume": "Artificial Analysis lance Tokedex, une passerelle de routage open-source conçue pour diriger les requêtes vers les LLM et fournisseurs d'inférence optimaux selon des métriques de benchmarks. Le routeur vise à réduire les coûts et la latence tout en conservant le contrôle des données.",
+   "specificites": [
+    "Routage dynamique basé sur les données de performance et de coûts réelles d'Artificial Analysis",
+    "Passerelle open-source assurant la non-divulgation des données applicatives à un tiers",
+    "Gestion unifiée des tokens et des fallbacks entre fournisseurs d'inférence"
+   ],
+   "pourquoi": "Outil directement intégrable pour optimiser vos coûts d'appels LLM et sécuriser la redondance des providers en production.",
+   "titre": "Artificial Analysis launches Tokedex, an open-source router for AI model requests - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhNkdqcEtMTjFTdHdlRXBSQmtpUS1QTGkyMG1WZHR4b2JSTkF3NnhmTUZJM2xYTUhoalJ4ZXdUOWtTSDN2ZlZ3cUdFc0NJaGluTVRPVzB1UDNPMlNsemNLN0ZiMHBrazluZWpsdmhkSWVQS3NGZFZSR05kb1BXblk?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.05157",
+   "categorie": "parsing",
+   "resume": "Cette recherche mesure le délai nécessaire aux crawlers d'IA pour indexer les nouvelles pages web par rapport à Googlebot, via une analyse de Kaplan-Meier sur 2 677 sites clients de Prerender. L'étude compare 8 crawlers d'IA et 2 moteurs de recherche traditionnels sur un même ensemble d'URLs.",
+   "specificites": [
+    "Mesure empirique du 'time to first fetch' appariée avec smartphone Googlebot",
+    "Couverture de 8 crawlers IA majeurs sur plus de 2 600 domaines réels",
+    "Met en lumière les disparités d'exploration entre bots d'indexation continue et bots de requêtage utilisateur ponctuel"
+   ],
+   "pourquoi": "Fournit des données quantitatives sur la fraîcheur des données collectées par les moteurs IA pour caler les fréquences de scraping.",
+   "titre": "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
+   "url": "https://arxiv.org/abs/2612.05157",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.892",
+   "categorie": "parsing",
+   "resume": "Firecrawl publie la version d'image API v2.11.892, consolidant son moteur de scraping et de conversion HTML vers Markdown destiné aux LLM. Cette mise à jour fait suite immédiate à la version v2.11.891 pour stabiliser le service.",
+   "specificites": [
+    "Publication de l'image de conteneur API v2.11.892",
+    "Maintien de la compatibilité avec l'extraction de pages dynamiques et le nettoyage de structures HTML",
+    "Déploiement sous forme d'image prête pour l'auto-hébergement"
+   ],
+   "pourquoi": "Permet de maintenir à jour l'infrastructure locale de crawling/parsing HTML pour vos pipelines RAG sans dépendance cloud.",
+   "titre": "Firecrawl v2.11.892",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.892",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+   "categorie": "monitoring",
+   "resume": "Langfuse v4.93.0 apporte des optimisations de performances d'interrogation et des corrections sur son moteur de requêtes AST. La mise à jour accélère notamment les vérifications d'existence d'observations par identifiant et corrige la liaison des filtres.",
+   "specificites": [
+    "Ajout d'une lecture légère d'identité par ID pour les vérifications d'existence d'observations",
+    "Correction dans l'AST de requêtes pour lier les valeurs composites Map sous forme de placeholders séparés",
+    "Compilation revue des unités facturables (billable units) et des clauses GROUP BY"
+   ],
+   "pourquoi": "Améliore la vitesse et la fiabilité des dashboards de traçabilité pour le suivi des coûts et des spans sur vos pipelines agents.",
+   "titre": "Langfuse v4.93.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+   "source": "Langfuse (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.04832",
+   "categorie": "robotique",
+   "resume": "L'article présente 0-Flow (Zero-step Flow policy), une architecture pour la manipulation robotique réduisant le coût d'inférence des politiques génératives. La méthode calcule le vecteur de flux une seule fois et le réutilise sur plusieurs blocs d'actions temporels cohérents.",
+   "specificites": [
+    "Évite le recalcul répété de l'encodage visuel et de la prédiction de flux à chaque requête",
+    "Exploite la cohérence temporelle des déplacements latents lors des mouvements continus",
+    "Réduit drastiquement l'empreinte de calcul sur du matériel embarqué contraint"
+   ],
+   "pourquoi": "Démontre une approche algorithmique transposable d'optimisation du cache d'inférence pour les modèles décisionnels contraints en latence.",
+   "titre": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.04832",
+   "source": "arXiv cs.RO"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "categorie": "pratique",
+   "resume": "Simon Willison détaille les fonctionnalités de création et modification de schémas de données introduites dans Datasette 1.0a47. La version permet de gérer l'intégrité référentielle, les relations plusieurs-à-plusieurs et la désignation explicite d'une colonne de libellé.",
+   "specificites": [
+    "Attribution de la 'label column' permettant d'identifier automatiquement les entités étrangères dans les tables liées",
+    "Création et modification de tables/clés étrangères à la volée via l'interface et le CLI `uvx --pre datasette`",
+    "Simplification de la formalisation de bases SQLite pour des prototypes rapides"
+   ],
+   "pourquoi": "Utile pour structurer et étiqueter proprement les bases SQLite servant de cibles d'évaluation ou de benchmarks en text-to-SQL.",
+   "titre": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison"
+  }
+ ],
+ "tendance": "L'écosystème met l'accent sur la fiabilisation opérationnelle des agents LLM : contrôle à chaud des outils (TagOut, API Gemini), audit strict des flux de cache MCP et quantification de l'incertitude des exécutions (TURF). Parallèlement, l'outillage open-source pour le routage de modèles (Tokedex) et le monitoring (Langfuse) gagne en maturité pour endiguer les coûts de serving.",
+ "comparatif": "### Analyse comparative des coûts LLM (prix par million de tokens)\n\n* **Scraping web et extraction d'entités volumineuse (HTML to Markdown/JSON) :**\n  * `deepseek/deepseek-v4.1-flash-1017` est le modèle le plus économique du panel à **0,02 $ en entrée / 0,20 $ en sortie** avec une fenêtre de contexte de **1 048 576 tokens**, parfait pour absorber de larges dumps HTML.\n  * `nvidia/nemotron-3.5-lightning` offre une sortie encore plus basse à **0,16 $ / M tokens** (entrée à **0,06 $**, contexte de 262 144 tokens), idéal pour les résumés d'extraction concis.\n\n* **Pipelines RAG et routage d'agents :**\n  * Pour du filtrage et de la reformulation, `meta-llama/llama-4-scout` propose un ratio attractif de **0,10 $ / 0,30 $** avec un contexte très large de **1 310 720 tokens**.\n  * `anthropic/claude-haiku-5.5` s'établit à **0,10 $ en entrée et 0,50 $ en sortie** (1M de contexte), ce qui en fait un candidat de choix pour les classifieurs d'intention et la validation de retrieved chunks.\n\n* **Agents complexes, Raisonnement et Text-to-SQL :**\n  * `mistralai/mistral-large-4-0` se distingue sur le segment supérieur avec **0,70 $ en entrée et 2,10 $ en sortie** (1 048 576 tokens de contexte), soit un coût 2,8x inférieur à `openai/gpt-6.2-sol` (**2,00 $ / 10,00 $**) et `anthropic/claude-sonnet-5.5` (**2,00 $ / 10,00 $**).\n  * `qwen/qwen4-max` se positionne à **1,425 $ / 4,275 $** (1M de contexte), nettement moins cher que les modèles de frontière premium comme `google/gemini-4-carbon` (**4,00 $ / 20,00 $**) ou `openai/gpt-6.2-astra` (**8,00 $ / 40,00 $**).\n\n* **Évolutions récentes de prix constatées :**\n  * `deepseek/deepseek-v4-pro-0813` subit une hausse de prix en entrée, passant de 0,248 $ à **0,295 $** (sortie maintenue à **4,40 $**).\n  * `nvidia/nemotron-3.5-lightning` voit son prix d'entrée légèrement ajusté à la hausse, passant de 0,05 $ à **0,06 $** (sortie maintenue à **0,16 $**).",
+ "date": "2026-12-04",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "nom": "Anthropic: Claude Haiku 5.5",
+   "fournisseur": "anthropic",
+   "entree": 0.1,
+   "sortie": 0.5,
+   "contexte": 1000000,
+   "cree": 1791397883,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.5",
+   "nom": "Anthropic: Claude Sonnet 5.5",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1790618686,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-opus-5.5",
+   "nom": "Anthropic: Claude Opus 5.5",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1790094732,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "nom": "OpenAI: GPT-6.2 Sol",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938371,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-omni-1.2-flash",
+   "nom": "Google: Gemini Omni 1.2 Flash",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 9.0,
+   "contexte": 131072,
+   "cree": 1793898961,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.02,
+   "sortie": 0.2,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.051,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
+   "fournisseur": "deepseek",
+   "entree": 0.295,
+   "sortie": 4.4,
+   "contexte": 1048576,
+   "cree": 1786549364,
+   "evolution": "prix modifié (avant 0.248 / 4.4 $)"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-0902",
+   "nom": "Qwen: Qwen3.8 Max (0902)",
+   "fournisseur": "qwen",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 1000000,
+   "cree": 1788469704,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.06,
+   "sortie": 0.16,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.05 / 0.16 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.5,
+   "sortie": 2.15,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
