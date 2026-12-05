@@ -10,34 +10,34 @@
   "evolution": ""
  },
  {
-  "id": "anthropic/claude-haiku-5.5",
-  "nom": "Anthropic: Claude Haiku 5.5",
+  "id": "anthropic/claude-mythos-5.2",
+  "nom": "Anthropic: Claude Mythos 5.2",
   "fournisseur": "anthropic",
-  "entree": 0.1,
-  "sortie": 0.5,
+  "entree": 8.0,
+  "sortie": 40.0,
   "contexte": 1000000,
-  "cree": 1791397883,
-  "evolution": ""
+  "cree": 1794189415,
+  "evolution": "Nouveau"
  },
  {
-  "id": "anthropic/claude-sonnet-5.5",
-  "nom": "Anthropic: Claude Sonnet 5.5",
+  "id": "anthropic/claude-mythos-5",
+  "nom": "Anthropic: Claude Mythos 5",
   "fournisseur": "anthropic",
-  "entree": 2.0,
-  "sortie": 10.0,
+  "entree": 10.0,
+  "sortie": 50.0,
   "contexte": 1000000,
-  "cree": 1790618686,
-  "evolution": ""
+  "cree": 1793287254,
+  "evolution": "Nouveau"
  },
  {
-  "id": "anthropic/claude-opus-5.5",
-  "nom": "Anthropic: Claude Opus 5.5",
+  "id": "anthropic/claude-mythos-5.1",
+  "nom": "Anthropic: Claude Mythos 5.1",
   "fournisseur": "anthropic",
-  "entree": 4.0,
-  "sortie": 20.0,
+  "entree": 10.0,
+  "sortie": 50.0,
   "contexte": 1000000,
-  "cree": 1790094732,
-  "evolution": ""
+  "cree": 1793287252,
+  "evolution": "Nouveau"
  },
  {
   "id": "openai/gpt-6.2-astra-pro",
@@ -213,11 +213,11 @@
   "id": "deepseek/deepseek-v4.1-flash",
   "nom": "DeepSeek: DeepSeek V4.1 Flash",
   "fournisseur": "deepseek",
-  "entree": 0.051,
+  "entree": 0.05,
   "sortie": 0.48,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.051 / 0.48 $)"
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -233,11 +233,21 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
   "fournisseur": "deepseek",
-  "entree": 0.295,
+  "entree": 0.131,
   "sortie": 4.4,
   "contexte": 1048576,
   "cree": 1786549364,
-  "evolution": "prix modifié (avant 0.248 / 4.4 $)"
+  "evolution": "prix modifié (avant 0.295 / 4.4 $)"
+ },
+ {
+  "id": "qwen/qwen4-35b-a3b",
+  "nom": "Qwen: Qwen4 35B A3B",
+  "fournisseur": "qwen",
+  "entree": 0.06,
+  "sortie": 0.36,
+  "contexte": 1048576,
+  "cree": 1796350868,
+  "evolution": "Nouveau"
  },
  {
   "id": "qwen/qwen4-max",
@@ -267,16 +277,6 @@
   "sortie": 0.47,
   "contexte": 1000000,
   "cree": 1789959954,
-  "evolution": ""
- },
- {
-  "id": "qwen/qwen3.8-max-0902",
-  "nom": "Qwen: Qwen3.8 Max (0902)",
-  "fournisseur": "qwen",
-  "entree": 2.0,
-  "sortie": 6.0,
-  "contexte": 1000000,
-  "cree": 1788469704,
   "evolution": ""
  },
  {
@@ -337,7 +337,7 @@
   "sortie": 0.16,
   "contexte": 262144,
   "cree": 1786452751,
-  "evolution": "prix modifié (avant 0.05 / 0.16 $)"
+  "evolution": ""
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
