@@ -17,7 +17,7 @@
   "sortie": 40.0,
   "contexte": 1000000,
   "cree": 1794189415,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "anthropic/claude-mythos-5",
@@ -27,7 +27,7 @@
   "sortie": 50.0,
   "contexte": 1000000,
   "cree": 1793287254,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "anthropic/claude-mythos-5.1",
@@ -37,7 +37,7 @@
   "sortie": 50.0,
   "contexte": 1000000,
   "cree": 1793287252,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "openai/gpt-6.2-astra-pro",
@@ -217,7 +217,7 @@
   "sortie": 0.48,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": "prix modifié (avant 0.051 / 0.48 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -237,7 +237,7 @@
   "sortie": 4.4,
   "contexte": 1048576,
   "cree": 1786549364,
-  "evolution": "prix modifié (avant 0.295 / 4.4 $)"
+  "evolution": ""
  },
  {
   "id": "qwen/qwen4-35b-a3b",
@@ -247,7 +247,7 @@
   "sortie": 0.36,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "qwen/qwen4-max",

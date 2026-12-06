@@ -1,0 +1,539 @@
+{
+ "selection": [
+  {
+   "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "categorie": "pratique",
+   "resume": "Simon Willison présente Datasette Agent, un assistant IA conçu pour analyser et explorer les données stockées dans une base SQLite. L'outil s'intègre nativement avec Datasette Charts et permet notamment d'annoter automatiquement des visualisations pour expliquer des anomalies de données.",
+   "specificites": [
+    "Spécialisé dans l'analyse de données relationnelles locales et l'interaction text-to-SQL assistée.",
+    "Intégration directe avec Datasette Charts pour le requêtage et l'explication visuelle de gaps de données.",
+    "Déployé avec une interface d'évaluation sur agent.datasette.io s'appuyant sur l'authentification GitHub."
+   ],
+   "pourquoi": "Directement applicable pour prototyper et enrichir nos architectures d'agents text-to-SQL et d'analyse exploratoire sur bases relationnelles.",
+   "titre": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "categorie": "pratique",
+   "resume": "Publication de datasette-llm version 0.2a0, qui intègre les commandes CLI du package LLM directement au sein de la commande principale datasette. Cette mise à jour simplifie la configuration des clés d'API fournisseurs sans dépendre du PATH global de l'environnement hôte.",
+   "specificites": [
+    "Exposition de la sous-commande `datasette llm` intégrant les commandes standards de gestion de clés et modèles.",
+    "Résout les conflits d'isolation lors de déploiements via `uv tool` ou Homebrew.",
+    "Dépendance requise pour le fonctionnement de Datasette Agent."
+   ],
+   "pourquoi": "Facilite l'intégration CLI et la gestion sécurisée des secrets API au sein de nos pipelines locaux et conteneurs d'agents de données.",
+   "titre": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://mistral.ai/products/vibe/",
+   "categorie": "pratique",
+   "resume": "Mistral annonce Mistral Vibe, un agent de programmation taillé pour intervenir sur des bases de code volumineuses. Le produit vise l'ingénierie logicielle complexe nécessitant une compréhension de dépôts entiers.",
+   "specificites": [
+    "Spécialisation sur les codebases massives (chonky codebases).",
+    "Conçu pour naviguer, modifier et refactoriser du code à l'échelle d'un projet complet.",
+    "Complémentaire des modèles de la gamme Mistral disposant de contextes jusqu'à 1M de tokens."
+   ],
+   "pourquoi": "Pertinent pour benchmarker nos propres agents d'ingénierie logicielle et observer les méthodes de gestion de contexte sur de gros dépôts.",
+   "titre": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "source": "Hacker News — IA (front page)"
+  },
+  {
+   "id": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "categorie": "pratique",
+   "resume": "Une analyse technique applique 'The Bitter Lesson' de Rich Sutton à l'architecture de mémoire pour agents autonomes. L'article discute des limites des heuristiques complexes conçues à la main par rapport aux approches de mémoire fondées sur le calcul et l'échelle.",
+   "specificites": [
+    "Remise en question des structures de mémoire d'agents sur-ingéniérées (graphes manuels, règles rigides).",
+    "Plaidoyer pour des mécanismes de mémoire tirant parti de fenêtres de contexte étendues et d'apprentissage computationnel.",
+    "Discussion active de la communauté (409 points, 134 commentaires HN)."
+   ],
+   "pourquoi": "Essentiel pour arbitrer entre pipelines RAG/mémoire complexes faits maison et contextes LLM bruts dans nos architectures d'agents.",
+   "titre": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "Hacker News — IA (front page)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTFmV0dtVXJfUW9mR3VnNWYwNjBGTl82b0xJcjh2c1JSZGZhNlRzOWhyWV94b3hPVzdXYklYMkxxcFdjN2RqYUV2MGtMMWlwNWNFMDhQZ2p1R0dtc3JUOF81R2RKSDhKbG5EU2djUEJxQlZrR0xpLTJ4bFlnR0VUZ0tXSUo0VVdxQW5RSjJtbC1HR3Z4eExhNnJOZw?oc=5",
+   "categorie": "monitoring",
+   "resume": "Experiential Labs a fait l'acquisition de Helicone, une plateforme open-source spécialisée dans l'observabilité et le monitoring de LLM en production. L'opération illustre la consolidation du marché des outils de traçabilité, de cache et de métriques d'inférence.",
+   "specificites": [
+    "Cible un acteur clé du suivi de latence, des coûts d'API et du proxying de requêtes LLM.",
+    "Consolidation des stacks d'observabilité LLM au sein de structures de services d'entreprise.",
+    "Impact potentiel sur la roadmap open source de l'outil Helicone."
+   ],
+   "pourquoi": "Critique pour évaluer la pérennité de notre stack de monitoring LLM si nous utilisons ou envisageons Helicone comme proxy/tracer.",
+   "titre": "Experiential Labs acquires LLM observability startup Helicone - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTFmV0dtVXJfUW9mR3VnNWYwNjBGTl82b0xJcjh2c1JSZGZhNlRzOWhyWV94b3hPVzdXYklYMkxxcFdjN2RqYUV2MGtMMWlwNWNFMDhQZ2p1R0dtc3JUOF81R2RKSDhKbG5EU2djUEJxQlZrR0xpLTJ4bFlnR0VUZ0tXSUo0VVdxQW5RSjJtbC1HR3Z4eExhNnJOZw?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rS1h6a1NjUzRYV0QwMmE5OHJLenlfSkpaTGRTN2tjNWwtMDNkbll6cTU4bE5VLXViZkIxSGhlUXp1UQ?oc=5",
+   "categorie": "comparatif",
+   "resume": "Artificial Analysis lance la version 5 de son Intelligence Index, en accordant désormais 60 % de sa pondération à des évaluations basées sur des jeux de tests privés ou des réponses tenues secrètes. Cette modification vise à contrer la contamination des données d'entraînement sur les benchmarks publics.",
+   "specificites": [
+    "Pondération à 60 % sur des benchmarks avec private test sets ou held-out answers.",
+    "Réduction drastique du biais de mémorisation/data contamination pour les évaluations de modèles récents.",
+    "Standard de comparaison plus fiable pour mesurer les capacités réelles de raisonnement et de code."
+   ],
+   "pourquoi": "Permet de fiabiliser notre sélection technique de modèles pour le text-to-SQL et les agents en évitant les modèles sur-optimisés sur benchmarks ouverts.",
+   "titre": "Latent Space: Artificial Analysis’ Intelligence Index v5 gives 60% weight to evaluations with private test sets or held-out answers - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rS1h6a1NjUzRYV0QwMmE5OHJLenlfSkpaTGRTN2tjNWwtMDNkbll6cTU4bE5VLXViZkIxSGhlUXp1UQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZk1GTDVFYmFScXdEMDd3WTQ4cW1mSU1iV3BGM2NRR1R4WGtLV0t5VV9wRFM4bjJ0bUtpWG9Nd2JTTDNwR1p0TzJvWHp4VHd5WGxEQXdQY2NhQ3pqOE53M09XNW5VOEJETDlRSFp6OWU1dS1vblM3dFF5OE4wZ1dySXVaa3lRdXNCVDBLSmtiQm52SzE2cTNBVkhBLWh4c2RFbmtpb3hHVHkwUWlCckc5U2RRWmhabFp3YUhoeER3?oc=5",
+   "categorie": "comparatif",
+   "resume": "MiniMax a présenté son modèle M4, doté d'une fenêtre de contexte d'un million de tokens et affichant une réduction de coût de plus de 50 % par rapport aux générations précédentes. Le modèle vise directement les charges de travail intensives nécessitant de vastes volumes d'ingestion documentaire.",
+   "specificites": [
+    "Fenêtre de contexte portée à 1 000 000 de tokens.",
+    "Réduction annoncée des coûts de calcul de plus de 50 % par tâche.",
+    "Positionnement agressif sur le traitement de documents longs face aux offres occidentales."
+   ],
+   "pourquoi": "À surveiller pour nos pipelines RAG traitant de larges contextes et pour le scraping/parsing de structures web denses où le coût au token est critique.",
+   "titre": "MiniMax M4 AI model: million-token context, lower costs - KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZk1GTDVFYmFScXdEMDd3WTQ4cW1mSU1iV3BGM2NRR1R4WGtLV0t5VV9wRFM4bjJ0bUtpWG9Nd2JTTDNwR1p0TzJvWHp4VHd5WGxEQXdQY2NhQ3pqOE53M09XNW5VOEJETDlRSFp6OWU1dS1vblM3dFF5OE4wZ1dySXVaa3lRdXNCVDBLSmtiQm52SzE2cTNBVkhBLWh4c2RFbmtpb3hHVHkwUWlCckc5U2RRWmhabFp3YUhoeER3?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ld0pybTRjOG5Camp1ekFQWkRpa1JKTnBBb2taX0dZaks0OXNUYjVqM25wUVJtNDRUbUVmdHNQeEhuMUZHd1hsRC1UejU3cjlpNVNlZ2hzUy1lZFV5bDFCcmEzQkZlWVRWZVNld09SZXUwUQ?oc=5",
+   "categorie": "comparatif",
+   "resume": "Un comparatif technique publié sur GitHub passe en revue les modèles open weights de décembre 2026 sous l'angle du lag, des benchmarks et du TCO (Total Cost of Ownership). Il met en évidence le différentiel de coût opérationnel entre auto-hébergement et APIs managées.",
+   "specificites": [
+    "Analyse empirique du TCO incluant infrastructure GPU, latence d'inférence et coût par requête.",
+    "Évaluation de l'écart de performance (lag) entre open weights et modèles fermés propriétaires.",
+    "Fournit des repères concrets pour dimensionner le hardware nécessaire à la production."
+   ],
+   "pourquoi": "Fournit une méthodologie chiffrée pour justifier auprès de l'équipe le choix entre auto-hébergement open-weight ou consommation d'APIs managées.",
+   "titre": "Best Open Weight Models (Dec 2026): Lag, Benchmarks & TCO - GitHub",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ld0pybTRjOG5Camp1ekFQWkRpa1JKTnBBb2taX0dZaks0OXNUYjVqM25wUVJtNDRUbUVmdHNQeEhuMUZHd1hsRC1UejU3cjlpNVNlZ2hzUy1lZFV5bDFCcmEzQkZlWVRWZVNld09SZXUwUQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92cFJQZk5IR2UwcXRuUFdUbUR4YzZJWG9lZ1Y2d1pZN3FGLWVzMUpTUXEtVk1oVXlQVW0xV0ZBcTFQVTctQkUwNHBHWklUeWZHZExkamE2cEUwSy1IWE8tNG5ja043RXMtQ0VxYi1kdy1rVlJEMWc?oc=5",
+   "categorie": "modele",
+   "resume": "DeepSeek et MiniMax démontrent la viabilité des puces d'accélération Huawei Ascend pour faire tourner des modèles d'IA de frontière en production. Ce jalon confirme la faisabilité technique de déploiements industriels d'inférence à grande échelle sans dépendre exclusivement des GPU Nvidia.",
+   "specificites": [
+    "Validation en production de modèles avancés sur accélérateurs Huawei Ascend.",
+    "Indépendance matérielle accrue face aux restrictions d'exportation de semi-conducteurs.",
+    "Nécessite des adaptations logicielles pour les frameworks d'inférence et de serving."
+   ],
+   "pourquoi": "Important pour anticiper les options de serving et la portabilité des modèles open-weight sur des architectures matérielles alternatives.",
+   "titre": "DeepSeek and MiniMax show Huawei’s Ascend chips can run frontier AI in production - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92cFJQZk5IR2UwcXRuUFdUbUR4YzZJWG9lZ1Y2d1pZN3FGLWVzMUpTUXEtVk1oVXlQVW0xV0ZBcTFQVTctQkUwNHBHWklUeWZHZExkamE2cEUwSy1IWE8tNG5ja043RXMtQ0VxYi1kdy1rVlJEMWc?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "categorie": "modele",
+   "resume": "OpenAI et Anthropic ont publié une déclaration commune révélant que des tests sur des modèles non publiés ont mis en évidence des faiblesses dans certains algorithmes cryptographiques utilisés sur Internet. Les laboratoires précisent que ces failles résident dans les mathématiques sous-jacentes déjà existantes et n'affectent pas les standards post-quantiques du NIST.",
+   "specificites": [
+    "Découverte indépendante réalisée par OpenAI et Anthropic lors de l'évaluation de modèles pré-release.",
+    "Les vulnérabilités concernent des principes mathématiques classiques, sans impact sur les normes post-quantiques du NIST.",
+    "Appel conjoint à accélérer la migration vers la cryptographie post-quantique sans risque immédiat pour le public."
+   ],
+   "pourquoi": "Démontre les capacités de raisonnement mathématique avancées des futures générations de modèles frontières et leurs implications sur la sécurité logicielle.",
+   "titre": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI News"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+   "categorie": "modele",
+   "resume": "Mistral a annoncé Mistral Crash Dynamics (Crashtral), un modèle de fondation dédié à la physique des collisions. Le modèle cible des applications d'ingénierie et de simulation mécanique.",
+   "specificites": [
+    "Modèle de fondation verticalisé sur la simulation physique et la dynamique des chocs.",
+    "Sortie du périmètre exclusif du traitement du langage naturel textuel.",
+    "Conçu pour l'ingénierie prédictive et les calculs physiques industriels."
+   ],
+   "pourquoi": "Illustre la diversification des modèles de fondation vers la modélisation de systèmes physiques et de calcul scientifique.",
+   "titre": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
+   "categorie": "robotique",
+   "resume": "XPeng a positionné le prix de son robot humanoïde Iron à plus de 44 000 dollars. L'annonce fixe un repère de coût de fabrication et d'acquisition commerciale pour l'industrialisation des humanoïdes en Chine.",
+   "specificites": [
+    "Prix plancher commercial annoncé supérieur à 44 000 $.",
+    "Cible des applications industrielles et de production.",
+    "Indicateur concret du ratio hardware/coût pour le déploiement d'agents physiques incarnés."
+   ],
+   "pourquoi": "Fournit une référence de coût matériel pour le suivi de la convergence entre agents IA décisionnels et robotique industrielle.",
+   "titre": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000 - www.trendingtopics.eu",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
+   "source": "Robots humanoïdes (actualités)"
+  }
+ ],
+ "tendance": "La veille met en avant la spécialisation accrue des agents sur des verticaux exigeants (Mistral Vibe pour les grosses codebases, Datasette Agent pour l'analyse SQL) et le durcissement méthodologique des benchmarks (Intelligence Index v5 à 60 % sur tests privés). Parallèlement, l'alliance inédite d'OpenAI et Anthropic sur la cryptographie confirme l'émergence de capacités de raisonnement avancées dans les modèles pré-release.",
+ "comparatif": "### Analyse comparative des prix et contextes d'inférence\n\n* **Scraping web et extraction HTML haute fréquence :** \n  * **DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`) écrase le marché avec **0,02 $ / M tokens en entrée** et **0,20 $ / M tokens en sortie** pour un contexte de **1 048 576 tokens**. C'est le choix optimal pour parser des volumes massifs de code HTML sans contrainte budgétaire.\n  * **NVIDIA Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) constitue une alternative très rapide avec **0,06 $ / M en entrée** et **0,16 $ / M en sortie** (contexte de 262 144 tokens), présentant le coût de sortie le plus bas du tableau.\n\n* **Pipelines RAG et injection de contextes longs :**\n  * **Meta Llama 4 Scout** (`meta-llama/llama-4-scout`) offre la plus grande fenêtre disponible (**1 310 720 tokens**) à un tarif ultra-compétitif de **0,10 $ / M en entrée** et **0,30 $ / M en sortie**.\n  * **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) se positionne également très bien avec **0,06 $ en entrée** et **0,36 $ en sortie** sur un contexte de **1 048 576 tokens**.\n  * Chez les acteurs occidentaux, **Mistral Large 4** (`mistralai/mistral-large-4-0`) propose un contexte de **1 048 576 tokens** à **0,70 $ / M en entrée** et **2,10 $ / M en sortie**, nettement plus économique que Google ou Anthropic.\n\n* **Agents complexes et Text-to-SQL :**\n  * Pour un bon équilibre raisonnement/coût, **OpenAI GPT-6.2 Sol** (`openai/gpt-6.2-sol`) se positionne à **2,00 $ / M en entrée** et **10,00 $ / M en sortie** avec **1 050 000 tokens** de contexte, contre **8,00 $ / 40,00 $** pour **GPT-6.2 Astra**.\n  * Les modèles frontières d'Anthropic (**Claude Mythos 5.2** et **Claude Fable 5.2**) restent au tarif haut de **8,00 $ / 40,00 $**, tandis que les versions antérieures **Mythos 5** et **5.1** culminent à **10,00 $ / 50,00 $** pour un contexte de 1M de tokens.\n  * Dans l'écosystème Google, **Gemini 4 Hydrogen** (`google/gemini-4-hydrogen`) offre un point d'entrée attractif à **1,50 $ / 7,50 $** sur 1M de tokens, comparé à **Gemini 4 Carbon** à **4,00 $ / 20,00 $**.",
+ "date": "2026-12-06",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "nom": "OpenAI: GPT-6.2 Sol",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938371,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-omni-1.2-flash",
+   "nom": "Google: Gemini Omni 1.2 Flash",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 9.0,
+   "contexte": 131072,
+   "cree": 1793898961,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.02,
+   "sortie": 0.2,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
+   "fournisseur": "deepseek",
+   "entree": 0.131,
+   "sortie": 4.4,
+   "contexte": 1048576,
+   "cree": 1786549364,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.06,
+   "sortie": 0.36,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.06,
+   "sortie": 0.16,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.5,
+   "sortie": 2.15,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
