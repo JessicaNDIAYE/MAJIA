@@ -233,11 +233,11 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
   "fournisseur": "deepseek",
-  "entree": 0.131,
+  "entree": 0.14,
   "sortie": 4.4,
   "contexte": 1048576,
   "cree": 1786549364,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.131 / 4.4 $)"
  },
  {
   "id": "qwen/qwen4-35b-a3b",
