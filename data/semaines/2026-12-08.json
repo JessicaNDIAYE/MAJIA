@@ -1,0 +1,562 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
+   "categorie": "monitoring",
+   "resume": "Langfuse publie la version 4.95.0 de sa plateforme d'observabilité. Cette release introduit les widgets versionnés pour l'authoring de dashboards externes via MCP, un filtre par défaut limitant 'Open in Tracing' aux observations racines, l'export des logs d'audit d'organisation en CSV, JSON ou JSONL, ainsi que des suggestions de modèles et de wildcards dans l'AI-Gateway.",
+   "specificites": [
+    "Support MCP formalisé : utilisation de widgets versionnés pour concevoir des dashboards externes.",
+    "Gestion d'audit enterprise : export complet des logs d'organisation aux formats CSV, JSON et JSONL.",
+    "Affinage de trace : filtrage automatique vers l'observation racine pour réduire le bruit sur les traces d'agents multi-étapes."
+   ],
+   "pourquoi": "Ces fonctionnalités facilitent l'interfaçage MCP direct avec nos outils internes et simplifient le débogage de nos traces d'agents complexes.",
+   "titre": "Langfuse v4.95.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
+   "source": "Langfuse (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.08011",
+   "categorie": "article",
+   "resume": "L'article présente TraceGate, un protocole local-first de normalisation de traces et d'évaluation par portes de qualité stratifiées pour agents hétérogènes. Il démontre que l'évaluation basée uniquement sur le résultat final (outcome-only) dissimule les pannes d'outils et les chemins d'exécution incomplets.",
+   "specificites": [
+    "Architecture en 3 niveaux : bridge normalisant les événements natifs/workspaces, stockage append-only local, et vérifications allant du statut plat jusqu'au graphe de trace typé.",
+    "Résout le problème des logs disparates propres à chaque runtime d'agent local.",
+    "Détecte les réponses plausibles générées malgré un échec silencieux d'outils sous-jacents."
+   ],
+   "pourquoi": "Essentiel pour durcir nos pipelines de monitoring et implémenter des garde-fous d'évaluation qui vérifient la conformité du graphe d'exécution d'un agent et non juste sa réponse textuelle.",
+   "titre": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+   "url": "https://arxiv.org/abs/2612.08011",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.08227",
+   "categorie": "article",
+   "resume": "Cette étude analyse le compromis architectural entre l'exposition directe d'outils à l'orchestrateur (Direct Tool Exposure - DTE) et la délégation à un sous-agent dédié encapsulant ces outils (Agent-as-a-Tool - AaT). Les auteurs évaluent le transfert de capacité et l'économie de tokens à l'échelle pour les fournisseurs de services.",
+   "specificites": [
+    "Comparaison quantitative entre un orchestrateur centralisé gérant une multitude d'outils et une architecture hiérarchique AaT.",
+    "Mesure de la réduction de la consommation de tokens dans la fenêtre de contexte de l'agent principal.",
+    "Évalue l'impact sur la précision lors de l'exécution d'actions complexes déléguées à un agent spécialisé."
+   ],
+   "pourquoi": "Permet d'arbitrer scientifiquement l'architecture de nos intégrations MCP : enregistrer directement les outils ou créer des agents intermédiaires spécialisés.",
+   "titre": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+   "url": "https://arxiv.org/abs/2612.08227",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
+   "categorie": "modele",
+   "resume": "Alibaba détaille une technique d'inférence pour son modèle Qwen 4 permettant d'exécuter un modèle de 57 milliards de paramètres sur du matériel modeste. L'approche décharge 20 milliards de paramètres sur SSD ou RAM en s'appuyant sur une table de correspondance n-gram.",
+   "specificites": [
+    "Architecture permettant de faire tourner 57B paramètres en déportant 20B hors VRAM (SSD/RAM).",
+    "Utilisation d'une table de prédiction n-gram pour accélérer les accès et limiter la pénalité de latence.",
+    "Baisse drastique de la barrière matérielle pour le déploiement on-premise de modèles de taille intermédiaire."
+   ],
+   "pourquoi": "Crucial pour nos cas d'usage nécessitant l'hébergement local de modèles performants (RAG interne, text-to-SQL sur données confidentielles) avec des contraintes de VRAM.",
+   "titre": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware - T",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://huggingface.co/papers/2612.11484",
+   "categorie": "modele",
+   "resume": "MiniMax présente MiniMax-M4, un modèle Mixture-of-Experts (MoE) multimodal open-weight totalisant 2 740 milliards de paramètres. Il active 66 milliards de paramètres par token et intègre une fenêtre de contexte de 1 million de tokens.",
+   "specificites": [
+    "Architecture MoE massive : 2,74T de paramètres au total, 66B actifs par token pour optimiser le compute à l'inférence.",
+    "Contexte natif de 1M de tokens, adapté aux volumétries massives de documents.",
+    "Optimisation hardware-aware conçue pour maximiser l'efficacité de calcul sous fortes contraintes de mémoire HBM."
+   ],
+   "pourquoi": "Représente une option open-weight majeure pour le traitement en un seul appel de très longs contextes dans nos architectures RAG documentaires.",
+   "titre": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+   "url": "https://huggingface.co/papers/2612.11484",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "categorie": "modele",
+   "resume": "Anthropic publie la version 2.1.339 de son outil Claude Code CLI. La mise à jour ajoute le modèle Haiku 5.5 via les plateformes Bedrock, Vertex et Foundry, et intègre de nouvelles commandes pour la gestion des processus en arrière-plan.",
+   "specificites": [
+    "Support de Haiku 5.5 disponible via `/model` sur AWS Bedrock, Google Cloud Vertex et Foundry.",
+    "Fonctionnalités avancées pour Code Mode : ajout de Remote Control, des commandes `/background` et `/fork`.",
+    "Visualisation en direct de l'output des commandes exécutées dans les sessions distantes."
+   ],
+   "pourquoi": "Haiku 5.5 sur cloud hyperscaler offre un compromis vitesse/coût attractif pour motoriser des agents de code et des tâches d'extraction automatisées.",
+   "titre": "Claude Code v2.1.339",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.12918",
+   "categorie": "parsing",
+   "resume": "Cette publication introduit IntentTwin, un outil d'audit pour quantifier la fuite de données (candidate-support leakage) dans l'évaluation hors-ligne d'agents web basés sur le DOM. L'étude montre que forcer l'inclusion de l'action cible dans le pool de candidats fausse l'évaluation des extracteurs/agents DOM.",
+   "specificites": [
+    "Dans des pools de choix à 16 options, la simple structure de support des clés révèle l'action correcte dans 33% des cas.",
+    "Calcul d'un avantage bayésien généralisé (gSBA) mesuré à 0,31, faussant les scores de réussite des agents web.",
+    "Propose un protocole de quotas randomisés adjacents pour tester rigoureusement la sélection d'actions sur des arbres DOM."
+   ],
+   "pourquoi": "Indispensable pour bâtir des benchmarks non biaisés lors de l'évaluation de nos agents de scraping et de parsing de pages web complexes.",
+   "titre": "IntentTwin: Auditing and Partial Identification of Candidate-Support Leakage in a Constructed OPeRA Candidate Protocol",
+   "url": "https://arxiv.org/abs/2611.12918",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1JDNjBWeDV0VWVONE9yTGxPaWxVeEFwWDlYTjFibUxqeUswNkkxZDk2cmJLRnVNM2dOQUZiU0E4OGZMWk9DdW5nR2cyTHVqaWZMcmVNbDFvNnc3SU5ULVNERWJ2ckF3WHZUT1lVTF9jcWVyTHFYSEtxeTRxaW1uQzBxaUVZMERWVzJzU0FyQkhEamltbldCTUhsRUZxRGlFLVVMc01rcDVhaDBhdk1CakhB?oc=5",
+   "categorie": "parsing",
+   "resume": "L'article analyse pourquoi les agents autonomes nécessitent une infrastructure dépassant la simple recherche web textuelle pour interagir avec le web. Il met l'accent sur la nécessité d'ingérer des données de rendu complètes, des structures DOM dynamiques et des flux de pagination.",
+   "specificites": [
+    "Déficit des API de recherche traditionnelles qui n'offrent que des extraits textuels statiques sans contexte structurel.",
+    "Besoin pour les agents de manipuler des représentations riches (éléments interactifs, métadonnées, hiérarchie DOM).",
+    "Nécessité de gérer la résolution de challenges anti-bot et l'exécution JavaScript en amont du LLM."
+   ],
+   "pourquoi": "Aide à cadrer l'architecture de scraping pour nos agents web, en combinant des moteurs de rendu headless avec des parsers structurés plutôt que de simples résumés web.",
+   "titre": "SerpApi: Why AI Agents Need More Than a Web Search API - AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1JDNjBWeDV0VWVONE9yTGxPaWxVeEFwWDlYTjFibUxqeUswNkkxZDk2cmJLRnVNM2dOQUZiU0E4OGZMWk9DdW5nR2cyTHVqaWZMcmVNbDFvNnc3SU5ULVNERWJ2ckF3WHZUT1lVTF9jcWVyTHFYSEtxeTRxaW1uQzBxaUVZMERWVzJzU0FyQkhEamltbldCTUhsRUZxRGlFLVVMc01rcDVhaDBhdk1CakhB?oc=5",
+   "source": "Scraping et parsing HTML (actualités)"
+  },
+  {
+   "id": "https://latent.space/p/apify/",
+   "categorie": "pratique",
+   "resume": "Dans cet épisode de Latent Space, Jan Čurn (CEO d'Apify) aborde le commerce agentique et l'accès programmatique aux scrapers web par des agents autonomes. La discussion se focalise sur les modèles de tarification par résultat et la gestion de budget pour les agents exécutant du web scraping dynamique.",
+   "specificites": [
+    "Délégation de requêtes d'extraction à des acteurs spécialisés payables à l'appel d'API.",
+    "Problématique de l'allocation budgétaire dynamique pour les agents : comment borner le coût lorsque le volume de résultats est inconnu avant crawl.",
+    "Transformation des scrapers en interfaces exécutables autonomes pour LLM."
+   ],
+   "pourquoi": "Fournit des pistes d'implémentation concrètes pour doter nos agents LLM de politiques de contrôle budgétaire strictes lors d'appels à des outils de scraping payants.",
+   "titre": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify/",
+   "source": "Latent Space"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "categorie": "pratique",
+   "resume": "Simon Willison détaille la version 0.3a0 de datasette-llm. Cette mise à jour introduit une interface de gouvernance permettant de configurer les modèles LLM par défaut selon l'usage, de restreindre les modèles autorisés et de conserver un historique des modifications dans la base de données interne.",
+   "specificites": [
+    "Permission `manage-llm-models` pour contrôler finement quel modèle dessert quelle tâche au sein de l'application.",
+    "Priorité stricte donnée à la configuration déclarative `datasette.yaml`.",
+    "Traçabilité complète des configurations de modèles directement enregistrée en base."
+   ],
+   "pourquoi": "Utile pour nos architectures text-to-SQL et pipelines de données : permet d'associer précisément un modèle léger aux tâches SQL simples et de journaliser la configuration des backends LLM.",
+   "titre": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://huggingface.co/papers/2612.10511",
+   "categorie": "comparatif",
+   "resume": "Publication du benchmark 'Finance Last Exam', conçu pour tester la résistance des agents frontière sur des tâches financières de long horizon. Le benchmark comprend 28 tâches complexes totalisant 1 346 vérifications atomiques, incluant 89 conditions d'échec éliminatoires strictes (red-line gates).",
+   "specificites": [
+    "Évaluation non saturée reproduisant des flux institutionnels réels (Private Equity, M&A, Asset Management).",
+    "Présence de 89 'red-line gates' : pénalise immédiatement les erreurs critiques et incohérences de calcul.",
+    "Dépasse les benchmarks de QA simples pour évaluer la manipulation de feuilles de calcul et le raisonnement multi-étapes sur des classeurs financiers volumineux."
+   ],
+   "pourquoi": "Fournit un cadre d'évaluation rigoureux et reproductible pour tester la précision de nos pipelines text-to-SQL et agents de calcul sur des données structurées sans tolérance à l'hallucination.",
+   "titre": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+   "url": "https://huggingface.co/papers/2612.10511",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.08045",
+   "categorie": "robotique",
+   "resume": "Cette publication met en évidence la fragilité sémantique des planificateurs basés sur des modèles de fondation en robotique embodied. Les auteurs démontrent que des reformulations mineures de consignes textuelles, sans aucun changement de sens, provoquent des échecs systématiques chez les agents planificateurs.",
+   "specificites": [
+    "Évaluation menée sur 6 catégories de reformulations (ex: inversion syntaxique, clauses négatives redondantes).",
+    "Mise en défaut de la couche de planification amont qui alimente la bibliothèque de compétences motrices.",
+    "Démontre une vulnérabilité critique des interfaces homme-machine basées sur le langage naturel pour le contrôle de systèmes physiques."
+   ],
+   "pourquoi": "Alerte technique essentielle pour nos agents : souligne la nécessité absolue de normaliser syntaxiquement et de vérifier les inputs utilisateur avant de les transmettre au prompt de planification d'actions.",
+   "titre": "A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.08045",
+   "source": "arXiv cs.RO"
+  }
+ ],
+ "tendance": "La tendance actuelle s'oriente vers la fiabilisation des agents à travers des protocoles d'évaluation plus stricts que le simple résultat final, qu'il s'agisse de normalisation de traces (TraceGate) ou d'élimination des fuites de données dans l'évaluation de scraping DOM (IntentTwin). Parallèlement, l'efficience d'exécution progresse grâce à l'offloading hardware ciblé (Qwen 4 avec tables n-gram) et au découpage modulaire via l'encapsulation d'outils (Agent-as-a-Tool).",
+ "comparatif": "### Analyse des coûts par million de tokens et recommandations d'architecture\n\n* **Traitements massifs & Scraping / Parsing HTML haute fréquence :**\n  * **DeepSeek V4.1 Flash 1017** est le modèle le plus économique du marché à **0,02 $ / Mtok en entrée** et **0,20 $ / Mtok en sortie**, avec une fenêtre de contexte de 1 048 576 tokens. Il surpasse en coût **DeepSeek V4.1 Flash** (0,05 $ / 0,48 $).\n  * **NVIDIA Nemotron 3.5 Lightning** s'aligne en alternative ultra-compétitive à **0,06 $ en entrée** et **0,16 $ en sortie** (1M tokens de contexte).\n  * **Qwen4 35B A3B** offre également un excellent compromis pour le parsing à grand volume avec **0,06 $ entrée / 0,36 $ sortie** pour 1 048 576 tokens de contexte.\n\n* **RAG à large contexte & Text-to-SQL :**\n  * **Meta Llama 4 Scout** propose le plus grand contexte disponible (**1 310 720 tokens**) pour seulement **0,10 $ / Mtok en entrée** et **0,30 $ en sortie**, ce qui en fait le choix prioritaire pour l'ingestion de bases documentaires denses.\n  * En milieu de gamme pour le RAG nécessitant plus de robustesse de raisonnement, **Mistral Large 4** propose un contexte de 1 048 576 tokens à **0,70 $ / Mtok entrée** et **2,10 $ / Mtok sortie**.\n  * Côté cloud managé Google, **Gemini 4 Hydrogen** offre un équilibre correct à **1,50 $ entrée / 7,50 $ sortie** pour 1 048 576 tokens, tandis que le nouveau **Gemini 4 Neon** monte à **3,00 $ entrée / 15,00 $ sortie**.\n\n* **Agents autonomes & Raisonnement complexe (Frontier) :**\n  * **OpenAI GPT-6.2 Sol Pro** et **Sol** offrent un point d'entrée modéré pour les tâches agentiques complexes à **2,00 $ entrée / 10,00 $ sortie** (1 050 000 tokens de contexte).\n  * Pour les tâches requérant une fiabilité critique, **GPT-6.2 Astra / Astra Pro** et **Claude Fable 5.2 / Claude Mythos 5.2** s'établissent à des tarifs identiques de **8,00 $ / Mtok en entrée** et **40,00 $ / Mtok en sortie** (contexte de 1M à 1,05M tokens).\n  * Les variantes précédentes **Claude Mythos 5** et **5.1** restent les plus onéreuses du comparatif à **10,00 $ entrée / 50,00 $ sortie**.\n\n* **Évolutions récentes de prix constatées :**\n  * **DeepSeek V4 Pro 0813** a vu son tarif d'entrée baisser à **0,126 $ / Mtok** (au lieu de 0,14 $), avec une sortie inchangée à 4,40 $ (contexte 1M tokens).\n  * **NVIDIA Nemotron 3 Ultra** enregistre une baisse significative : entrée divisée par deux à **0,25 $ / Mtok** (auparavant 0,50 $) et sortie abaissée à **2,00 $ / Mtok** (au lieu de 2,15 $) sur une fenêtre de 262 144 tokens.",
+ "date": "2026-12-08",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "nom": "OpenAI: GPT-6.2 Sol",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938371,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-omni-1.2-flash",
+   "nom": "Google: Gemini Omni 1.2 Flash",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 9.0,
+   "contexte": 131072,
+   "cree": 1793898961,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.02,
+   "sortie": 0.2,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
+   "fournisseur": "deepseek",
+   "entree": 0.126,
+   "sortie": 4.4,
+   "contexte": 1048576,
+   "cree": 1786549364,
+   "evolution": "prix modifié (avant 0.14 / 4.4 $)"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.06,
+   "sortie": 0.36,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.06,
+   "sortie": 0.16,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.25,
+   "sortie": 2.0,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": "prix modifié (avant 0.5 / 2.15 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [
+  {
+   "titre": "Implémentation d'un protocole de portes de qualité et normalisation de traces (TraceGate)",
+   "description": "Mettre en place une architecture de traçage locale à 3 niveaux pour nos agents afin de détecter les échecs silencieux d'outils et les chemins d'exécution incomplets, plutôt que de se fier uniquement au résultat final.",
+   "effort": "moyen",
+   "source": "https://arxiv.org/abs/2612.08011"
+  },
+  {
+   "titre": "Évaluation comparative des architectures Direct Tool Exposure vs Agent-as-a-Tool (AaT)",
+   "description": "Tester l'encapsulation de nos outils dans des sous-agents dédiés pour réduire la consommation de tokens dans la fenêtre de contexte de l'agent orchestrateur principal.",
+   "effort": "élevé",
+   "source": "https://arxiv.org/abs/2612.08227"
+  },
+  {
+   "titre": "Audit de notre parsing DOM et des agents web avec l'approche IntentTwin",
+   "description": "Analyser nos benchmarks d'agents web basés sur le DOM pour quantifier et corriger les fuites de données potentielles (candidate-support leakage) qui faussent artificiellement nos taux de réussite.",
+   "effort": "moyen",
+   "source": "https://arxiv.org/abs/2611.12918"
+  }
+ ],
+ "lecon": {
+  "titre": "Dépasser l'évaluation outcome-only : normalisation et portes de qualité pour agents (TraceGate)",
+  "markdown": "## Le concept\n\nEn tant qu'ingénieure IA, évaluer un agent LLM se résume souvent à vérifier si la réponse finale correspond à l'attendu (évaluation *outcome-only*). L'article *TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents* démontre que cette approche est dangereuse : elle dissimule des pannes d'outils et des chemins d'exécution incomplets, laissant passer des réponses plausibles générées malgré un échec silencieux.\n\nTraceGate propose un protocole local-first structuré en 3 niveaux :\n1. Un **bridge** qui normalise les événements natifs et les workspaces hétérogènes.\n2. Un **stockage append-only local** pour centraliser les traces.\n3. Des **vérifications stratifiées** allant du statut plat jusqu'au graphe de trace typé.\n\n## Pourquoi c'est important\n\nDans les pipelines RAG complexes, les intégrations MCP et les architectures d'agents multi-étapes, un agent peut réussir sa tâche par chance ou halluciner une réponse correcte tout en ayant échoué à exécuter correctement un outil critique (appel SQL raté, parsing HTML erroné). Sans observabilité fine du chemin d'exécution, le monitoring traditionnel (comme Langfuse) ne suffit pas si les traces entrantes sont disparates ou évaluées uniquement sur le résultat final. Instaurer des portes de qualité stratifiées permet d'intercepter les erreurs avant qu'elles n'impactent la production.\n\n## Comment l'appliquer\n\nPour appliquer cette logique à votre équipe :\n1. **Uniformisez l'ingestion des traces** : Normalisez les outputs de vos runtimes d'agents dans un format de graphe de trace typé (inspiré de Langfuse v4.95.0 et de son filtrage vers l'observation racine).\n2. **Ajoutez des assertions intermédiaires (red-line gates)** : Inspiré du benchmark *Finance Last Exam*, intégrez des conditions d'échec strictes à chaque étape critique de l'agent, et non à la toute fin.\n\nExemple conceptuel d'une porte de qualité sur un appel d'outil :\n\n```python\ndef quality_gate_step(trace_node):\n    # Vérifie si l'outil sous-jacent a retourné une erreur silencieuse\n    if trace_node.tool_called and not trace_node.tool_success:\n        raise QualityGateError(\"Échec silencieux d'outil détecté malgré une réponse plausible.\")\n    return True\n```\n\n## Exercice pratique (30 min max)\n\n1. **Cartographie** : Prenez l'un de vos pipelines d'agents actuels et identifiez tous les points où l'agent appelle un outil externe (scraping web, parsing HTML, requête SQL).\n2. **Audit** : Analysez 5 traces historiques où l'agent a \"réussi\". L'outil a-t-il réellement renvoyé les données escomptées, ou l'agent a-t-il simplement contourné l'échec par une hallucination cohérente ?\n3. **Spécification** : Rédigez une règle de validation intermédiaire (une porte de qualité) qui bloque l'exécution si l'outil échoue, indépendamment de la volonté du LLM de continuer.\n\n## Questions d'auto-évaluation\n\n1. **Pourquoi une évaluation purement 'outcome-only' est-elle trompeuse pour les agents complexes ?**\n   - *Réponse* : Elle masque les pannes d'outils et les chemins d'exécution incomplets, validant des réponses finales qui peuvent être le fruit d'hallucinations malgré un échec technique sous-jacent.\n2. **Quel est l'intérêt d'une architecture à 3 niveaux comme TraceGate pour les agents locaux ?**\n   - *Réponse* : Elle permet de normaliser des logs hétérogènes (bridge), de garantir l'intégrité des données (stockage append-only) et d'appliquer des vérifications granulaires du statut plat jusqu'au graphe de trace.\n3. **Comment le problème des logs disparates est-il résolu initialement ?**\n   - *Réponse* : Grâce à un composant de normalisation (bridge) qui unifie les événements natifs et les workspaces de différents runtimes d'agents.\n\n## Pour aller plus loin\n\n- [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011)\n- [Langfuse v4.95.0 Release Notes](https://github.com/langfuse/langfuse/releases/tag/v4.95.0)\n- [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](https://huggingface.co/papers/2612.10511)",
+  "fichier": "2026-12-08-depasser-l-evaluation-outcome-only-normalisation-et-portes-d.md"
+ }
+}
