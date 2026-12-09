@@ -80,6 +80,16 @@
   "evolution": ""
  },
  {
+  "id": "google/gemini-nano-banana-3",
+  "nom": "Google: Nano Banana 3",
+  "fournisseur": "google",
+  "entree": 1.5,
+  "sortie": 7.5,
+  "contexte": 131072,
+  "cree": 1796749366,
+  "evolution": "Nouveau"
+ },
+ {
   "id": "google/gemini-4-neon",
   "nom": "Google: Gemini 4 Neon",
   "fournisseur": "google",
@@ -107,16 +117,6 @@
   "sortie": 20.0,
   "contexte": 1048576,
   "cree": 1794326871,
-  "evolution": ""
- },
- {
-  "id": "google/gemini-omni-1.2-flash",
-  "nom": "Google: Gemini Omni 1.2 Flash",
-  "fournisseur": "google",
-  "entree": 1.5,
-  "sortie": 9.0,
-  "contexte": 131072,
-  "cree": 1793898961,
   "evolution": ""
  },
  {
@@ -213,11 +213,11 @@
   "id": "deepseek/deepseek-v4.1-flash",
   "nom": "DeepSeek: DeepSeek V4.1 Flash",
   "fournisseur": "deepseek",
-  "entree": 0.05,
+  "entree": 0.12,
   "sortie": 0.48,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.05 / 0.48 $)"
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -233,21 +233,21 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
   "fournisseur": "deepseek",
-  "entree": 0.126,
+  "entree": 0.129,
   "sortie": 4.4,
   "contexte": 1048576,
   "cree": 1786549364,
-  "evolution": "prix modifié (avant 0.14 / 4.4 $)"
+  "evolution": "prix modifié (avant 0.126 / 4.4 $)"
  },
  {
   "id": "qwen/qwen4-35b-a3b",
   "nom": "Qwen: Qwen4 35B A3B",
   "fournisseur": "qwen",
-  "entree": 0.06,
-  "sortie": 0.36,
+  "entree": 0.024,
+  "sortie": 0.144,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.06 / 0.36 $)"
  },
  {
   "id": "qwen/qwen4-max",
@@ -343,11 +343,11 @@
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
   "nom": "NVIDIA: Nemotron 3 Ultra",
   "fournisseur": "nvidia",
-  "entree": 0.25,
-  "sortie": 2.0,
+  "entree": 0.6,
+  "sortie": 2.4,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": "prix modifié (avant 0.5 / 2.15 $)"
+  "evolution": "prix modifié (avant 0.25 / 2.0 $)"
  },
  {
   "id": "nvidia/nemotron-3-super-120b-a12b",
