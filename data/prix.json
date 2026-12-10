@@ -87,7 +87,7 @@
   "sortie": 7.5,
   "contexte": 131072,
   "cree": 1796749366,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "google/gemini-4-neon",
@@ -203,11 +203,11 @@
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "fournisseur": "deepseek",
-  "entree": 0.02,
-  "sortie": 0.2,
+  "entree": 0.045,
+  "sortie": 0.25,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.02 / 0.2 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -217,7 +217,7 @@
   "sortie": 0.48,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": "prix modifié (avant 0.05 / 0.48 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -233,11 +233,11 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
   "fournisseur": "deepseek",
-  "entree": 0.129,
-  "sortie": 4.4,
+  "entree": 0.55,
+  "sortie": 2.0,
   "contexte": 1048576,
   "cree": 1786549364,
-  "evolution": "prix modifié (avant 0.126 / 4.4 $)"
+  "evolution": "prix modifié (avant 0.129 / 4.4 $)"
  },
  {
   "id": "qwen/qwen4-35b-a3b",
@@ -247,7 +247,7 @@
   "sortie": 0.144,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": "prix modifié (avant 0.06 / 0.36 $)"
+  "evolution": ""
  },
  {
   "id": "qwen/qwen4-max",
@@ -333,21 +333,21 @@
   "id": "nvidia/nemotron-3.5-lightning",
   "nom": "NVIDIA: Nemotron 3.5 Lightning",
   "fournisseur": "nvidia",
-  "entree": 0.06,
-  "sortie": 0.16,
+  "entree": 0.025,
+  "sortie": 0.1,
   "contexte": 1048576,
   "cree": 1786452751,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.06 / 0.16 $)"
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
   "nom": "NVIDIA: Nemotron 3 Ultra",
   "fournisseur": "nvidia",
-  "entree": 0.6,
-  "sortie": 2.4,
+  "entree": 0.3,
+  "sortie": 1.2,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": "prix modifié (avant 0.25 / 2.0 $)"
+  "evolution": "prix modifié (avant 0.6 / 2.4 $)"
  },
  {
   "id": "nvidia/nemotron-3-super-120b-a12b",
