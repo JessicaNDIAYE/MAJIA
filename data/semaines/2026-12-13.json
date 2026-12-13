@@ -1,0 +1,539 @@
+{
+ "selection": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5",
+   "categorie": "modele",
+   "resume": "OpenAI a officialisé GPT-6.3 Astra, qui intègre le traitement direct des flux audio et vidéo natifs. Le modèle introduit également un mode persistant capable de maintenir l'état d'exécution sur une journée complète.",
+   "specificites": [
+    "Capacités multimodales natives directes sans passerelle de transcription externe",
+    "Mode persistant sur 24 heures pour les sessions agentiques longues",
+    "Tarification API fixée à 8,00 $ / million de tokens en entrée et 40,00 $ en sortie pour 1 050 000 tokens de contexte"
+   ],
+   "pourquoi": "Essentiel pour évaluer la viabilité financière et technique d'agents autonomes à état long face aux architectures à base de checkpoints en base vectorielle.",
+   "titre": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode - The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41SDVtMVNGMldfZWxwSVVoZHNHSW5udVcxTk9yNUQxVFhzdnVGRXpJdkJZcDBLODFpV3R4SjlOM1A2QQ?oc=5",
+   "categorie": "comparatif",
+   "resume": "Une évaluation d'Artificial Analysis montre qu'Inkling 2 Mini égale les scores de Qwen3.8 27B tout en tournant 1,6 fois plus vite sur banc DGX Spark en quantification NVFP4. Ce gain met en avant l'efficience des petits modèles optimisés pour les architectures matérielles récentes.",
+   "specificites": [
+    "Parité de benchmark mesurée face à Qwen3.8 27B",
+    "Débit d'inférence supérieur de 1,6x obtenu via le format NVFP4 sur DGX Spark",
+    "Optimisation orientée faible latence pour serving local ou edge"
+   ],
+   "pourquoi": "Permet d'envisager des modèles compacts quantifiés en NVFP4 pour réduire la latence sur les nœuds de parsing HTML et d'extraction rapide.",
+   "titre": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41SDVtMVNGMldfZWxwSVVoZHNHSW5udVcxTk9yNUQxVFhzdnVGRXpJdkJZcDBLODFpV3R4SjlOM1A2QQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1IxSndiNFk3ZTNFSEE1UmtIT05JeWl4Y1NGelBUbUdSNTkxNG8wZ09tWk5WNlUxRkltd094dWRXTEJDdUNLSDJJT2cxekJSRXR2YmFyS2paTzJHS2dKNGprNlRFOUJzdlpjanhXTjNndVhOUk03WXJ3UERlbEt3YXdiSFJjUFhYOEhpZ05PNnZtWmxGU1hRbDJBb0pzOG1LSk5ISFFGUklZZmZXV0paaXdoY3ljN1RzX0k1OEJKZUpmVlJ4ekJIV1JqSHVydEFYQVlISVN3?oc=5",
+   "categorie": "comparatif",
+   "resume": "Un test comparatif de génération de code pour une application Android complète a opposé Inkling 2 Mini, Qwen 4 et Gemma 4. Seul l'un des trois modèles a réussi à générer une base de code immédiatement compilable et conforme pour publication.",
+   "specificites": [
+    "Évaluation sur la génération de code multi-fichiers et la conformité au cycle de build Android",
+    "Mise à l'épreuve conjointe de trois architectures ouvertes compactes récentes (Inkling 2 Mini, Qwen 4, Gemma 4)",
+    "Taux d'échec élevé sur la cohérence syntaxique et l'assemblage complet du projet"
+   ],
+   "pourquoi": "Fournit un retour d'expérience direct sur les limites réelles des petits modèles pour la génération de code et de scripts SQL/pipelines sans reprise manuelle.",
+   "titre": "I asked Inkling 2 Mini, Qwen 4, and Gemma 4 to build an Android app, and only one was ready for the Play Store - XDA",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1IxSndiNFk3ZTNFSEE1UmtIT05JeWl4Y1NGelBUbUdSNTkxNG8wZ09tWk5WNlUxRkltd094dWRXTEJDdUNLSDJJT2cxekJSRXR2YmFyS2paTzJHS2dKNGprNlRFOUJzdlpjanhXTjNndVhOUk03WXJ3UERlbEt3YXdiSFJjUFhYOEhpZ05PNnZtWmxGU1hRbDJBb0pzOG1LSk5ISFFGUklZZmZXV0paaXdoY3ljN1RzX0k1OEJKZUpmVlJ4ekJIV1JqSHVydEFYQVlISVN3?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE40cFBMR1lteEpqbVhldFNyeE53blBLSGlwYU0xZ2p3U0xDYURkNHVUYmhPVTVoLXBUTGl2X1pZSQ?oc=5",
+   "categorie": "monitoring",
+   "resume": "Présentation de la solution Revefi axée sur le FinOps appliqué aux pipelines de données et aux architectures IA. L'outil cible la corrélation des coûts d'infrastructure de requêtage et d'appels LLM.",
+   "specificites": [
+    "Couplage du suivi des coûts de données classiques et des consommations de tokens IA",
+    "Attribution granulaire des dépenses d'inférence par pipeline et par requête",
+    "Détection des anomalies de consommation sur les agents et pipelines automatisés"
+   ],
+   "pourquoi": "Directement exploitable pour mettre sous contrôle budgétaire nos chaînes de scraping, text-to-SQL et requêtes vectorielles en production.",
+   "titre": "Revefi - AI and Data FinOps - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE40cFBMR1lteEpqbVhldFNyeE53blBLSGlwYU0xZ2p3U0xDYURkNHVUYmhPVTVoLXBUTGl2X1pZSQ?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "categorie": "pratique",
+   "resume": "Simon Willison détaille l'extension datasette-auth-atproto permettant l'authentification native via le protocole AT (Bluesky) sur Datasette sans déclarer d'application OAuth préalable chez un tiers. Le système s'appuie sur la résolution décentralisée d'identifiants.",
+   "specificites": [
+    "Zéro configuration d'application cliente OAuth requise côté fournisseur",
+    "Support direct des handles AT Protocol (ex. nom de domaine) comme identités cryptographiques",
+    "Intégration directe au modèle de permissions RBAC granulaire de Datasette"
+   ],
+   "pourquoi": "Offre une méthode simple pour sécuriser nos interfaces de données internes et nos endpoints Datasette/text-to-SQL sans dépendre d'OAuth GitHub ou Google.",
+   "titre": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnBtMWVLbnR6dmswWWhSUDJ0SUF3Y3JRMWNrWVJ6LW1Uam8tRlBhbm0yR2pQMmJ5Z3dsaWdTSFpkUXFGSjhFQkR0dWNrMnBmSjRxQTh0djJ0X0dzaXdjcFNYUklqbTNTQzNONl9sNUlQeTFmYzVfdjJCb1kxVGdsZVdqSllYRWlDUWs5cmgzTUZ5SWh0UWxjb3FR?oc=5",
+   "categorie": "modele",
+   "resume": "Une analyse technique détaille l'exécution des modèles DeepSeek sur les puces accélératrices Huawei Ascend 950DT. Bien que fonctionnelle, l'opération montre un ratio coût-performance encore défavorable comparé aux GPU standards.",
+   "specificites": [
+    "Portage effectif des architectures MoE de DeepSeek sur l'écosystème matériel Ascend 950DT",
+    "Limitations de bande passante mémoire et de rendement énergétique impactant le coût d'inférence réel",
+    "Contraintes logicielles sur la pile de compilation face aux standards CUDA/TensorRT"
+   ],
+   "pourquoi": "Permet d'évaluer la viabilité réelle d'infrastructures alternatives non-Nvidia pour l'hébergement on-premise de nos modèles DeepSeek.",
+   "titre": "Huawei’s Ascend 950DT Is Running DeepSeek. The Economics Still Don’t Match - Vocal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnBtMWVLbnR6dmswWWhSUDJ0SUF3Y3JRMWNrWVJ6LW1Uam8tRlBhbm0yR2pQMmJ5Z3dsaWdTSFpkUXFGSjhFQkR0dWNrMnBmSjRxQTh0djJ0X0dzaXdjcFNYUklqbTNTQzNONl9sNUlQeTFmYzVfdjJCb1kxVGdsZVdqSllYRWlDUWs5cmgzTUZ5SWh0UWxjb3FR?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWhwUWVmbzd4Wi1pS1lzUjRwRUNYbmJkMEVpZXdVV083ZUo0RU5qelE4UE5JN3h1LXhPZW9IM21CTDZTSzZPbnp3TDVSSk1iSHlQQmVzampMRk5YZ1JQSnNCTXZqTXRiOThzS0dGRkVYYkhpdGRFYzRDNXE1R1JpXzJwdXo2ZXdxS3Fud2JwWkxGRm1GVEU3UUE5ZkQ5LXdRQ2Zycm9qSGJGOW1GaXlaelB1S0phV1pp?oc=5",
+   "categorie": "comparatif",
+   "resume": "Le rapport d'explainx.ai documente des retards de livraison et des modifications de licences restrictives sur plusieurs familles de modèles chinois ouverts. Cette dynamique remet en question la garantie d'accès sans restriction commerciale aux futurs poids.",
+   "specificites": [
+    "Glissement de licences ouvertes permissives (Apache/MIT) vers des licences custom à clauses d'utilisation restrictive",
+    "Décalages observés dans la publication publique des poids post-annonce de recherche",
+    "Risque de dépendance légale pour les intégrations logicielles en entreprise"
+   ],
+   "pourquoi": "Alerte indispensable pour anticiper les risques de conformité avant d'intégrer des poids chinois open-weights au cœur de nos pipelines de production.",
+   "titre": "Chinese Open-Weight Models: Delays and License Shift - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWhwUWVmbzd4Wi1pS1lzUjRwRUNYbmJkMEVpZXdVV083ZUo0RU5qelE4UE5JN3h1LXhPZW9IM21CTDZTSzZPbnp3TDVSSk1iSHlQQmVzampMRk5YZ1JQSnNCTXZqTXRiOThzS0dGRkVYYkhpdGRFYzRDNXE1R1JpXzJwdXo2ZXdxS3Fud2JwWkxGRm1GVEU3UUE5ZkQ5LXdRQ2Zycm9qSGJGOW1GaXlaelB1S0phV1pp?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+   "categorie": "article",
+   "resume": "Le Wall Street Journal rapporte une migration croissante d'équipes techniques vers des modèles chinois à bas coût (Qwen, DeepSeek). Cette pression tarifaire déstabilise les modèles économiques des API occidentales de premier plan.",
+   "specificites": [
+    "Différentiel de prix marqué, illustré par Qwen4 35B A3B à 0,024 $/1M tokens in contre 8 $/1M chez OpenAI/Anthropic",
+    "Parité fonctionnelle atteinte sur les tâches d'extraction, classification et RAG standard",
+    "Pression concurrentielle directe sur les marges des fournisseurs de modèles propriétaires"
+   ],
+   "pourquoi": "Aide à convaincre l'équipe de déléguer les étapes de parsing et de filtrage massif à des modèles ultra-économiques sans compromis sur la qualité.",
+   "titre": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+   "source": "Anthropic / Claude (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+   "categorie": "modele",
+   "resume": "Scientific American rapporte une confrontation technique entre OpenAI et Anthropic autour de la vérification formelle de preuves mathématiques. OpenAI conteste la validité méthodologique des démonstrations autonomes revendiquées par les modèles Claude.",
+   "specificites": [
+    "Divergences sur les protocoles de validation dans les solveurs et vérificateurs formels de preuves",
+    "Mise en lumière des limites du raisonnement déductif pur sans feedback de compilateurs externes",
+    "Sensibilité des métriques de raisonnement complexe aux biais de formulation des prompts"
+   ],
+   "pourquoi": "Souligne l'obligation d'intégrer un moteur de validation déterministe (type sandbox Python ou linter SQL) plutôt que de faire confiance aveugle au raisonnement d'un agent LLM.",
+   "titre": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+   "source": "Anthropic / Claude (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+   "categorie": "article",
+   "resume": "The Washington Post révèle qu'Anthropic a temporairement suspendu certains déploiements en pointant des risques accrus de comportements imprévisibles sur ses dernières versions. La société renforce ses protocoles d'audit de sécurité interne.",
+   "specificites": [
+    "Gel préventif de certaines branches de modèles avancés",
+    "Constat de dérives stochastiques plus difficiles à cadrer par les méthodes de fine-tuning d'alignement",
+    "Impact potentiel sur la régularité des releases API et des fonctionnalités agentiques"
+   ],
+   "pourquoi": "Rappelle la nécessité d'implémenter des garde-fous stricts (guards d'entrées/sorties et monitoring temps réel) lors de l'orchestration d'outils MCP par les modèles Claude.",
+   "titre": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+   "source": "Anthropic / Claude (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVwNkJBTi1tandfdmRodmNZUzg3TE4xRmk0RU5nVWdjUWJ5b0RuNHFUZElRM0M5YTljTHpjQldBY3ZqdVA3ZkRyTkgzdmFRUnptd1ZDMWhOcmtYNFdzN0tudHJuNjZDc3hPN2ZkVEFMMjE3WmNXVHdiQ0hhclJpVk5LVzRwMThveC1uYjhR?oc=5",
+   "categorie": "robotique",
+   "resume": "Faraday Future annonce la première vente commerciale de son robot humanoïde à un client professionnel. Il s'agit d'une étape de concrétisation vers des applications de manipulation industrielle et de service hors environnement de laboratoire.",
+   "specificites": [
+    "Premier déploiement commercial acté en environnement opérationnel",
+    "Transition du prototype d'ingénierie vers la chaîne d'approvisionnement B2B",
+    "Concurrence croissante sur l'intégration logicielle et de vision spatiale pour l'actionnement robotique"
+   ],
+   "pourquoi": "Permet de surveiller la maturité du matériel robotique devant à terme exécuter des modèles de vision-langage-action multimodaux.",
+   "titre": "Faraday Future Sells First Humanoid Robot to Commercial Client - hi-Tech.ua",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVwNkJBTi1tandfdmRodmNZUzg3TE4xRmk0RU5nVWdjUWJ5b0RuNHFUZElRM0M5YTljTHpjQldBY3ZqdVA3ZkRyTkgzdmFRUnptd1ZDMWhOcmtYNFdzN0tudHJuNjZDc3hPN2ZkVEFMMjE3WmNXVHdiQ0hhclJpVk5LVzRwMThveC1uYjhR?oc=5",
+   "source": "Robots humanoïdes (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2JZalhma3dvcmczNGtXeDZvRW9mbHFZTlBOc093amhsblNhb1dQVFFMRDNrZVgzSmZGQ244TEVkdXJ1NGVsUTBoZ2JiOGQ4OGxTaWRFSGRIVWJzUTVwNlc3aXVoN01oSWdIZGQ2cW4yYWdZY1E4T3RWMzJUSTdITGJaNHIzWWk4ck1IaXJ6Z3JqLW0zR3NYekIyU1RwRGRFSDV4UUpB?oc=5",
+   "categorie": "robotique",
+   "resume": "LG Display va dévoiler au salon CES un écran OLED spécialement conçu pour servir de visage interactif aux robots humanoïdes. Ce composant vise à améliorer l'expressivité et l'affichage d'informations en interaction directe.",
+   "specificites": [
+    "Dalle OLED flexible courbée adaptée aux contraintes thermiques et dimensionnelles d'une tête de robot",
+    "Optimisation de la consommation électrique pour préserver l'autonomie batterie du système",
+    "Interface d'affichage directe pour les retours d'états d'agents incarnés"
+   ],
+   "pourquoi": "Donne de la visibilité sur la spécialisation des composants d'affichage embarqués dédiés à la robotique humanoïde.",
+   "titre": "LG Display to Unveil World's First Humanoid Robot OLED at CES - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2JZalhma3dvcmczNGtXeDZvRW9mbHFZTlBOc093amhsblNhb1dQVFFMRDNrZVgzSmZGQ244TEVkdXJ1NGVsUTBoZ2JiOGQ4OGxTaWRFSGRIVWJzUTVwNlc3aXVoN01oSWdIZGQ2cW4yYWdZY1E4T3RWMzJUSTdITGJaNHIzWWk4ck1IaXJ6Z3JqLW0zR3NYekIyU1RwRGRFSDV4UUpB?oc=5",
+   "source": "Robots humanoïdes (actualités)"
+  }
+ ],
+ "tendance": "La dynamique actuelle est marquée par la polarisation extrême des coûts d'inférence, avec l'émergence de modèles chinois et d'architectures optimisées (NVFP4) défiant les marges des géants occidentaux. En parallèle, les fournisseurs de premier plan (OpenAI, Anthropic) s'orientent vers des fonctionnalités lourdes (multimodal natif, sessions persistantes de 24h), tout en alertant sur l'imprévisibilité et la sécurité des agents autonomes complexes.",
+ "comparatif": "### Analyse comparative des prix et recommandations par cas d'usage\n\n* **Scraping web et extraction d'entités volumineuse (HTML/texte) :**\n  * **Qwen4 35B A3B** domine l'ensemble du marché avec un tarif imbattable de **0,024 $ / M tokens en entrée** et **0,144 $ / M tokens en sortie** pour **1 048 576 tokens de contexte**. C'est le choix prioritaire pour ingérer des dumps HTML massifs.\n  * Alternative matérielle performante : **NVIDIA Nemotron 3.5 Lightning** à **0,05 $ / 0,16 $ / M tokens** (contexte de 1 048 576 tokens).\n\n* **Pipelines RAG et Text-to-SQL (contexte long, précision et coût maîtrisé) :**\n  * **Meta Llama 4 Scout** propose la plus grande fenêtre de contexte active (**1 310 720 tokens**) à un coût très agressif de **0,10 $ / M entrée** et **0,30 $ / M sortie**, idéal pour le passage à l'échelle sur des bases documentaires volumineuses.\n  * **Mistral Large 4** s'impose comme une alternative haut de gamme équilibrée à **0,70 $ / M entrée** et **2,10 $ / M sortie** (contexte de 1 048 576 tokens), surpassant largement le rapport qualité/prix des modèles propriétaires concurrents.\n\n* **Agents LLM autonomes, intégrations MCP et raisonnement complexe :**\n  * Dans le segment ultra haut de gamme, **GPT-6.3 Astra**, **GPT-6.2 Astra Pro**, **Claude Mythos 5.2** et **Claude Fable 5.2** sont tous alignés à **8,00 $ / M entrée** et **40,00 $ / M sortie** (avec environ 1M tokens de contexte).\n  * Pour diviser les coûts d'orchestration par 4 ou 14 : **GPT-6.2 Sol Pro** propose une alternative solide à **2,00 $ / 10,00 $ / M tokens**, tandis que **DeepSeek V4 Pro 0813** descend à **0,55 $ / 2,00 $ / M tokens** avec 1 048 576 tokens de contexte.\n\n* **Vision et parsing multimodal de documents/captures :**\n  * **DeepSeek V4 Flash Vision Exp** offre un excellent compromis à **0,216 $ / 0,647 $ / M tokens** avec 1M de contexte.\n  * **NVIDIA Nemotron 3.5 Super VL** se positionne également très bien à **0,15 $ / 0,47 $ / M tokens**.\n\n* **Changements récents constatés :**\n  * Réajustement tarifaire sur **DeepSeek V4.1 Flash** : l'entrée passe à **0,14 $** (baisse par rapport aux 0,15 $ initiaux), tandis que la sortie passe à **0,42 $** (hausse par rapport aux 0,20 $ initiaux), traduisant un rééquilibrage lié au coût des phases de décodage/génération.",
+ "date": "2026-12-13",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.14,
+   "sortie": 0.42,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": "prix modifié (avant 0.15 / 0.2 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nom": "DeepSeek: DeepSeek V4 Pro 0813",
+   "fournisseur": "deepseek",
+   "entree": 0.55,
+   "sortie": 2.0,
+   "contexte": 1048576,
+   "cree": 1786549364,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.024,
+   "sortie": 0.144,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.05,
+   "sortie": 0.16,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
