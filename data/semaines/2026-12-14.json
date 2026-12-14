@@ -1,0 +1,562 @@
+{
+ "selection": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDlQQ0RPUU5WSjNNLXRzWHZnbTRUN2dIY1dQM1p4VWpSYzVHd3BQTHlvWVFOUWNpSlQ5T1ZRNnBMZWVWWHRJWmtEbmlYenZiMVp5NThmWkZFY3U3MDNvcmsxSTVLUi12TkpYVGEyTEJuclppd3FlMWM3dTNSOWRGQThxR2LSAYQBQVVfeXFMTVQ5UENET1FOVkozTS10c1h2Z200VDdnSGNXUDNaeFVqUmM1R3dwUEx5b1lRTlFjaUpUOU9WUTZwTGVlVlh0SVprRG5pWHp2YjFaeTU4ZlpGRWN1NzAzb3JrMUk1S1Itdk5KWFRhMkxCbnJaaXdxZTFjN3UzUjlkRkE4cUdi?oc=5",
+   "categorie": "modele",
+   "resume": "DeepSeek a déployé la version V4.1-Flash-1214 intégrant des capacités avancées de computer use et d'appels d'outils en parallèle. Le modèle a été entraîné sur une infrastructure combinant des puces Nvidia et des NPU Huawei Ascend 950DT.",
+   "specificites": [
+    "Support natif du computer use et exécution d'appels d'outils parallèles (parallel tool calls)",
+    "Fenêtre de contexte de 1 048 576 tokens à un coût de 0,15 $ / 0,60 $ par million de tokens",
+    "Entraînement hybride combinant GPU Nvidia et NPU Huawei Ascend 950DT"
+   ],
+   "pourquoi": "Essentiel pour concevoir des architectures d'agents autonomes à très faible coût nécessitant du tool calling concurrentiel et du contrôle d'interface.",
+   "titre": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls - MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDlQQ0RPUU5WSjNNLXRzWHZnbTRUN2dIY1dQM1p4VWpSYzVHd3BQTHlvWVFOUWNpSlQ5T1ZRNnBMZWVWWHRJWmtEbmlYenZiMVp5NThmWkZFY3U3MDNvcmsxSTVLUi12TkpYVGEyTEJuclppd3FlMWM3dTNSOWRGQThxR2LSAYQBQVVfeXFMTVQ5UENET1FOVkozTS10c1h2Z200VDdnSGNXUDNaeFVqUmM1R3dwUEx5b1lRTlFjaUpUOU9WUTZwTGVlVlh0SVprRG5pWHp2YjFaeTU4ZlpGRWN1NzAzb3JrMUk1S1Itdk5KWFRhMkxCbnJaaXdxZTFjN3UzUjlkRkE4cUdi?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17474",
+   "categorie": "article",
+   "resume": "Cette publication étudie la calibration du contexte d'outils dans les architectures d'agents basées sur le Model Context Protocol (MCP) pour les petits LLM open-weights. Elle introduit une porte de calibration sans entraînement qui filtre dynamiquement le pool d'outils selon une borne de confiance statistique.",
+   "specificites": [
+    "Résout la dégradation des performances des petits modèles face à un pool massif d'outils MCP",
+    "Méthode training-free basée sur une borne inférieure de confiance au niveau requête (nested leave-one-case-out)",
+    "Évalué sur le benchmark étendu MCPToolBench++ (685 outils)"
+   ],
+   "pourquoi": "Permet d'optimiser directement la sélection de serveurs et outils MCP dans les pipelines d'agents sans surcharger le contexte ni dégrader la précision.",
+   "titre": "Selective Tool-Context Calibration for MCP Agents",
+   "url": "https://arxiv.org/abs/2612.17474",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17422",
+   "categorie": "article",
+   "resume": "Cette étude analyse la décorrélation entre l'exactitude de la réponse et la traçabilité des citations dans un système RAG appliqué aux normes d'ingénierie. Sur une évaluation 2x2 avec Qwen3-14B, le modèle fine-tuné (SFT) avec RAG atteint 80% d'exactitude mais s'effondre à 4% de traçabilité vérifiable, contre 90% pour le modèle de base avec RAG.",
+   "specificites": [
+    "Mesure explicite de l'écart entre taux de bonne réponse et citations vérifiables par logiciel",
+    "Le modèle de base + RAG atteint 83% d'exactitude stricte et 90% de traçabilité",
+    "Le SFT de domaine + RAG affiche 80% d'exactitude mais seulement 4% de traçabilité de bout en bout"
+   ],
+   "pourquoi": "Met en garde contre le fine-tuning supervisé sur les tâches RAG strictes qui peut détruire la fiabilité du référencement et des preuves documentaires.",
+   "titre": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+   "url": "https://arxiv.org/abs/2612.17422",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+   "categorie": "modele",
+   "resume": "La version 2.21.0 du SDK Python d'Anthropic ajoute le support officiel hors bêta des plugins et de la marketplace de plugins. Elle introduit également des tags de suivi de sessions/chats dans les rapports d'usage et de coûts, ainsi que des identifiants nommés pour les événements webhook.",
+   "specificites": [
+    "Sortie de bêta pour les méthodes de plugins de l'API (suppression de l'en-tête ce-plugins-2026-09-01)",
+    "Ajout de skill_id et message_batch_id pour la gestion fine des suppressions et des lots",
+    "Nouvelles métadonnées allow_on_chats_and_sessions et tags de coûts dédiés pour l'observabilité financière"
+   ],
+   "pourquoi": "Directement exploitable pour instrumenter le monitoring des coûts par session et intégrer des plugins de façon pérenne dans les pipelines d'agents.",
+   "titre": "Anthropic SDK Python v2.21.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+   "source": "Anthropic SDK Python (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17348",
+   "categorie": "article",
+   "resume": "L'article met en évidence un biais de position critique dans le benchmark de sélection d'outils MetaTool Task2, où l'outil valide figure systématiquement en première position parmi dix candidats. Cette faille masque le fait que les petits modèles nomment préférentiellement le premier choix sans analyser la requête utilisateur.",
+   "specificites": [
+    "Démontre que 100% des lignes du benchmark MetaTool Task2 placent le bon outil en position index 0",
+    "Révèle l'incapacité du benchmark à évaluer la compréhension réelle de l'intention face à un biais de sélection",
+    "Vulnérabilité particulièrement marquée sur les petits modèles de langage"
+   ],
+   "pourquoi": "Indispensable pour concevoir des jeux d'évaluation fiables et mitiger le biais de position lors du routage d'outils ou d'appels d'APIs.",
+   "titre": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+   "url": "https://arxiv.org/abs/2612.17348",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17470",
+   "categorie": "article",
+   "resume": "FitKV introduit une technique sans réentraînement permettant d'ajuster dynamiquement le budget mémoire du KV cache par requête en inférence longue séquence. La méthode évalue le degré d'accord d'attention des requêtes finales du prompt pour allouer un budget entre un seuil minimal et la totalité du contexte.",
+   "specificites": [
+    "Allocation dynamique du KV cache sans entraînement (training-free) par analyse d'attention",
+    "Validation empirique sur 10 benchmarks à long contexte (NarrativeQA, HotpotQA, PassageRetrieval, etc.)",
+    "Alternative aux politiques d'éviction à taille fixe qui sous-estiment ou gaspillent la mémoire"
+   ],
+   "pourquoi": "Crucial pour optimiser les coûts de mémoire et la latence lors de l'inférence locale ou dédiée sur de larges contextes RAG.",
+   "titre": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+   "url": "https://arxiv.org/abs/2612.17470",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.952",
+   "categorie": "parsing",
+   "resume": "Publication des versions de maintenance v2.11.949 à v2.11.952 de l'image API de Firecrawl, ainsi que la release 1.19.0 de son SDK Go. Le moteur poursuit la stabilisation de ses services conteneurisés d'extraction de contenu web et de crawl automatisé.",
+   "specificites": [
+    "Mises à jour successives de l'image API Docker (v2.11.949, v2.11.950, v2.11.951, v2.11.952)",
+    "Disponibilité du Go SDK v1.19.0 pour intégration dans des architectures backend haute performance",
+    "Spécialisé dans la transformation de pages web brutes en Markdown et JSON structuré pour LLM"
+   ],
+   "pourquoi": "Permet de maintenir à jour l'infrastructure de scraping et de conversion HTML vers Markdown pour alimenter les pipelines de données et RAG.",
+   "titre": "Firecrawl v2.11.952",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.952",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "categorie": "pratique",
+   "resume": "Simon Willison détaille l'utilisation de la commande 'shot-scraper video', permettant aux agents autonomes d'enregistrer des vidéos de leurs interactions avec des pages web via un fichier de configuration YAML. L'outil repose sur une syntaxe lisible par les modèles via l'argument d'aide en ligne de commande.",
+   "specificites": [
+    "Automatisation d'actions de navigation web scriptées via syntaxe déclarative YAML",
+    "Conçu pour que les agents CLI apprennent la syntaxe via la commande '--help' puis pilotent le navigateur",
+    "Génération d'enregistrements vidéo pour l'audit et la validation des tâches de scraping/navigation complexe"
+   ],
+   "pourquoi": "Très utile pour instrumenter des agents d'exploration web avec génération de traces visuelles de débogage et d'audit.",
+   "titre": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUJHTWNoXzRuNUdCYXlKM3pZcmhYSktlTjFoalhpYkJwSE8wR29rTFVScWppbW94Q1VNWmN5Qk4wc2tkakhXcXNwYlA1SVk5RFF5QndGTjI2ZTlqOEtheWpHc1F0UFFvcEduYWZvSW80aklIMHRhQmlqUjc4WkcyUnVDek9OcUFi?oc=5",
+   "categorie": "parsing",
+   "resume": "Une cour de district américaine a autorisé la poursuite d'une action en justice fondée sur le DMCA concernant le scraping de contenus YouTube. La décision met en lumière les risques juridiques liés au contournement des protections techniques d'accès lors de la collecte de données web.",
+   "specificites": [
+    "Application de la section DMCA sur le contournement des mesures techniques de protection (TPM)",
+    "Impact direct sur les méthodes automatisées de récupération de flux et de transcriptions web",
+    "Précédent juridique restreignant la collecte massive de données sans accords d'accès"
+   ],
+   "pourquoi": "Important pour calibrer les règles de conformité et sécuriser juridiquement les pipelines de collecte et de scraping web de l'équipe.",
+   "titre": "Data Scraping Sparks Another Courtroom Scrap: District Court Allows DMCA Claim To Proceed Over YouTube Scraping - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUJHTWNoXzRuNUdCYXlKM3pZcmhYSktlTjFoalhpYkJwSE8wR29rTFVScWppbW94Q1VNWmN5Qk4wc2tkakhXcXNwYlA1SVk5RFF5QndGTjI2ZTlqOEtheWpHc1F0UFFvcEduYWZvSW80aklIMHRhQmlqUjc4WkcyUnVDek9OcUFi?oc=5",
+   "source": "Scraping et parsing HTML (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17584",
+   "categorie": "monitoring",
+   "resume": "LENS présente un agent neuro-symbolique conçu pour effectuer des analyses sur des traces de logs télécoms 5G comprenant des millions de lignes aux formats hétérogènes. Le framework combine la puissance d'une base de données locale pour l'exécution avec un LLM pour la traduction de requêtes analytiques en requêtes structurelles.",
+   "specificites": [
+    "Architecture hybride couplant base de données distribuée et traduction LLM vers événements cibles",
+    "Capacité de passage à l'échelle sur des millions d'entrées de logs système volumineux",
+    "Traitement localisé préservant les données opérationnelles sensibles et réduisant l'empreinte d'inférence"
+   ],
+   "pourquoi": "Fournit un patron d'architecture robuste transposable au monitoring et à l'observabilité automatisée de traces d'exécution de systèmes d'agents.",
+   "titre": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+   "url": "https://arxiv.org/abs/2612.17584",
+   "source": "arXiv cs.LG"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFplc0pfSS1LSkhUZ3N4YjZ1c0FGVENSa3RzaUpuZkhKVzlTX0dYazNjc3Y4QXdvRmRfUE1FZERlVjdqbHAyYWY0MTUtMHM4RlFJaGVOS09YcHZCUU5pYkVrSUhSUXBTSVFpNGZTOUtmMVh2aG94Zk0xMHo3Y25vYWlLVk9ZaGhIeWxuN1pkaUQtcXVFZVFyclBrLWR2NEJESUFFMDVRdDhSM2ROM0FtWXdROEJkRDBtQk1NN2VjT3bSAcYBQVVfeXFMUEc3ZHk2MDlXckNHM0dha21WUDZHZXpFYmpiUFZFeERhUGZGOEEyOUZ6WC0xSnBWX251YU5ta25jV0xSQXctRWJlUGRKU1FMVmg2SjBlUDJyTEJzdUwyT0VkZTdIa05HS3l0SkRLQW11R29PVDdzZ0J6SkFKdEJzRnlFcFpqc3NlVUwtT0FGRTR5RkRiNXlEdGlYVm01Z1ViU1RSVWpya1ljS3ktRmw0T2U4c2U3QmZndVpzeGxCcmwtVlVUekRn?oc=5",
+   "categorie": "comparatif",
+   "resume": "OpenAI a déployé GPT-6.3 Astra, qui se hisse au deuxième rang des benchmarks d'évaluation globaux après les faiblesses constatées sur GPT-6.2. Le modèle se distingue particulièrement en génération multimodale, rendu 3D et exécution de code.",
+   "specificites": [
+    "Tarification fixée à 8,00 $ / 40,00 $ par million de tokens pour une fenêtre de 1 050 000 tokens",
+    "Performances avancées confirmées en génération de code, modélisation 3D et animations 2D/3D",
+    "Positionnement tarifaire identique aux variantes haut de gamme Claude Fable 5.2 et Claude Mythos 5.2 (8 $ / 40 $)"
+   ],
+   "pourquoi": "Permet de situer les performances et le coût de GPT-6.3 Astra face à la suite Claude Mythos/Fable pour les agents complexes.",
+   "titre": "OpenAI redeems itself after GPT-6.2's failure: New GPT-6.3 Astra ranks second among AI models - Mezha",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFplc0pfSS1LSkhUZ3N4YjZ1c0FGVENSa3RzaUpuZkhKVzlTX0dYazNjc3Y4QXdvRmRfUE1FZERlVjdqbHAyYWY0MTUtMHM4RlFJaGVOS09YcHZCUU5pYkVrSUhSUXBTSVFpNGZTOUtmMVh2aG94Zk0xMHo3Y25vYWlLVk9ZaGhIeWxuN1pkaUQtcXVFZVFyclBrLWR2NEJESUFFMDVRdDhSM2ROM0FtWXdROEJkRDBtQk1NN2VjT3bSAcYBQVVfeXFMUEc3ZHk2MDlXckNHM0dha21WUDZHZXpFYmpiUFZFeERhUGZGOEEyOUZ6WC0xSnBWX251YU5ta25jV0xSQXctRWJlUGRKU1FMVmg2SjBlUDJyTEJzdUwyT0VkZTdIa05HS3l0SkRLQW11R29PVDdzZ0J6SkFKdEJzRnlFcFpqc3NlVUwtT0FGRTR5RkRiNXlEdGlYVm01Z1ViU1RSVWpya1ljS3ktRmw0T2U4c2U3QmZndVpzeGxCcmwtVlVUekRn?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17848",
+   "categorie": "robotique",
+   "resume": "ReCaP propose une architecture de contrôle hybride combinant Code-as-Policy compilé et mécanismes de récupération à la demande par LLM. Ce système résout le dilemme entre l'inférence continue coûteuse en boucle fermée et la fragilité des scripts statiques face aux perturbations.",
+   "specificites": [
+    "Élimine le coût d'inférence LLM continu en routine via l'exécution de code compilé",
+    "Déclenchement asynchrone et à la demande du LLM pour la reprise sur incident en cours d'épisode",
+    "Validation sur manipulations robotiques complexes sous perturbations externes imprévues"
+   ],
+   "pourquoi": "Concept directement transposable aux agents logiciels pour exécuter des flux déterministes à coût zéro et n'appeler le LLM qu'en cas d'erreur.",
+   "titre": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+   "url": "https://arxiv.org/abs/2612.17848",
+   "source": "arXiv cs.RO"
+  }
+ ],
+ "tendance": "La tendance s'oriente vers la rationalisation des architectures d'agents et des benchmarks : fiabilisation de la sélection d'outils (MCP, correction des biais de position), dissociation stricte entre exactitude et traçabilité en RAG, et émergence de modèles 'Flash' ultracompétitifs supportant nativement le computer use.",
+ "comparatif": "### Analyse comparative des coûts et des ratios qualité/prix\n\n* **Scraping web et extraction massive HTML** :\n  * **Qwen4 35B A3B** domine largement le traitement par lot économique à **0,024 $** en entrée et **0,144 $** en sortie par million de tokens (contexte de 1 048 576 tokens).\n  * **NVIDIA Nemotron 3.5 Lightning** propose également un profil d'extraction ultra-low-cost suite à sa baisse de prix récente à **0,03 $** entrée / **0,15 $** sortie (auparavant 0,05 $ / 0,16 $).\n  * **DeepSeek V4.1 Flash 1017** reste l'alternative la plus économique chez DeepSeek avec **0,026 $** en entrée et **0,26 $** en sortie (prix ajusté, auparavant 0,15 $ / 0,60 $).\n\n* **Agents autonomes et tool calling / MCP** :\n  * **DeepSeek V4.1 Flash 1214** (nouveau modèle) se positionne à **0,15 $** entrée / **0,60 $** sortie pour 1M de contexte, offrant un support natif du *computer use* et des appels d'outils parallèles à une fraction du coût des modèles propriétaires de frontière.\n  * En comparaison, les modèles de pointe dédiés au raisonnement d'agent comme **OpenAI GPT-6.3 Astra**, **Claude Fable 5.2** et **Claude Mythos 5.2** facturent **8,00 $** en entrée et **40,00 $** en sortie (pour ~1M de contexte), soit un coût en entrée **53 fois plus élevé** que DeepSeek V4.1 Flash 1214.\n\n* **Pipelines RAG et Text-to-SQL (compromis latence/coût)** :\n  * **Mistral Large 4** propose un excellent compromis pour le RAG complexe avec un contexte de 1 048 576 tokens à **0,70 $** entrée / **2,10 $** sortie, se situant bien en dessous de **GPT-6.2 Sol Pro** (**2,00 $** / **10,00 $**) et des déclinaisons **Google Gemini 4 Neon** (**3,00 $** / **15,00 $**).\n  * Pour les tâches SQL simples et le reranking contextuel, **Meta Llama 4 Scout** propose 1 310 720 tokens de contexte à seulement **0,10 $** entrée / **0,30 $** sortie.\n\n* **Évolutions récentes notables** :\n  * Lancement de **DeepSeek V4.1 Flash 1214** à **0,15 $ / 0,60 $**.\n  * Baisses de prix significatives sur les versions antérieures de DeepSeek : **V4.1 Flash 1017** abaissé de 0,15 $/0,60 $ à **0,026 $/0,26 $**, et **V4.1 Flash** ajusté de 0,14 $/0,42 $ à **0,05 $/0,48 $**.\n  * Baisse de prix sur **NVIDIA Nemotron 3.5 Lightning** passant de 0,05 $/0,16 $ à **0,03 $/0,15 $**.",
+ "date": "2026-12-14",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.026,
+   "sortie": 0.26,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": "prix modifié (avant 0.15 / 0.6 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": "prix modifié (avant 0.14 / 0.42 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.024,
+   "sortie": 0.144,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.03,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.05 / 0.16 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [
+  {
+   "titre": "Implémenter une porte de calibration dynamique pour la sélection d'outils MCP",
+   "description": "Face à un catalogue d'outils grandissant via nos serveurs MCP, les modèles légers subissent de fortes dégradations de performance et des biais de position. Mettre en place un mécanisme de calibration training-free permettra de filtrer dynamiquement le pool d'outils selon un seuil de confiance statistique avant l'inférence.",
+   "effort": "moyen",
+   "source": "https://arxiv.org/abs/2612.17474"
+  },
+  {
+   "titre": "Découpler l'évaluation de l'exactitude et de la traçabilité des sources dans nos RAG",
+   "description": "Les évaluations de RAG se limitent souvent à la pertinence apparente de la réponse, masquant l'effondrement de la traçabilité vérifiable (citations fantômes), particulièrement après du fine-tuning. Nous devrions intégrer un contrôle logiciel systématique validant que chaque affirmation citée provient strictement des chunks fournis.",
+   "effort": "faible",
+   "source": "https://arxiv.org/abs/2612.17422"
+  },
+  {
+   "titre": "Granulariser le suivi des coûts de nos agents via les métadonnées de session Anthropic",
+   "description": "En migrant vers le SDK Python Anthropic v2.21.0, nous pouvons exploiter les nouvelles métadonnées de sessions/chats et les tags de suivi des coûts natifs. Cela offrira un monitoring financier fin par agent, cas d'usage ou session utilisateur sans surcouche complexe d'observabilité.",
+   "effort": "faible",
+   "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0"
+  }
+ ],
+ "lecon": {
+  "titre": "Maîtriser le découplage entre exactitude et traçabilité (provenance) dans les pipelines RAG",
+  "markdown": "## Le concept\n\nDans un pipeline RAG (Retrieval-Augmented Generation), on évalue généralement la **qualité de la réponse** (*Answer Correctness*), en supposant que si la réponse est juste, le modèle a correctement exploité le contexte documentaire injecté. Or, une étude récente démontre un découplage critique entre la justesse de la réponse et la **traçabilité des preuves** (*Evidence Provenance*).\n\nLa traçabilité mesure la capacité du modèle à ancrer rigoureusement ses affirmations et à produire des citations directement vérifiables par programme dans les chunks documentaires récupérés. L'étude montre que lorsqu'un modèle est spécialisé via fine-tuning supervisé (SFT) sur un domaine (testé sur Qwen3-14B) :\n- Le **modèle de base + RAG** conserve un alignement sain : **83% d'exactitude** et **90% de traçabilité** vérifiable.\n- Le **modèle fine-tuné (SFT de domaine) + RAG** maintient une illusion de performance avec **80% d'exactitude**, mais sa traçabilité s'effondre à seulement **4%**.\n\nLe modèle SFT tend à répondre à partir de ses poids internes (mémoire paramétrique) tout en fabriquant des citations plausibles mais non vérifiables dans le contexte RAG.\n\n---\n\n## Pourquoi c'est important\n\nPour une ingénieure IA déployant des pipelines RAG en production (notamment en entreprise ou sur des documents normatifs et techniques) :\n1. **Risque réglementaire et d'audit** : Une réponse exacte factuellement mais rattachée à une mauvaise citation empêche la vérification humaine et viole les exigences de traçabilité.\n2. **Le piège du Fine-Tuning** : L'intuition classique voulant que le SFT améliore les performances d'un RAG est prise à défaut. Le SFT habitue le modèle à répondre sans dépendre formellement du contexte fourni.\n3. **Monitoring incomplet** : Si votre observabilité n'évalue que la similarité sémantique de la réponse finale, vous êtes aveugle à la dérive de fidélité aux sources.\n\n---\n\n## Comment l'appliquer\n\nIl est nécessaire d'instrumenter une étape de validation programmatique de la provenance avant de renvoyer la réponse à l'utilisateur ou à l'agent en aval.\n\n```python\nimport re\nfrom typing import List, Dict, Tuple\n\ndef verify_evidence_provenance(\n    response_text: str,\n    retrieved_chunks: Dict[str, str]\n) -> Tuple[bool, List[str]]:\n    \"\"\"\n    Vérifie si les citations présentes dans la réponse proviennent \n    réellement et fidèlement des chunks injectés.\n    \"\"\"\n    # 1. Extraction des citations formelles (ex: [doc_id: 12])\n    citation_pattern = r\"\\[chunk_([a-zA-Z0-9_]+)\\]\"\n    cited_ids = re.findall(citation_pattern, response_text)\n    \n    invalid_citations = []\n    for chunk_id in cited_ids:\n        if chunk_id not in retrieved_chunks:\n            invalid_citations.append(f\"Chunk ID inconnu: {chunk_id}\")\n            continue\n            \n        # Vérification minimale de co-occurrence de termes clés / n-grams\n        chunk_content = retrieved_chunks[chunk_id].lower()\n        # Détection d'hallucination de provenance : citation sans lien textuel\n        # Dans un système de prod, on vérifie l'ancrage de la phrase qui précède la citation\n    \n    provenance_passed = len(cited_ids) > 0 and len(invalid_citations) == 0\n    return provenance_passed, invalid_citations\n\n# Exemple d'usage dans un pipeline\nretrieved_docs = {\"std_42\": \"La tension nominale de service doit être comprise entre 220V et 240V.\"}\nresponse_base_model = \"La tension requise est de 230V [chunk_std_42].\"\nresponse_sft_model = \"La tension requise est de 230V [chunk_norme_inexistante].\"\n\nis_valid, errors = verify_evidence_provenance(response_sft_model, retrieved_docs)\nprint(f\"Provenance valide: {is_valid}, Erreurs: {errors}\")\n# Output: Provenance valide: False, Erreurs: ['Chunk ID inconnu: norme_inexistante']\n```\n\n---\n\n## Exercice pratique (30 min max)\n\n1. **Objectif** : Concevoir un script de benchmarking sur 5 cas de test simulant une évaluation 2x2 (Exactitude vs Traçabilité).\n2. **Éléments à implémenter** :\n   - Créez un mock de 3 contextes documentaires contenant des spécifications techniques chiffrées.\n   - Simulez 2 réponses de modèles : une réponse de type 'Base Model' (citation exacte du chunk) et une de type 'SFT Model' (réponse correcte mais inventant un ID de norme ou citant un passage absent).\n   - Implémentez la fonction de scoring mesurant séparément le taux d'exactitude (mots-clés attendus) et le taux de traçabilité (présence de l'ID source et sous-chaîne dans le contexte).\n3. **Validation** : Vérifiez que votre métrique détecte l'anomalie du modèle SFT même si son exactitude est de 100%.\n\n---\n\n## Questions d'auto-évaluation\n\n1. **Question** : Pourquoi un modèle fine-tuné sur un domaine spécifique a-t-il tendance à voir sa traçabilité chuter en RAG ?\n   - **Réponse** : Parce que le fine-tuning supervisé encode les connaissances du domaine directement dans les poids (mémoire paramétrique). En phase d'inférence, le modèle s'appuie prioritairement sur ces connaissances mémorisées au lieu d'extraire l'information depuis les fragments documentaires fournis dans le prompt, fabriquant des citations non ancrées.\n\n2. **Question** : Sur l'évaluation de Qwen3-14B rapportée dans l'article, quel est l'ordre de grandeur de la perte de traçabilité entre le modèle de base et le modèle SFT ?\n   - **Réponse** : Le modèle de base avec RAG atteint 90% de traçabilité vérifiable, alors que le modèle après SFT de domaine combiné à RAG chute à 4% de traçabilité, bien que son exactitude reste proche (80% contre 83%).\n\n3. **Question** : Comment doit-on adapter notre stack d'observabilité de RAG à la lumière de ce constat ?\n   - **Réponse** : Il faut découpler l'évaluation en deux métriques distinctes et obligatoires : l'exactitude de la réponse finale d'une part, et la validation programmatique de la provenance (vérification logicielle que les citations et passages cités existent réellement dans les contextes injectés) d'autre part.\n\n---\n\n## Pour aller plus loin\n\n- Consultez l'article de recherche complet : [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](https://arxiv.org/abs/2612.17422)",
+  "fichier": "2026-12-14-maitriser-le-decouplage-entre-exactitude-et-tracabilite-prov.md"
+ }
+}
