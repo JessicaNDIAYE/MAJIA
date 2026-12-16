@@ -203,21 +203,21 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.3,
-  "sortie": 1.2,
+  "entree": 0.15,
+  "sortie": 0.6,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.15 / 0.6 $)"
+  "evolution": "prix modifié (avant 0.3 / 1.2 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "fournisseur": "deepseek",
-  "entree": 0.036,
-  "sortie": 0.5,
+  "entree": 0.045,
+  "sortie": 0.25,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.026 / 0.26 $)"
+  "evolution": "prix modifié (avant 0.036 / 0.5 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -247,7 +247,7 @@
   "sortie": 0.5,
   "contexte": 262144,
   "cree": 1797366751,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "qwen/qwen4-35b-a3b",
@@ -347,7 +347,7 @@
   "sortie": 2.2,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": "prix modifié (avant 0.3 / 1.2 $)"
+  "evolution": ""
  },
  {
   "id": "nvidia/nemotron-3-super-120b-a12b",
