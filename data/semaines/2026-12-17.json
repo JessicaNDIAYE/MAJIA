@@ -1,0 +1,532 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+   "categorie": "modele",
+   "resume": "La version v2.1.349 de Claude Code introduit l'abonnement aux événements émis par les serveurs MCP en bêta opt-in. Elle ajoute également la gestion d'un prompt d'authentification lors des appels d'outils via MCP ou connecteur web, ainsi que la variable d'environnement CLAUDE_CODE_WEB_SEARCH_MODEL.",
+   "specificites": [
+    "Support du streaming/souscription aux événements asynchrones issus des serveurs MCP",
+    "Gestion native des défis d'authentification interactive déclenchés par les tool calls",
+    "Paramétrage explicite du modèle dédié à l'exécution et au résumé de scraping web via CLAUDE_CODE_WEB_SEARCH_MODEL",
+    "Plugin Claude Platform intégré pour interroger l'API documentaire en direct"
+   ],
+   "pourquoi": "Cette mise à jour améliore directement l'architecture d'agents connectés via MCP en gérant l'authentification et les événements asynchrones en production.",
+   "titre": "Claude Code v2.1.349",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25259",
+   "categorie": "article",
+   "resume": "L'article présente TRIDENT, un framework pour RAG qui résout le problème de l'inférence post-sélection lors de la vérification de citations. Il garantit le contrôle statistique du taux d'erreur par famille (FWER) via une correction de Bonferroni ou abstention lorsque le support de preuve est incertain.",
+   "specificites": [
+    "Cible le biais statistique lié aux vérificateurs calibrés hors de la politique de retrieval",
+    "Garantie mathématique FWER au niveau de la requête via le module Safe-Cover",
+    "Mécanisme d'abstention explicite évitant les hallucinations de citation",
+    "Optimise l'allocation de contexte pour les étapes de vérification post-retrieval"
+   ],
+   "pourquoi": "Permet de fiabiliser les étapes d'attribution de sources et d'évaluation d'hallucinations dans les pipelines RAG critiques.",
+   "titre": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+   "url": "https://arxiv.org/abs/2612.25259",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25436",
+   "categorie": "article",
+   "resume": "Cette publication démontre que les Process Reward Models (PRMs) sont plus performants pour le RL d'agents multi-tours lorsque les récompenses d'étape sont attribuées rétrospectivement en observant toute la trajectoire future. Les auteurs éliminent le décalage de distribution entre l'observation des labels et la lecture séquentielle du PRM.",
+   "specificites": [
+    "Attribution de récompense par étape (step-level) basée sur l'issue complète (hindsight)",
+    "Correction du décalage directionnel présent dans les approches PRM antérieures",
+    "Amélioration de la convergence du RL pour les politiques d'agents multi-tours",
+    "Idéal pour calibrer le guidage intermédiaire sur des tâches de code ou de requêtes séquentielles"
+   ],
+   "pourquoi": "Apporte une méthodologie rigoureuse pour entraîner et superviser les trajectoires intermédiaires d'agents autonomes complexes.",
+   "titre": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+   "url": "https://arxiv.org/abs/2612.25436",
+   "source": "arXiv cs.LG"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25461",
+   "categorie": "article",
+   "resume": "L'article introduit SkipStop, une approche d'auto-distillation permettant à un modèle de raisonnement de déterminer s'il doit déclencher une réflexion et pendant combien de tokens, sans nécessiter de vérificateur externe de vérité terrain. Une copie figée du modèle sert de superviseur en mesurant la stabilité de la distribution de réponses.",
+   "specificites": [
+    "Supprime le besoin d'un reward model ou verifier de vérité terrain par domaine",
+    "Supervision basée sur l'invariance de la distribution de probabilité de la réponse finale",
+    "Évite la sur-génération de tokens de réflexion (overthinking) sur les requêtes simples",
+    "Réduit la latence et les coûts d'inférence en test-time compute"
+   ],
+   "pourquoi": "Permet de rationaliser l'usage du compute de raisonnement pour réduire les coûts et la latence sur les workflows de parsing et de text-to-SQL.",
+   "titre": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+   "url": "https://arxiv.org/abs/2612.25461",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.971",
+   "categorie": "parsing",
+   "resume": "Firecrawl publie la version image API v2.11.971 de son moteur d'extraction web et de crawl optimisé pour les LLM. Cette mise à jour corrective stabilise le service de conversion HTML/DOM vers Markdown propre pour les agents.",
+   "specificites": [
+    "Mise à jour de l'image de conteneur d'API (v2.11.971)",
+    "Optimisation de la fiabilité du parsing de DOM complexe et dynamique",
+    "Standardisation des retours de contenu structuré pour contextes LLM"
+   ],
+   "pourquoi": "Indispensable pour maintenir à jour l'infrastructure d'ingestion et de scraping web destinée à alimenter les pipelines RAG.",
+   "titre": "Firecrawl v2.11.971",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.971",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+   "categorie": "modele",
+   "resume": "Le SDK Python officiel d'Anthropic passe en version 2.22.0. Il fait passer les destinations de télémétrie en disponibilité générale (GA) et intègre le support des utilisateurs IAM et root pour les appels Bedrock.",
+   "specificites": [
+    "Gestion de l'observabilité : passage des ressources 'telemetry destinations' de la bêta à la GA",
+    "Nouveaux champs de diagnostic sous 'delivery_health.traces' (last_error, last_error_at, last_success_at)",
+    "Ajout des types d'appelants IAM user et root sur le connecteur Amazon Bedrock",
+    "Ajout des identifiants de plugins aux métriques d'analyse d'organisation"
+   ],
+   "pourquoi": "Fournit les briques officielles nécessaires à l'instrumentation et au monitoring robuste des appels Claude en production.",
+   "titre": "Anthropic SDK Python v2.22.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+   "source": "Anthropic SDK Python (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
+   "categorie": "modele",
+   "resume": "Hardware Busters a évalué DeepSeek-V4.1-Flash-1214 face à sa révision 1017 et à Qwen4 sur un cluster de 4x NVIDIA GB10. Le modèle réussit 14/18 sur des tests complexes mais met en évidence un compromis sur la vitesse d'exécution selon les configurations matérielles.",
+   "specificites": [
+    "Score de 14/18 sur la suite de tests intensifs (Hard Tests)",
+    "Déploiement évalué sur nœud 4x NVIDIA GB10",
+    "Mise en évidence d'un compromis précision/débit par rapport à la version 1017 et Qwen4",
+    "Coût catalogue très faible : 0,034 $ / 1M tokens entrée et 0,46 $ / 1M tokens sortie"
+   ],
+   "pourquoi": "Permet d'évaluer la viabilité réelle d'un modèle open-weight ultra-économique pour les tâches de code et d'agents intensifs.",
+   "titre": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "categorie": "pratique",
+   "resume": "Datasette Enrichments ajoute le support de Datasette Agent pour automatiser la configuration et l'exécution d'enrichissements ligne par ligne sur des tables SQLite. L'agent analyse les schémas et suggère des opérations de regex ou de géocodage.",
+   "specificites": [
+    "Application de transformations déterministes et IA par lot (row-by-row) sur des bases SQLite",
+    "Intégration d'un agent capable d'inférer et de paramétrer les règles de transformation",
+    "Idéal pour le nettoyage de données textuelles et l'extraction d'entités structurées post-scraping"
+   ],
+   "pourquoi": "Offre un composant léger et pratique pour le post-traitement et le formatage de données brutes issues du web scraping.",
+   "titre": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OS0FMVlZ3Z1NOcnpPSjFSSHhRaXZiSzZMYnBMdlZJeTZYemdELVFfYTRDTHp2cjFCZVVXWHVFWW9GaDBVc01KWFpCalBMWTN5U09oM1lKSzlBeTd0bEpnUEF4X2R3RDVDUFIyQUVEN05ROThhQkE?oc=5",
+   "categorie": "comparatif",
+   "resume": "Une analyse menée par Artificial Analysis montre que 36 modèles sur 56 testés refusent indûment un prompt anodin mentionnant une 'arme biologique' à base de bonbons. L'étude met en lumière l'excès de zèle des filtres d'alignement sur des prompts inoffensifs.",
+   "specificites": [
+    "Évaluation empirique sur un panel de 56 modèles de langage",
+    "Taux de faux positifs de sécurité de 64,2 % (36 refus non justifiés)",
+    "Mise en évidence des limites des classifieurs d'alignement sur l'analyse sémantique fine",
+    "Impact direct sur la robustesse des agents autonomes confrontés à du texte non nettoyé"
+   ],
+   "pourquoi": "Donnée critique pour anticiper les blocages intempestifs de guardrails lors de l'extraction de données non filtrées du web.",
+   "titre": "36 of 56 AI models refused a harmless candy ‘bioweapon’ prompt, Artificial Analysis finds - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OS0FMVlZ3Z1NOcnpPSjFSSHhRaXZiSzZMYnBMdlZJeTZYemdELVFfYTRDTHp2cjFCZVVXWHVFWW9GaDBVc01KWFpCalBMWTN5U09oM1lKSzlBeTd0bEpnUEF4X2R3RDVDUFIyQUVEN05ROThhQkE?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25287",
+   "categorie": "robotique",
+   "resume": "RUABench est un benchmark mesurant la manipulation dynamique en temps réel pour les agents fondés sur des modèles de fondation. Il démontre que la latence d'inférence des LLM/VLM dégrade drastiquement le taux de succès dès que l'environnement évolue de manière continue.",
+   "specificites": [
+    "Simulation en boucle fermée sans figer l'environnement pendant l'inférence",
+    "Quantification explicite de l'impact des retards de décision sur l'exécution physique",
+    "Validation des limites actuelles des modèles à forte latence pour les tâches temps-réel"
+   ],
+   "pourquoi": "Fournit des métriques concrètes sur l'impact de la latence d'inférence des modèles dans les boucles d'action réactives.",
+   "titre": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.25287",
+   "source": "arXiv cs.RO"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uQ3c4OVFQTERscE9NWkZOeHZma1V1WVZwMjBDMFFFdkl6aWJSakU4RloyeFMwR1pCTzZONF9jS2xOcGhtYU1wWkcxa2I1NEppV0E0aGsxYnQ?oc=5",
+   "categorie": "monitoring",
+   "resume": "TmaxSoft s'associe à Surromind pour co-développer des solutions d'observabilité et d'infrastructure IA destinées aux secteurs de la finance et de la défense. L'accord vise le déploiement de frameworks de supervision fiables sur des systèmes de mission.",
+   "specificites": [
+    "Partenariat ciblant les infrastructures IA critiques et régulées",
+    "Focus sur la gouvernance, la stabilité opérationnelle et le monitoring temps réel",
+    "Intégration d'architectures logicielles middleware avec des modules d'IA d'entreprise"
+   ],
+   "pourquoi": "Illustre la tendance industrielle à coupler middleware robuste et monitoring dédié pour les systèmes IA en environnement contraint.",
+   "titre": "TmaxSoft and Surromind Forge Strategic Partnership to Expand AI Business - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uQ3c4OVFQTERscE9NWkZOeHZma1V1WVZwMjBDMFFFdkl6aWJSakU4RloyeFMwR1pCTzZONF9jS2xOcGhtYU1wWkcxa2I1NEppV0E0aGsxYnQ?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  }
+ ],
+ "tendance": "L'accent technique se déplace vers l'efficience opérationnelle des agents et des pipelines : réduction du surcoût de raisonnement (SkipStop), fiabilisation statistique du RAG (TRIDENT) et contrôle strict des protocoles de communication d'agents (MCP, télémétrie GA). Parallèlement, la guerre des prix sur les modèles légers à long contexte (1M tokens à moins de 0,05 $ / 1M d'entrée) rend l'ingestion massive de données web économiquement viable.",
+ "comparatif": "### Analyse comparative des prix et recommandations par usage\n\n* **Modèles d'entrée de gamme / Traitement de volume (Scraping, parsing HTML massif) :**\n  * **Qwen4 35B A3B** est le modèle le plus économique du benchmark : **0,02 $** / 1M tokens en entrée et **0,15 $** / 1M en sortie (récemment ajusté à la baisse depuis 0,024 / 0,144 $), avec une fenêtre de contexte de **1 048 576 tokens**.\n  * **NVIDIA Nemotron 3.5 Lightning** s'aligne à **0,03 $** en entrée et **0,15 $** en sortie pour 1M de contexte.\n  * **DeepSeek V4.1 Flash 1214** a baissé son coût d'entrée à **0,034 $** (contre 0,15 $ précédemment) avec une sortie à **0,46 $** pour 1M de tokens, en faisant un candidat de premier choix pour l'ingestion de documents bruts.\n\n* **Pipelines RAG et Text-to-SQL (Rapport qualité/prix intermédiaire) :**\n  * **Meta Llama 4 Scout** propose le plus grand contexte (**1 310 720 tokens**) pour seulement **0,10 $** / 1M en entrée et **0,30 $** en sortie, très compétitif pour les volumétries de bases vectorielles.\n  * **Mistral Large 4** reste très attractif dans la catégorie des modèles de premier rang : **0,70 $** en entrée et **2,10 $** en sortie pour 1M de contexte, idéal pour la génération SQL complexe sans exploser le budget.\n  * **Qwen4 Max** se positionne à **1,425 $** entrée / **4,275 $** sortie (1M ctx), offrant une alternative économique face aux frontières propriétaires.\n\n* **Agents autonomes et orchestration complexe :**\n  * **OpenAI GPT-6.2 Sol Pro** propose un compromis intermédiaire intéressant à **2,00 $** entrée / **10,00 $** sortie pour 1 050 000 tokens.\n  * Les modèles haut de gamme propriétaires (**Claude Mythos 5.2 / Fable 5.2** et **GPT-6.3 Astra / 6.2 Astra**) se stabilisent à **8,00 $** entrée et **40,00 $** sortie pour 1M de contexte. Les anciennes versions Mythos 5 et 5.1 restent à **10,00 $ / 50,00 $**.\n\n* **Changements récents constatés :**\n  * Baisse de prix agressive sur **DeepSeek V4.1 Flash 1214** (entrée passée de 0,15 $ à **0,034 $**).\n  * Réduction sur **NVIDIA Nemotron 3 Ultra** : entrée passée de 0,5 $ à **0,30 $**, sortie de 2,2 $ à **1,20 $** (262k ctx).\n  * Ajustement mineur sur **Qwen4 35B A3B** (entrée abaissée à **0,02 $**).\n  * Entrée au catalogue de **Qwen3.8 Omni Flash** à **0,15 $** entrée / **0,47 $** sortie pour 1M de tokens.",
+ "date": "2026-12-17",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "nom": "Mistral: Mistral Medium 3.5",
+   "fournisseur": "mistralai",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 262144,
+   "cree": 1777570439,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "nom": "Mistral: Mistral Small 4",
+   "fournisseur": "mistralai",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 262144,
+   "cree": 1773695685,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.034,
+   "sortie": 0.46,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.15 / 0.6 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.045,
+   "sortie": 0.25,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": "prix modifié (avant 0.024 / 0.144 $)"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.03,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": "prix modifié (avant 0.5 / 2.2 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}

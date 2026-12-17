@@ -203,11 +203,11 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.15,
-  "sortie": 0.6,
+  "entree": 0.034,
+  "sortie": 0.46,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.3 / 1.2 $)"
+  "evolution": "prix modifié (avant 0.15 / 0.6 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -217,7 +217,7 @@
   "sortie": 0.25,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.036 / 0.5 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -240,24 +240,14 @@
   "evolution": ""
  },
  {
-  "id": "qwen/qwen3.8-flash-next",
-  "nom": "Qwen: Qwen3.8 Flash Next",
-  "fournisseur": "qwen",
-  "entree": 0.15,
-  "sortie": 0.5,
-  "contexte": 262144,
-  "cree": 1797366751,
-  "evolution": ""
- },
- {
   "id": "qwen/qwen4-35b-a3b",
   "nom": "Qwen: Qwen4 35B A3B",
   "fournisseur": "qwen",
-  "entree": 0.024,
-  "sortie": 0.144,
+  "entree": 0.02,
+  "sortie": 0.15,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.024 / 0.144 $)"
  },
  {
   "id": "qwen/qwen4-max",
@@ -278,6 +268,16 @@
   "contexte": 1000000,
   "cree": 1790191228,
   "evolution": ""
+ },
+ {
+  "id": "qwen/qwen3.8-omni-flash",
+  "nom": "Qwen: Qwen3.8 Omni Flash",
+  "fournisseur": "qwen",
+  "entree": 0.15,
+  "sortie": 0.47,
+  "contexte": 1000000,
+  "cree": 1789959954,
+  "evolution": "Nouveau"
  },
  {
   "id": "x-ai/grok-4.7",
@@ -343,11 +343,11 @@
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
   "nom": "NVIDIA: Nemotron 3 Ultra",
   "fournisseur": "nvidia",
-  "entree": 0.5,
-  "sortie": 2.2,
+  "entree": 0.3,
+  "sortie": 1.2,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.5 / 2.2 $)"
  },
  {
   "id": "nvidia/nemotron-3-super-120b-a12b",
