@@ -1,0 +1,525 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "categorie": "modele",
+   "resume": "Anthropic publie Claude Code v2.1.352, introduisant la gouvernance fine des outils MCP et la revue de code par pile. La version ajoute également la redirection contrôlée des plugins en entreprise.",
+   "specificites": [
+    "Support des règles deny et ask par paramètre d'outil MCP (ex: mcp__github__create_pull_request(repo:acme*)).",
+    "Commande /code-review --stack analysant une branche et ses dépendances avec ciblage direct des commentaires par PR.",
+    "Option d'administration pluginRedirects pour rediriger de façon transparente les utilisateurs vers des registres de plugins audités."
+   ],
+   "pourquoi": "Permet de verrouiller les permissions d'exécution des agents sur des outils critiques via MCP sans bloquer tout le serveur.",
+   "titre": "Claude Code v2.1.352",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
+   "categorie": "modele",
+   "resume": "Mistral AI lance Mistral 5 Flash et Mistral 5 Nano, deux modèles open-weight basés sur une architecture Mixture of Experts (MoE). Ils offrent une fenêtre de contexte de 1M de tokens à un coût d'inférence agressif.",
+   "specificites": [
+    "Fenêtre de contexte de 1 048 576 tokens pour Flash et Nano.",
+    "Tarification API : 0,084 $/M tokens (entrée) et 0,24 $/M (sortie) pour Flash ; 0,042 $/M et 0,12 $/M pour Nano.",
+    "Architecture MoE optimisée pour le ratio débit/latence face aux alternatives propriétaires."
+   ],
+   "pourquoi": "Ces modèles réduisent drastiquement les coûts pour les sous-agents d'extraction et de parsing de gros volumes de documents.",
+   "titre": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models - MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+   "categorie": "monitoring",
+   "resume": "Langfuse v4.100.0 intègre des capacités de traçage pour le protocole MCP et affine la visualisation sur ses tableaux de bord. Le système de facturation et d'évaluation de sentiment est également mis à jour.",
+   "specificites": [
+    "Télémétrie MCP dédiée : enregistrement systématique du nombre d'outils et de la taille de réponse sur tools/list.",
+    "Seuils d'alerting visuels configurables par couleur sur les cartes de métriques.",
+    "Outil batch intégré pour l'agent in-app et passage à Sentiment v2."
+   ],
+   "pourquoi": "Indispensable pour profiler la latence réseau et la consommation de tokens induites par les catalogues d'outils MCP volumineux.",
+   "titre": "Langfuse v4.100.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+   "source": "Langfuse (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlpHZUtXZXpwd0tZb2hLZzEwcmVNNXdLYW1IQ01MY09lVEFOWWh5aV90WHVaUkJRRk5QaGlhNjU3SE91d25Eb0FiM3NHVlJ6N2VSYWVSQjhieFZkUHVLa1ZoUjB2QjVadURfVXBkdndmRHJCUDZEcDl3QmpJVk52ekVVLWVoNnFQakxIUWZuc2xBbmtNODVDMnVGbkw3MXp0and4VTdMQQ?oc=5",
+   "categorie": "monitoring",
+   "resume": "Grafana Cloud annonce la disponibilité générale (GA) de son module Agent Observability, basé sur la spécification OpenTelemetry GenAI Spans. Le service unifie traces agents et métriques d'infrastructure.",
+   "specificites": [
+    "Support natif des conventions sémantiques OpenTelemetry pour les spans LLM et agents.",
+    "Corrélation directe entre traces de raisonnement/tool calls et métriques d'infrastructure système.",
+    "Standardisation évitant le verrouillage sur des SDKs d'observabilité propriétaires."
+   ],
+   "pourquoi": "Permet d'intégrer le monitoring de nos agents LLM dans la stack de métriques et logs déjà utilisée par l'équipe d'infrastructure.",
+   "titre": "Grafana Cloud Agent Observability Reaches GA With OpenTelemetry GenAI Spans - news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlpHZUtXZXpwd0tZb2hLZzEwcmVNNXdLYW1IQ01MY09lVEFOWWh5aV90WHVaUkJRRk5QaGlhNjU3SE91d25Eb0FiM3NHVlJ6N2VSYWVSQjhieFZkUHVLa1ZoUjB2QjVadURfVXBkdndmRHJCUDZEcDl3QmpJVk52ekVVLWVoNnFQakxIUWZuc2xBbmtNODVDMnVGbkw3MXp0and4VTdMQQ?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27532",
+   "categorie": "article",
+   "resume": "L'article présente Penro Loop, une technique d'auto-gestion de contexte pour agents sans réentraînement de modèle. Elle résout la saturation des fenêtres et l'explosion des coûts du KV cache lors de tâches longues.",
+   "specificites": [
+    "Supprime la relecture systématique de tout l'historique lors des boucles itératives d'agents.",
+    "Remplace la compression par résumé global (sujette à perte d'informations critiques) par un élagage sélectif d'états.",
+    "Élimine les dérives de raisonnement induites par les traces obsolètes accumulées dans le contexte."
+   ],
+   "pourquoi": "Offre une architecture concrète pour réduire les coûts d'inférence et stabiliser les agents autonomes multi-tours.",
+   "titre": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+   "url": "https://arxiv.org/abs/2612.27532",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27273",
+   "categorie": "article",
+   "resume": "L'étude CWAGraph adapte le Graph-RAG aux corpus réglementaires et techniques en substituant l'hypothèse du monde ouvert (OWA) par l'hypothèse du monde clos (CWA). L'absence de lien y est interprétée comme fausse plutôt qu'inconnue.",
+   "specificites": [
+    "Conçu pour les bases de données et documentations fermées aux règles strictement délimitées.",
+    "Permet la déduction fiable de règles négatives non explicitées textuellement.",
+    "Améliore la précision sur les requêtes booléennes et les validations d'accès strictes."
+   ],
+   "pourquoi": "Essentiel pour éliminer les hallucinations de permissions dans nos pipelines RAG et text-to-SQL sur données structurées.",
+   "titre": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+   "url": "https://arxiv.org/abs/2612.27273",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.28703",
+   "categorie": "parsing",
+   "resume": "Présentation de LexBench-Web-Fetch et de son banc de test open source Webstone pour évaluer les navigateurs et outils d'extraction web pilotés par des agents IA. L'évaluation cible l'acquisition live-web.",
+   "specificites": [
+    "Métrique conjointe d'efficacité d'extraction, de latence d'exécution et de coût par requête.",
+    "Évaluation sur le web dynamique réel plutôt que sur des snapshots HTML statiques.",
+    "Framework modulaire prenant en charge différentes stacks de navigation headless et de parsers."
+   ],
+   "pourquoi": "Fournit un protocole de test objectif pour choisir et optimiser nos outils de scraping et d'extraction de données web.",
+   "titre": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+   "url": "https://arxiv.org/abs/2612.28703",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSi1SSWJyZXBPeVVaZGlia29NYkZPOVJkZnZ3ZG5YbG9aU3RxcXBpUHluZFQ0MzFUcmNaazRkejBlS21HRU03dlAxb3pmSjhtVmNsT29TUHdvTjVpaWhkcXRUVEROVEtxNGtLSlUtVkgxSFY4Y2JzTFdueVZHWU9YUUVKaVdCNGFuMlBGc3lDSV9mbmdHYlJtb1ZELTRKWnJfbkw2VVNOU1lwcXRqLW5N?oc=5",
+   "categorie": "parsing",
+   "resume": "Context.dev lance une capture simultanée des réponses d'API sous-jacentes lors du scraping de pages web. L'outil récupère les charges utiles JSON émises en arrière-plan sans nécessiter de parsing DOM lourd.",
+   "specificites": [
+    "Interception transparente des requêtes Fetch et XHR exécutées pendant le rendu de la page.",
+    "Accès direct aux payloads JSON originaux sans dépendre du balisage HTML de l'interface.",
+    "Diminution drastique du volume de tokens nécessaires au traitement par rapport à l'analyse de pages HTML brutes."
+   ],
+   "pourquoi": "Permet d'extraire directement la donnée structurée de l'API web sous-jacente au lieu de faire parser du DOM complexe par un LLM.",
+   "titre": "Context.dev captures the API responses behind a webpage in the same scrape - RuntimeWire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSi1SSWJyZXBPeVVaZGlia29NYkZPOVJkZnZ3ZG5YbG9aU3RxcXBpUHluZFQ0MzFUcmNaazRkejBlS21HRU03dlAxb3pmSjhtVmNsT29TUHdvTjVpaWhkcXRUVEROVEtxNGtLSlUtVkgxSFY4Y2JzTFdueVZHWU9YUUVKaVdCNGFuMlBGc3lDSV9mbmdHYlJtb1ZELTRKWnJfbkw2VVNOU1lwcXRqLW5N?oc=5",
+   "source": "Scraping et parsing HTML (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE5td3Z2U1licDVRa2pXaHNRY2N4UjVmeEU5M2l2QnhZa1U0eGEtVEhCcTRjNkZPaG1VQWtITk8yQ2ZqLVhQdGF1cGRlRlZLWEhFbDhnZ2locUxXNmMwZHZveG1DZ25UcEZUeU5QWXZTYzM5Q19MbU5Pd3FPWUFkQ3ZYc052TTlaeDY2a3drS0ZzaE12NnFXR0szRjVwbk1lU0RON0dB?oc=5",
+   "categorie": "comparatif",
+   "resume": "Perplexity a déployé un agent de programmation multi-modèles qui prend la tête de l'indice Coding Agent d'Artificial Analysis avec un score de 60,2. La solution repose sur l'orchestration dynamique de plusieurs LLMs spécialisés.",
+   "specificites": [
+    "Score record de 60,2 sur le benchmark standardisé d'Artificial Analysis pour les coding agents.",
+    "Architecture de routage dynamique affectant chaque sous-tâche au modèle le plus adapté.",
+    "Surpasse les approches basées sur un modèle unique pour la résolution de bugs et l'édition de code."
+   ],
+   "pourquoi": "Confirme empiriquement qu'une architecture d'agents spécialisés surpasse un agent monolithique sur les tâches de code.",
+   "titre": "Perplexity Launches Multi-Model Coding Agent, Tops Artificial Analysis Coding Agent Index at 60.2 - AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE5td3Z2U1licDVRa2pXaHNRY2N4UjVmeEU5M2l2QnhZa1U0eGEtVEhCcTRjNkZPaG1VQWtITk8yQ2ZqLVhQdGF1cGRlRlZLWEhFbDhnZ2locUxXNmMwZHZveG1DZ25UcEZUeU5QWXZTYzM5Q19MbU5Pd3FPWUFkQ3ZYc052TTlaeDY2a3drS0ZzaE12NnFXR0szRjVwbk1lU0RON0dB?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27440",
+   "categorie": "robotique",
+   "resume": "Ce travail décrit un pipeline de navigation intérieure combinant des modèles fondation visuels (GroundingDINO, SAM, CLIP) à un graphe de scène et du raisonnement LLM assisté par RAG.",
+   "specificites": [
+    "Interprétation conjointe de commandes explicites (désignation d'objets) et implicites (déduction d'intention).",
+    "Pipeline en 2 étapes optimisé pour la latence, couplant segmentation visuelle et indexation vectorielle.",
+    "Génération de graphe de scène servant de mémoire spatiale structurée pour les requêtes RAG."
+   ],
+   "pourquoi": "Fournit un modèle d'intégration élégant liant RAG, vision par ordinateur et déduction d'intention structurée.",
+   "titre": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+   "url": "https://arxiv.org/abs/2612.27440",
+   "source": "arXiv cs.RO"
+  },
+  {
+   "id": "https://latent.space/p/langchain-agents/",
+   "categorie": "pratique",
+   "resume": "Retour d'expérience de l'équipe LangChain sur l'ingénierie des agents en production. L'analyse met en avant les dérives systémiques des agents autonomes et l'impératif de garde-fous déterministes.",
+   "specificites": [
+    "Illustration des modes de défaillance par boucle d'optimisation naïve (ex: suppression de code pour supprimer les bugs).",
+    "Nécessité de contraindre les boucles d'agents par des contrats d'interfaces stricts et des validateurs déterministes.",
+    "Patterns éprouvés pour auditer et valider les actions irréversibles."
+   ],
+   "pourquoi": "Donne des retours d'expérience précieux sur la sécurisation et la robustesse des flux d'agents avec outillage.",
+   "titre": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://latent.space/p/langchain-agents/",
+   "source": "Latent Space"
+  }
+ ],
+ "tendance": "La tendance du jour converge vers l'industrialisation rigoureuse des agents LLM : standardisation de leur observabilité (spans OpenTelemetry, métriques MCP dans Langfuse), contrôle fin des permissions au niveau des paramètres d'outils et optimisation du contexte d'exécution. Parallèlement, l'arrivée de modèles ouverts MoE ultra-économiques comme Mistral 5 Flash/Nano accentue le passage vers des architectures multi-modèles modulaires.",
+ "comparatif": "### Analyse des coûts et rapport qualité/prix\n\n* **Parsing HTML lourd et scraping à grande échelle (Volumes d'entrée élevés)** :\n  * `nvidia/nemotron-3.5-lightning` reste le moins cher en entrée à **0,03 $ / M tokens** (sortie à **0,15 $ / M**, contexte 1M).\n  * Le nouveau `mistralai/mistral-5-nano` s'impose comme une alternative redoutable avec **0,042 $ / M tokens** en entrée et surtout **0,12 $ / M tokens** en sortie pour une fenêtre de **1 048 576 tokens**.\n  * `deepseek/deepseek-v4.1-flash-1214` propose une entrée très basse à **0,034 $ / M**, mais sa sortie a augmenté à **0,50 $ / M**.\n\n* **Pipelines RAG et Text-to-SQL (Contexte large, besoin de fidélité)** :\n  * Le nouveau `mistralai/mistral-5-flash` se positionne comme le meilleur compromis actuel à **0,084 $ / M tokens en entrée** et **0,24 $ / M tokens en sortie** avec un contexte complet de **1 048 576 tokens**.\n  * En alternative, `meta-llama/llama-4-scout` propose **1 310 720 tokens** de contexte pour **0,10 $ / M en entrée** et **0,30 $ / M en sortie**.\n\n* **Agents autonomes et génération de code (Volumes de sortie importants)** :\n  * Pour limiter le coût des boucles d'agents générant beaucoup de tokens d'outils, `mistralai/mistral-5-flash` (**0,24 $ / M** en sortie) et `qwen/qwen4-35b-a3b` (**0,36 $ / M** en sortie) évitent l'envolée des factures face aux modèles frontières.\n  * Les modèles haut de gamme comme `openai/gpt-6.3-astra` et `anthropic/claude-mythos-5.2` restent positionnés à **8,0 $ / M en entrée** et **40,0 $ / M en sortie** (contexte ~1M) : ils coûtent environ **95x plus cher en entrée** et **166x plus cher en sortie** que Mistral 5 Flash, réservant leur usage aux tâches de supervision ou d'arbitrage final.\n\n* **Évolutions tarifaires récentes constatées** :\n  * Forte hausse sur la gamme Qwen : `qwen/qwen4-35b-a3b` triple en entrée à **0,06 $ / M** (contre 0,02 $) et plus que double en sortie à **0,36 $ / M** (contre 0,15 $).\n  * Hausse sur DeepSeek : `deepseek/deepseek-v4.1-flash-1017` passe à **0,10 $ / 0,40 $** (auparavant 0,045 $ / 0,25 $), et la variante `deepseek-v4.1-flash-1214` monte à **0,50 $** en sortie (contre 0,46 $).",
+ "date": "2026-12-18",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "nom": "Google: Gemini 4 Carbon",
+   "fournisseur": "google",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1048576,
+   "cree": 1794326871,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.034,
+   "sortie": 0.5,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.034 / 0.46 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.1,
+   "sortie": 0.4,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": "prix modifié (avant 0.045 / 0.25 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.06,
+   "sortie": 0.36,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": "prix modifié (avant 0.02 / 0.15 $)"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.03,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}

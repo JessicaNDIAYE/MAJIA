@@ -120,6 +120,26 @@
   "evolution": ""
  },
  {
+  "id": "mistralai/mistral-5-flash",
+  "nom": "Mistral: Mistral 5 Flash",
+  "fournisseur": "mistralai",
+  "entree": 0.084,
+  "sortie": 0.24,
+  "contexte": 1048576,
+  "cree": 1797522689,
+  "evolution": "Nouveau"
+ },
+ {
+  "id": "mistralai/mistral-5-nano",
+  "nom": "Mistral: Mistral 5 Nano",
+  "fournisseur": "mistralai",
+  "entree": 0.042,
+  "sortie": 0.12,
+  "contexte": 1048576,
+  "cree": 1797522689,
+  "evolution": "Nouveau"
+ },
+ {
   "id": "mistralai/pixtral-large-2502",
   "nom": "Mistral: Pixtral Large 2502",
   "fournisseur": "mistralai",
@@ -137,26 +157,6 @@
   "sortie": 2.1,
   "contexte": 1048576,
   "cree": 1791294122,
-  "evolution": ""
- },
- {
-  "id": "mistralai/mistral-medium-3-5",
-  "nom": "Mistral: Mistral Medium 3.5",
-  "fournisseur": "mistralai",
-  "entree": 1.5,
-  "sortie": 7.5,
-  "contexte": 262144,
-  "cree": 1777570439,
-  "evolution": ""
- },
- {
-  "id": "mistralai/mistral-small-2603",
-  "nom": "Mistral: Mistral Small 4",
-  "fournisseur": "mistralai",
-  "entree": 0.15,
-  "sortie": 0.6,
-  "contexte": 262144,
-  "cree": 1773695685,
   "evolution": ""
  },
  {
@@ -204,20 +204,20 @@
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
   "entree": 0.034,
-  "sortie": 0.46,
+  "sortie": 0.5,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.15 / 0.6 $)"
+  "evolution": "prix modifié (avant 0.034 / 0.46 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "fournisseur": "deepseek",
-  "entree": 0.045,
-  "sortie": 0.25,
+  "entree": 0.1,
+  "sortie": 0.4,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.045 / 0.25 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -243,11 +243,11 @@
   "id": "qwen/qwen4-35b-a3b",
   "nom": "Qwen: Qwen4 35B A3B",
   "fournisseur": "qwen",
-  "entree": 0.02,
-  "sortie": 0.15,
+  "entree": 0.06,
+  "sortie": 0.36,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": "prix modifié (avant 0.024 / 0.144 $)"
+  "evolution": "prix modifié (avant 0.02 / 0.15 $)"
  },
  {
   "id": "qwen/qwen4-max",
@@ -277,7 +277,7 @@
   "sortie": 0.47,
   "contexte": 1000000,
   "cree": 1789959954,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "x-ai/grok-4.7",
@@ -347,7 +347,7 @@
   "sortie": 1.2,
   "contexte": 262144,
   "cree": 1780551208,
-  "evolution": "prix modifié (avant 0.5 / 2.2 $)"
+  "evolution": ""
  },
  {
   "id": "nvidia/nemotron-3-super-120b-a12b",
