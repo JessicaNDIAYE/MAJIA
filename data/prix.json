@@ -80,6 +80,16 @@
   "evolution": ""
  },
  {
+  "id": "google/gemini-helium",
+  "nom": "Google: Gemini Helium",
+  "fournisseur": "google",
+  "entree": 1.5,
+  "sortie": 7.5,
+  "contexte": 1048576,
+  "cree": 1797612338,
+  "evolution": "Nouveau"
+ },
+ {
   "id": "google/gemini-nano-banana-3",
   "nom": "Google: Nano Banana 3",
   "fournisseur": "google",
@@ -110,16 +120,6 @@
   "evolution": ""
  },
  {
-  "id": "google/gemini-4-carbon",
-  "nom": "Google: Gemini 4 Carbon",
-  "fournisseur": "google",
-  "entree": 4.0,
-  "sortie": 20.0,
-  "contexte": 1048576,
-  "cree": 1794326871,
-  "evolution": ""
- },
- {
   "id": "mistralai/mistral-5-flash",
   "nom": "Mistral: Mistral 5 Flash",
   "fournisseur": "mistralai",
@@ -127,7 +127,7 @@
   "sortie": 0.24,
   "contexte": 1048576,
   "cree": 1797522689,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "mistralai/mistral-5-nano",
@@ -137,7 +137,7 @@
   "sortie": 0.12,
   "contexte": 1048576,
   "cree": 1797522689,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "mistralai/pixtral-large-2502",
@@ -204,10 +204,10 @@
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
   "entree": 0.034,
-  "sortie": 0.5,
+  "sortie": 0.6,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.034 / 0.46 $)"
+  "evolution": "prix modifié (avant 0.034 / 0.5 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -217,7 +217,7 @@
   "sortie": 0.4,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.045 / 0.25 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -243,11 +243,11 @@
   "id": "qwen/qwen4-35b-a3b",
   "nom": "Qwen: Qwen4 35B A3B",
   "fournisseur": "qwen",
-  "entree": 0.06,
-  "sortie": 0.36,
+  "entree": 0.02,
+  "sortie": 0.15,
   "contexte": 1048576,
   "cree": 1796350868,
-  "evolution": "prix modifié (avant 0.02 / 0.15 $)"
+  "evolution": "prix modifié (avant 0.06 / 0.36 $)"
  },
  {
   "id": "qwen/qwen4-max",
@@ -333,11 +333,11 @@
   "id": "nvidia/nemotron-3.5-lightning",
   "nom": "NVIDIA: Nemotron 3.5 Lightning",
   "fournisseur": "nvidia",
-  "entree": 0.03,
-  "sortie": 0.15,
-  "contexte": 1048576,
+  "entree": 0.02,
+  "sortie": 0.096,
+  "contexte": 262144,
   "cree": 1786452751,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.03 / 0.15 $)"
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",

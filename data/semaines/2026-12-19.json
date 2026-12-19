@@ -1,0 +1,539 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+   "categorie": "modele",
+   "resume": "La version 2.23.0 du SDK Python d'Anthropic intègre le support d'images dans les retours d'outils MCP sous l'en-tête mcp-client-2026-11-21. Les objets de résultat d'outils MCP acceptent désormais des blocs polymorphes de texte ou d'image. La release ajoute également l'option safeguards_storage=none pour garantir une politique de rétention de données nulle.",
+   "specificites": [
+    "Passage au protocole mcp-client-2026-11-21 : les payloads mcp_tool_result contiennent désormais des blocs typés texte ou image",
+    "Obligation de valider explicitement le type de bloc dans les parsers d'outils personnalisés",
+    "Ajout du paramètre safeguards_storage='none' sur les workspaces pour la conformité et zéro rétention"
+   ],
+   "pourquoi": "Indispensable pour maintenir vos serveurs MCP et adapter vos pipelines d'agents qui consomment des données multimodales ou traitent des données sensibles.",
+   "titre": "Anthropic SDK Python v2.23.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+   "source": "Anthropic SDK Python (releases)"
+  },
+  {
+   "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "categorie": "modele",
+   "resume": "Anthropic passe en disponibilité générale (GA) l'exécution des compétences (skills) exposées via des serveurs MCP dans Claude Code. L'outil CLI intègre également un nouveau champ earlier_results en mode export JSON pour faciliter le suivi des sous-tâches en arrière-plan. Un raccourci clavier permet de refuser interactivement l'exécution de commandes non autorisées.",
+   "specificites": [
+    "Disponibilité générale des skills via serveurs MCP",
+    "Ajout du champ earlier_results avec le flag --output-format json pour auditer les tours d'exécution des tâches de fond",
+    "Contrôle d'accès interactif par ctrl+x d pour rejeter les commandes bloquées sans casser la session"
+   ],
+   "pourquoi": "Facilite l'observabilité et le chaînage d'outils MCP au sein de vos agents de développement et d'automatisation.",
+   "titre": "Claude Code v2.1.353",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "source": "Claude Code (releases)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByTnliWmszMUM1ZjJKWUROaVJ1ZUlabDJMSnNrbzNjQmxaNk5jUURvNmxKTjhvM3FhaWoxeGFnY1pnX282RXh1QVJ2SFM3OVJ3SHczZUhCOE41WkVvcDctQkZnUVZSTFZycFc3X3l1d0dkd0hRX0Zn?oc=5",
+   "categorie": "modele",
+   "resume": "Les benchmarks comparatifs montrent que DeepSeek V4.1 Flash (version 1214) surpasse Claude Haiku 5.5 pour un coût réduit des deux tiers. Le modèle conserve une fenêtre de contexte de 1 048 576 tokens avec une tarification agressive. Il s'impose comme une alternative directe pour les pipelines de code et de traitement structuré.",
+   "specificites": [
+    "Tarif de 0,034 $ / million de tokens en entrée et 0,60 $ en sortie pour 1M de tokens de contexte",
+    "Coût global estimé au tiers de celui de Claude Haiku 5.5",
+    "Capacités de génération de code et de traitement rapide optimisées sur les contextes longs"
+   ],
+   "pourquoi": "Permet de réduire massivement le coût de vos flux d'extraction web, de parsing HTML et d'agents de triage sans sacrifier la précision.",
+   "titre": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost - The New Stack",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByTnliWmszMUM1ZjJKWUROaVJ1ZUlabDJMSnNrbzNjQmxaNk5jUURvNmxKTjhvM3FhaWoxeGFnY1pnX282RXh1QVJ2SFM3OVJ3SHczZUhCOE41WkVvcDctQkZnUVZSTFZycFc3X3l1d0dkd0hRX0Zn?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIVFdTRFRxb2pQY2hyS2Y1ZENES3hNQm1VVlZaR2V6M1hZdnpwUHRoc2ZaZURLZm5ENV84TElOMHoxQ015Qy1CQU5NUDZiRk11Q1JBUFVkVDM1NzBkOGMxUDJSWWVNT1VFWGVPZi1SdFR6UjBtUy05UnlaQnFKUQ?oc=5",
+   "categorie": "comparatif",
+   "resume": "D'après l'index d'Artificial Analysis, le nouveau Gemini Helium égale les scores de Claude Opus 5.5 pour environ un tiers de son prix par tâche. Le modèle est facturé 1,50 $ en entrée et 7,50 $ en sortie par million de tokens avec 1M de tokens de contexte. Il dépasse également GPT-6.1 Terra sur les benchmarks de raisonnement complexe.",
+   "specificites": [
+    "Prix catalogue de 1,50 $ / 7,50 $ par million de tokens (entrée / sortie)",
+    "Fenêtre de contexte native de 1 048 576 tokens",
+    "Performances mesurées au niveau des modèles de raisonnement lourds (Opus 5.5) pour une fraction du coût d'inférence"
+   ],
+   "pourquoi": "Idéal pour réarchitecturer vos agents de text-to-SQL et RAG complexe qui nécessitaient jusqu'ici des modèles frontières facturés plus de 8 $/M tokens.",
+   "titre": "Google's Gemini Helium matches Claude Opus 5.5 on Intelligence Index at about one-third the cost - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIVFdTRFRxb2pQY2hyS2Y1ZENES3hNQm1VVlZaR2V6M1hZdnpwUHRoc2ZaZURLZm5ENV84TElOMHoxQ015Qy1CQU5NUDZiRk11Q1JBUFVkVDM1NzBkOGMxUDJSWWVNT1VFWGVPZi1SdFR6UjBtUy05UnlaQnFKUQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSVWo5eExYTGQ4MlF6YThUb2Jsd3lDNTN3OVEyOHpCMjVObXlfcFdCaHNERHo1S0dMWUdBQzF0azM3a2htdG9nNUNZNUtBbmVFNkcwN0hDdFhJZmJldFlFN2Izb0JrMk5VdloweS13b3VDT0hfM2NrWXA1MA?oc=5",
+   "categorie": "comparatif",
+   "resume": "Artificial Analysis alerte sur une hausse des refus injustifiés (over-refusal) affectant les modèles récents lors de l'Intelligence Index v5.1, où les scores moyens chutent de 3 points. Les alignements de sécurité trop stricts bloquent des requêtes inoffensives de code ou d'extraction. Ce comportement dégrade directement l'automatisation en production.",
+   "specificites": [
+    "Baisse globale de 3 points constatée sur l'Intelligence Index v5.1",
+    "Refus de requêtes bénignes induit par des filtres de sécurité sur-sensibilisés",
+    "Risque de blocage silencieux dans les chaînes d'appels d'outils et de parsing de données complexes"
+   ],
+   "pourquoi": "Essentiel pour paramétrer vos métriques de monitoring LLM afin de distinguer une panne applicative d'un refus d'alignement non sollicité.",
+   "titre": "Artificial Analysis Flags AI Over-Refusal - remio",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSVWo5eExYTGQ4MlF6YThUb2Jsd3lDNTN3OVEyOHpCMjVObXlfcFdCaHNERHo1S0dMWUdBQzF0azM3a2htdG9nNUNZNUtBbmVFNkcwN0hDdFhJZmJldFlFN2Izb0JrMk5VdloweS13b3VDT0hfM2NrWXA1MA?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.979",
+   "categorie": "parsing",
+   "resume": "Sortie successive des versions v2.11.978 et v2.11.979 de l'image API de Firecrawl, l'outil open-source spécialisé dans le scraping et la conversion de pages web en Markdown pour les LLM. Ces releases mettent à jour les conteneurs d'exécution de l'API de scraping. Elles renforcent la stabilité lors du crawling intensif de sites dynamiques.",
+   "specificites": [
+    "Mise à jour de l'image de conteneur d'API v2.11.979",
+    "Spécialisation dans la conversion du DOM complexe en Markdown exploitable par des agents",
+    "Gestion intégrée du rendu JavaScript et du contournement des blocages de scraping"
+   ],
+   "pourquoi": "À mettre à jour immédiatement dans votre stack pour fiabiliser l'ingestion HTML vers vos bases vectorielles et pipelines RAG.",
+   "titre": "Firecrawl v2.11.979",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.979",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://latent.space/p/databricks-unity-ontology/",
+   "categorie": "pratique",
+   "resume": "Databricks a rendu open-source Unity Ontology, sa couche de contexte sémantique initialement développée pour les agents d'entreprise Genie. Le projet fournit un cadre formel pour structurer les métadonnées, les relations métier et la sémantique au-dessus des entrepôts de données. Cela permet aux LLM de générer des requêtes analytiques sans ambiguïté.",
+   "specificites": [
+    "Open-sourcing du composant d'ontologie issu de Databricks Genie",
+    "Standardisation du contexte métier (métriques, dimensions, relations SQL) accessible aux agents",
+    "Réduction des hallucinations sur les requêtes analytiques en couplant schéma relationnel et définitions métier"
+   ],
+   "pourquoi": "Architecture directement réutilisable pour structurer vos métadonnées de schémas et fiabiliser la précision de vos pipelines text-to-SQL.",
+   "titre": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "url": "https://latent.space/p/databricks-unity-ontology/",
+   "source": "Latent Space"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR1h1RjF5U0Q4eDhZZjZieU1Ma0JPTUVmVjRYeUh2QVpPNmw0empuRUo4cjVBVDV2LUZJVllfZUhvX25lWk5DYXRYUlRUSnctaXhLdDM5Vnl5R3F2dDZVWGF6YlhjV0JlNm9VbGFFT0RBMDRnOGtZYg?oc=5",
+   "categorie": "monitoring",
+   "resume": "Kong déploie la version 2.4 de son module AI Management, qui intègre désormais le routage intelligent des requêtes LLM. La gateway permet d'aiguiller les flux vers différents fournisseurs selon les coûts, les quotas ou la disponibilité opérationnelle. Cette couche centralise également les métriques de latence et la consommation de tokens.",
+   "specificites": [
+    "Routage dynamique et stratégies de fallback intégrées au niveau de la passerelle d'API",
+    "Gestion multi-fournisseurs (OpenAI, Anthropic, hébergement local) sans changer le code applicatif",
+    "Mesure centralisée de la latence, des codes d'erreur et des volumes de tokens consommés"
+   ],
+   "pourquoi": "Offre une solution d'infrastructure éprouvée pour gérer l'observabilité, les bascules automatiques et le contrôle des coûts de vos agents en production.",
+   "titre": "Kong AI Management 2.4 Adds Routing - App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR1h1RjF5U0Q4eDhZZjZieU1Ma0JPTUVmVjRYeUh2QVpPNmw0empuRUo4cjVBVDV2LUZJVllfZUhvX25lWk5DYXRYUlRUSnctaXhLdDM5Vnl5R3F2dDZVWGF6YlhjV0JlNm9VbGFFT0RBMDRnOGtZYg?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "categorie": "modele",
+   "resume": "NVIDIA détaille une architecture modulaire pour Dynamo permettant d'exécuter différents moteurs d'inférence (vLLM, SGLang, TensorRT-LLM) au sein de conteneurs isolés. L'objectif est de maximiser le débit de tokens par seconde en éliminant les goulets d'étranglement de l'hôte et les conflits de dépendances. Le système fluidifie le passage à l'échelle sur clusters GPU.",
+   "specificites": [
+    "Conteneurisation découplée supportant nativement SGLang, vLLM et TensorRT-LLM",
+    "Minimisation des surcoûts d'orchestration pour préserver les gains de débit (tokens/s) sur GPU",
+    "Facilité de benchmarking comparatif direct entre moteurs d'inférence sur le même hardware"
+   ],
+   "pourquoi": "Très utile pour optimiser les performances d'inférence de vos modèles hébergés localement servant au parsing ou au text-to-SQL.",
+   "titre": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "source": "NVIDIA Technical Blog"
+  },
+  {
+   "id": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "categorie": "pratique",
+   "resume": "Une analyse technique détaille la découverte de trois bugs majeurs au sein de Rattle, un parser développé par Anthropic pourtant certifié formellement vérifié. L'article met en lumière les failles situées à la frontière entre les axiomes de la preuve formelle et l'implémentation bas niveau du runtime. Il souligne les risques concrets lors du parsing de langages dédiés aux agents.",
+   "specificites": [
+    "Identification de 3 bugs concrets dans un parser théoriquement prouvé",
+    "Démonstration que les hypothèses formelles non vérifiées en entrée créent des failles au runtime",
+    "Cas pratique sur la robustesse requise lors de l'évaluation de syntaxes générées par LLM"
+   ],
+   "pourquoi": "Rappelle les limites de la validation formelle et l'absolue nécessité de tests différentiels stricts sur vos parsers HTML ou AST de code généré.",
+   "titre": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "source": "Hacker News — IA (front page)"
+  },
+  {
+   "id": "https://huggingface.co/papers/2612.29253",
+   "categorie": "article",
+   "resume": "Le papier présente CodeVerifier, une méthode de vérification générative conçue pour fournir un signal de récompense précoce sur des états de code intermédiaires lors de tâches de programmation à l'échelle d'un dépôt. En évitant d'attendre l'exécution de suites de tests lentes ou d'interroger systématiquement des modèles frontières, la méthode accélère la boucle de correction. Les gains sont mesurables en latence et en efficacité d'échantillonnage.",
+   "specificites": [
+    "Évaluation d'états de code en cours de construction avant exécution de suites de tests complètes",
+    "Suppression des latences causées par l'exécution de benchmarks profonds sur les patches partiels",
+    "Génération de retours intermédiaires réutilisables pour le guidage de l'agent sans surcoût d'API frontière"
+   ],
+   "pourquoi": "Excellente source d'inspiration algorithmique pour concevoir des mécanismes d'auto-évaluation rapides dans vos agents de programmation et de text-to-SQL.",
+   "titre": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+   "url": "https://huggingface.co/papers/2612.29253",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "id": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "categorie": "robotique",
+   "resume": "Boston Dynamics publie les résultats d'un pilote du robot humanoïde Atlas dans l'usine Hyundai en Géorgie pour du séquençage de composants. Bien que le robot ait atteint 98 % de taux de complétion de la tâche, sa vitesse d'exécution s'est avérée deux fois inférieure aux cadences industrielles requises. Des interventions humaines ont encore été nécessaires pour résoudre des cas de blocage.",
+   "specificites": [
+    "98 % de complétion opérationnelle sur une tâche industrielle de logistique de pièces",
+    "Vitesse d'exécution 2x plus lente que le rythme nominal de la chaîne de production",
+    "Nécessité d'intervention humaine résiduelle pour gérer les cas d'échec de préhension"
+   ],
+   "pourquoi": "Fournit un retour chiffré réaliste sur les limites concrètes de l'IA incarnée en milieu industriel sans l'effet vitrine habituel.",
+   "titre": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "source": "The Robot Report"
+  }
+ ],
+ "tendance": "La tendance du jour est marquée par une pression forte sur le ratio coût/performance, illustrée par la montée en puissance de Gemini Helium et DeepSeek V4.1 Flash qui rivalisent avec les modèles haut de gamme historiques pour une fraction de leur prix. En parallèle, l'écosystème outille la production avec la stabilisation de MCP dans les SDK/CLI et l'arrivée de solutions de routage au niveau des passerelles API. Enfin, les retours d'expérience techniques rappellent la nécessité de monitoring rigoureux face aux refus excessifs d'alignement et aux failles des parsers certifiés.",
+ "comparatif": "### Analyse du tableau des prix (au 1M de tokens)\n\n- **Nouveautés majeures :**\n  - Arrivée de `google/gemini-helium` à **1,50 $** en entrée et **7,50 $** en sortie (contexte de 1 048 576 tokens). Il se positionne comme un concurrent direct d'Opus 5.5 tout en étant 5,3 fois moins cher que `anthropic/claude-fable-5.2` (8,0 $ / 40,0 $) et `openai/gpt-6.3-astra` (8,0 $ / 40,0 $).\n\n- **Ajustements de prix récents :**\n  - `deepseek/deepseek-v4.1-flash-1214` a vu son prix de sortie passer de 0,50 $ à **0,60 $** (entrée stable à **0,034 $**, contexte 1M tokens), restant ultra-compétitif.\n  - Baisse spectaculaire sur `qwen/qwen4-35b-a3b` dont l'entrée chute de 0,06 $ à **0,02 $** et la sortie de 0,36 $ à **0,15 $** (contexte 1M tokens).\n  - `nvidia/nemotron-3.5-lightning` baisse également de 0,03 $ / 0,15 $ à **0,02 $ / 0,096 $** (contexte de 262k tokens).\n\n- **Recommandations par cas d'usage :**\n  - **Scraping web & extraction HTML brute :** `nvidia/nemotron-3.5-lightning` (0,02 $ / 0,096 $) et `qwen/qwen4-35b-a3b` (0,02 $ / 0,15 $) dominent le plancher tarifaire, idéaux pour parser de gros volumes de tokens HTML non structurés.\n  - **Traitement de contexte massif & RAG léger :** `deepseek/deepseek-v4.1-flash-1214` (0,034 $ / 0,60 $) et `mistralai/mistral-5-nano` (0,042 $ / 0,12 $) offrent un ratio entrée/contexte imbattable sur des fenêtres de 1M de tokens.\n  - **Agents complexes & Text-to-SQL :** `google/gemini-helium` (1,50 $ / 7,50 $) s'impose comme le meilleur compromis raisonnement/coût, surpassant le rapport qualité/prix de `openai/gpt-6.2-sol-pro` (2,0 $ / 10,0 $) et divisant les coûts par rapport aux modèles premium à 8 $ / 40 $.",
+ "date": "2026-12-19",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.034,
+   "sortie": 0.6,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.034 / 0.5 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.1,
+   "sortie": 0.4,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.48,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": "prix modifié (avant 0.06 / 0.36 $)"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.02,
+   "sortie": 0.096,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.03 / 0.15 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
