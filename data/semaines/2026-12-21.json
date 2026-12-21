@@ -1,0 +1,524 @@
+{
+ "selection": [
+  {
+   "id": "https://arxiv.org/abs/2612.29645",
+   "categorie": "article",
+   "resume": "Présentation de NVIDIA-Labs Open Computer Agent (NOCA), un framework open-source pour l'étude d'agents autonomes interagissant via interface graphique, navigateur et shell tout en isolant les propositions d'actions de leur exécution.",
+   "specificites": [
+    "Sépare les propositions d'actions du modèle des contrôles de sécurité externes.",
+    "Cible les flux de travail complexes non couverts par les API applicatives traditionnelles."
+   ],
+   "pourquoi": "Utile pour concevoir des architectures d'agents LLM sécurisées et robustes manipulant des interfaces.",
+   "titre": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "url": "https://arxiv.org/abs/2612.29645",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaTZERVhyb1FDZ0V0R0pSZXM1eExhV2ctMUMyQ1E3RVY1ZXp3QXRjWFNpWlU0Ym1tUDVRNlBIVl9ScjFIaVNYWlpPWkhVaW92NEtmVDRMbUFBMlpNcmdmUEoyY3lITnE2U3Bsd3NQVXE?oc=5",
+   "categorie": "modele",
+   "resume": "Comparaison entre INTELLECT-4 et DeepSeek V4.1 Pro sur OpenRouter.",
+   "specificites": [
+    "Analyse comparative de l'écosystème open-weights et des performances de déploiement.",
+    "DeepSeek V4.1 Flash tourne sur une puce Ryzen 192 Go à 32 tokens/sec avec un fonctionnement hybride RAM/SSD."
+   ],
+   "pourquoi": "Permet de suivre les performances et contraintes matérielles des modèles ouverts pour l'intégration en interne.",
+   "titre": "INTELLECT-4 vs DeepSeek V4.1 Pro: One Ships, One Is a Name - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaTZERVhyb1FDZ0V0R0pSZXM1eExhV2ctMUMyQ1E3RVY1ZXp3QXRjWFNpWlU0Ym1tUDVRNlBIVl9ScjFIaVNYWlpPWkhVaW92NEtmVDRMbUFBMlpNcmdmUEoyY3lITnE2U3Bsd3NQVXE?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2TEZoN3dyZ043cXIxN2pTRE1LelY5TW40eEpwMEhqN1Rfb2E0UmVhWU9xZG9DQ1BIRm1WYmJCRG9WRjY5dlNUUnVQSno3TVhUYUNGWXpWVE9UVDc2aWJrc21IdTM?oc=5",
+   "categorie": "comparatif",
+   "resume": "Lancement général de Gemini Helium affichant un score de 55 sur Artificial Analysis avec une tarification agressive.",
+   "specificites": [
+    "Prix d'entrée à 1.50 $ / million de tokens et 7.50 $ / million en sortie.",
+    "Fenêtre de contexte de 1 048 576 tokens."
+   ],
+   "pourquoi": "Fournit une alternative économique avec un grand contexte pour les pipelines RAG volumineux.",
+   "titre": "Gemini Helium GA: $1.50/$7.50, 55 on Artificial Analysis - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2TEZoN3dyZ043cXIxN2pTRE1LelY5TW40eEpwMEhqN1Rfb2E0UmVhWU9xZG9DQ1BIRm1WYmJCRG9WRjY5dlNUUnVQSno3TVhUYUNGWXpWVE9UVDc2aWJrc21IdTM?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUYxVWdZSWdjVFpSSkJJRl9YS29XNC1qYzdqbFFFSnZCX3BVbHV5VFVNY2E5UGEtWGRyTjV2Q25jSjJ0UHNDcjhtUUhtR21jV2NFRXhsWEx1OVdFUG9rODBUb2xXUVlqSmFwTlZsSnh6TWsyYVNfUEU5SllRT2FKR2piQ3JFN29hdTItbEZ3?oc=5",
+   "categorie": "monitoring",
+   "resume": "Rapports sectoriels sur la croissance du marché des plateformes AIOps et de l'observabilité.",
+   "specificites": [
+    "Projection de croissance continue du marché des plateformes AIOps sur la décennie.",
+    "Nécessité de surveiller les performances et la latence des systèmes IA en production."
+   ],
+   "pourquoi": "Donne un éclairage macro sur l'évolution des outils de monitoring pour les pipelines d'IA.",
+   "titre": "The AIOps platform market is projected to grow ... - Pluang",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUYxVWdZSWdjVFpSSkJJRl9YS29XNC1qYzdqbFFFSnZCX3BVbHV5VFVNY2E5UGEtWGRyTjV2Q25jSjJ0UHNDcjhtUUhtR21jV2NFRXhsWEx1OVdFUG9rODBUb2xXUVlqSmFwTlZsSnh6TWsyYVNfUEU5SllRT2FKR2piQ3JFN29hdTItbEZ3?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnRlelZyTDY3NVpVYWE0SERQeEoxRHRvX082QnFyNk5kQTZKNWJGbVdPUDdnME1nM3pjQUx2MnpVREFRb01UV2tkLVl2U0NzV2duMHE3UTkzVm5OcHRra3c2U25RYjNzczNQQ2xuSEFERXhkaXNYUHZ2blFDUVZ1bk9ocV9vV0dRb2JZX0I4RjJLU0ZJSDR2Y2JnZmhFREhVd0NPclRZbGFaa1V6b2NDZDc2YjhYZkxrZ3RianpYOHJSdDBhSlZOOW1YTmRRX0lLNVl4STZB?oc=5",
+   "categorie": "modele",
+   "resume": "DeepSeek traite plus de 100 trillions de tokens par jour, plaçant ses derniers modèles en tête d'OpenRouter.",
+   "specificites": [
+    "Volume de traitement supérieur à 100 trillions de tokens quotidiens.",
+    "Domination des trois premières places sur OpenRouter pour la dernière version Flash."
+   ],
+   "pourquoi": "Permet d'évaluer la robustesse et l'adoption à grande échelle des modèles économiques de DeepSeek.",
+   "titre": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week - TechNode",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnRlelZyTDY3NVpVYWE0SERQeEoxRHRvX082QnFyNk5kQTZKNWJGbVdPUDdnME1nM3pjQUx2MnpVREFRb01UV2tkLVl2U0NzV2duMHE3UTkzVm5OcHRra3c2U25RYjNzczNQQ2xuSEFERXhkaXNYUHZ2blFDUVZ1bk9ocV9vV0dRb2JZX0I4RjJLU0ZJSDR2Y2JnZmhFREhVd0NPclRZbGFaa1V6b2NDZDc2YjhYZkxrZ3RianpYOHJSdDBhSlZOOW1YTmRRX0lLNVl4STZB?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPczNjOS1vbXJ5Y21GdkU2V1FzMEd4d3Z4bkpjUW52Yy1HN2F4ekpuSGp0Nm1KN3dDR2dOOEdqUktNVldDRnRBYjluMTYyVjQ5bDRfSHFmV3pXSHU5UlF2SlZkYVJPQmZPOFJmeEZjeG1JaW9ZMklKYzh1cUJFOFBacjNwSGpyTmVKY2JYWVFEbFNPQlRUbmtRaFhrSWxHb29qRUlPcFRGOHFtcXNrZ1BxcWcyNEdNTG9CUnB1Nl93RkxZS1BYczEwYXJucHFmcmtaeGtWQVI2d2ZZTDZDUm9qTQ?oc=5",
+   "categorie": "comparatif",
+   "resume": "Sortie de Mistral 5 Flash Preview, performant parmi les modèles ouverts non chinois, soumis à licence au-delà d'un milliard de dollars de revenus.",
+   "specificites": [
+    "Tarif d'entrée très bas à 0.084 $ et 0.24 $ en sortie par million de tokens.",
+    "Contexte de 1 048 576 tokens."
+   ],
+   "pourquoi": "Offre un excellent compromis coût/performance pour les intégrations nécessitant un contexte étendu à bas coût.",
+   "titre": "Mistral 5 Flash Preview Tops Non-Chinese Open Models, but Firms Above $1B Revenue Must Buy License - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPczNjOS1vbXJ5Y21GdkU2V1FzMEd4d3Z4bkpjUW52Yy1HN2F4ekpuSGp0Nm1KN3dDR2dOOEdqUktNVldDRnRBYjluMTYyVjQ5bDRfSHFmV3pXSHU5UlF2SlZkYVJPQmZPOFJmeEZjeG1JaW9ZMklKYzh1cUJFOFBacjNwSGpyTmVKY2JYWVFEbFNPQlRUbmtRaFhrSWxHb29qRUlPcFRGOHFtcXNrZ1BxcWcyNEdNTG9CUnB1Nl93RkxZS1BYczEwYXJucHFmcmtaeGtWQVI2d2ZZTDZDUm9qTQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.984",
+   "categorie": "parsing",
+   "resume": "Mise à jour v2.11.984 de Firecrawl axée sur les images de l'API de scraping et d'extraction de données web.",
+   "specificites": [
+    "Mise à jour des conteneurs d'API de crawling et de parsing HTML.",
+    "Amélioration des releases continues pour l'extraction structurée de pages web."
+   ],
+   "pourquoi": "Directement utile pour maintenir à jour mes pipelines de scraping web et d'extraction structurée.",
+   "titre": "Firecrawl v2.11.984",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.984",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.30813",
+   "categorie": "parsing",
+   "resume": "Introduction d'IterUI, une méthode d'édition de code visuel local ancrée dans le DOM pour la traduction de captures d'écran UI en code.",
+   "specificites": [
+    "Évite le retraitement global de la page en associant un composant DOM à une mise à jour de code exécutable.",
+    "Cible la correction locale des divergences visuelles générées par les VLM."
+   ],
+   "pourquoi": "Pertinent pour améliorer le parsing et la génération de code web à partir d'interfaces graphiques.",
+   "titre": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+   "url": "https://arxiv.org/abs/2612.30813",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0RLdkc2V2lrSXlma0Nfb3JfUFFUOFRMbW5jQ190TTRGN2YySmpZVjBwRjFnRnFUaFRVbzVWemhFem04SmNHSFlXTzc4RGl5TC1WTEdSbExiTTZJYTcxb3BldF9QZjRZMFh5S1V5cUY1WWJETi1jT3R3b19Oc01IUnVld1M2QQ?oc=5",
+   "categorie": "robotique",
+   "resume": "UBTECH dévoile le framework d'auto-amélioration Thinker-RSI pour le contrôle des robots humanoïdes.",
+   "specificites": [
+    "Apprentissage et optimisation continue intégrés pour les actionneurs humanoïdes.",
+    "Amélioration de la robustesse des boucles de contrôle en temps réel."
+   ],
+   "pourquoi": "Permet de suivre les avancées des architectures d'agents autonomes appliquées à la robotique.",
+   "titre": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control - Pandaily",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0RLdkc2V2lrSXlma0Nfb3JfUFFUOFRMbW5jQ190TTRGN2YySmpZVjBwRjFnRnFUaFRVbzVWemhFem04SmNHSFlXTzc4RGl5TC1WTEdSbExiTTZJYTcxb3BldF9QZjRZMFh5S1V5cUY1WWJETi1jT3R3b19Oc01IUnVld1M2QQ?oc=5",
+   "source": "Robots humanoïdes (actualités)"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "categorie": "pratique",
+   "resume": "Publication du composant web Datasette Lite par Simon Willison, permettant d'exécuter Datasette dans le navigateur via Pyodide et WebAssembly.",
+   "specificites": [
+    "Empaquetage sous forme de package npm installable ou chargeable via CDN.",
+    "Intégration d'un outil de configuration UI pour le prototypage rapide sur des données tabulaires."
+   ],
+   "pourquoi": "Fournit un outil pratique pour explorer et visualiser rapidement des données issues d'extractions web en local.",
+   "titre": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "source": "Simon Willison"
+  }
+ ],
+ "tendance": "La veille technique met en avant la démocratisation de modèles open-weights hautement optimisés (comme DeepSeek V4.1 Flash et Mistral 5 Flash) proposant des coûts d'inférence extrêmement bas et des contextes dépassant le million de tokens. En parallèle, l'écosystème se structure autour de l'ingénierie des agents (agents de navigation sécurisés, édition visuelle DOM) et de l'optimisation des architectures matérielles hybrides RAM/SSD.",
+ "comparatif": "- **Meilleur rapport qualité/prix pour les agents et RAG à fort volume :** `mistralai/mistral-5-flash` se positionne très bas à 0.084 $ en entrée et 0.24 $ en sortie par million de tokens pour un contexte de 1 048 576 tokens, suivi de près par `deepseek/deepseek-v4.1-flash-1214` à 0.034 $ en entrée et 0.60 $ en sortie.\n- **Modèles les moins chers (entrée/sortie) :** `qwen/qwen4-35b-a3b` affiche 0.02 $ en entrée et 0.15 $ en sortie, tandis que `nvidia/nemotron-3.5-lightning` propose 0.025 $ en entrée et 0.10 $ en sortie (contexte 262 144 tokens).\n- **Modèles haut de gamme (propriétaires) :** Les séries `openai/gpt-6.3-astra` et `anthropic/claude-mythos-5` se situent entre 8.00 $ et 10.00 $ en entrée et 40.00 à 50.00 $ en sortie par million de tokens.\n- **Changements récents notables :** Le modèle `deepseek/deepseek-v4.1-flash` a vu son tarif évoluer (précédemment 0.05 $ / 0.48 $) pour atteindre 0.13 $ en entrée et 0.59 $ en sortie.",
+ "date": "2026-12-21",
+ "prix": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "nom": "Anthropic: Claude Mythos 5",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287254,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "nom": "Anthropic: Claude Mythos 5.1",
+   "fournisseur": "anthropic",
+   "entree": 10.0,
+   "sortie": 50.0,
+   "contexte": 1000000,
+   "cree": 1793287252,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "nom": "OpenAI: GPT-6.2 Sol Pro",
+   "fournisseur": "openai",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1050000,
+   "cree": 1794938409,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.034,
+   "sortie": 0.6,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.098,
+   "sortie": 0.294,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.13,
+   "sortie": 0.59,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": "prix modifié (avant 0.05 / 0.48 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.025,
+   "sortie": 0.1,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.02 / 0.096 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [
+  {
+   "titre": "Intégration de Mistral 5 Flash Preview pour l'optimisation des coûts RAG",
+   "description": "Exploiter le contexte de 1M de tokens et la tarification agressive (0.084$/0.24$ par million) de Mistral 5 Flash Preview pour réduire les coûts de nos pipelines RAG à grande échelle tout en respectant notre écosystème open models.",
+   "effort": "moyen",
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPczNjOS1vbXJ5Y21GdkU2V1FzMEd4d3Z4bkpjUW52Yy1HN2F4ekpuSGp0Nm1KN3dDR2dOOEdqUktNVldDRnRBYjluMTYyVjQ5bDRfSHFmV3pXSHU5UlF2SlZkYVJPQmZPOFJmeEZjeG1JaW9ZMklKYzh1cUJFOFBacjNwSGpyTmVKY2JYWVFEbFNPQlRUbmtRaFhrSWxHb29qRUlPcFRGOHFtcXNrZ1BxcWcyNEdNTG9CUnB1Nl93RkxZS1BYczEwYXJucHFmcmtaeGtWQVI2d2ZZTDZDUm9qTQ?oc=5"
+  },
+  {
+   "titre": "Sécurisation de nos agents LLM avec l'approche NOCA",
+   "description": "S'inspirer de NVIDIA-Labs Open Computer Agent (NOCA) pour découpler les propositions d'actions de nos agents de leur exécution réelle, renforçant ainsi la sécurité de nos intégrations shell et navigateur.",
+   "effort": "élevé",
+   "source": "https://arxiv.org/abs/2612.29645"
+  },
+  {
+   "titre": "Mise à jour de notre pipeline de scraping web avec Firecrawl v2.11.984",
+   "description": "Intégrer la dernière version de Firecrawl pour améliorer l'extraction structurée de données et le parsing HTML, notamment grâce aux nouvelles capacités liées aux images.",
+   "effort": "faible",
+   "source": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.984"
+  }
+ ],
+ "lecon": {
+  "titre": "Maîtriser l'architecture des agents sécurisés avec NVIDIA NOCA",
+  "markdown": "## Le concept\nLe framework NVIDIA-Labs Open Computer Agent (NOCA) introduit une architecture de rupture pour les agents autonomes interagissant avec des interfaces graphiques, des navigateurs ou des shells. Sa spécificité majeure réside dans le découplage strict entre la proposition d'action (générée par le LLM) et l'exécution réelle de cette action via des contrôles de sécurité externes.\n\n## Pourquoi c'est important\nEn tant qu'ingénieure construisant des agents LLM et des pipelines RAG, la sécurité à l'exécution est critique. Laisser un modèle LLM exécuter directement des commandes shell ou manipuler un navigateur présente des risques majeurs de failles de type injection de prompt indirecte. NOCA résout ce problème en plaçant une barrière de validation imperméable entre la prise de décision de l'agent et l'environnement cible.\n\n## Comment l'appliquer\nPour appliquer ce principe dans vos agents actuels, structurez votre code de boucle d'agent en deux phases distinctes :\n1. **Génération (Non-privilégiée)** : Le LLM analyse l'état et retourne une structure JSON décrivant l'action souhaitée (ex: `{\"action\": \"click\", \"target\": \"#submit\"}`).\n2. **Exécution (Privilégiée et Validée)** : Un module de contrôle externe analyse le JSON, vérifie les contraintes de sécurité (whitelist d'actions, paramètres autorisés) et exécute l'action de manière isolée.\n\n```python\n# Exemple conceptuel d'isolation des actions\ndef execute_agent_step(llm_response, safety_guardrails):\n    proposed_action = parse_json_action(llm_response)\n    \n    # Validation externe avant exécution\n    if not safety_guardrails.validate(proposed_action):\n        raise SecurityError(\"Action non autorisée par les règles de sécurité.\")\n        \n    return sandbox_environment.run(proposed_action)\n```\n\n## Exercice pratique (30 min max)\n1. Reprenez un agent existant de votre stack qui interagit avec une API ou un outil.\n2. Séparez la logique en créant une fonction de validation intermédiaire (un \"guardrail\") qui bloque toute commande non listée explicitement dans une whitelist.\n3. Testez l'agent avec un prompt malveillant simulant une injection pour vérifier que le filtre bloque l'exécution avant l'appel final.\n\n## Questions d'auto-évaluation\n1. **Quel est l'objectif principal du découplage proposé par NOCA ?**\n   - *Réponse :* Isoler les propositions d'actions du modèle des contrôles de sécurité externes pour éviter l'exécution non contrôlée de commandes.\n2. **Pourquoi est-il risqué de laisser un LLM exécuter directement des actions sur un shell ?**\n   - *Réponse :* En raison des risques d'injections de prompts indirectes capables de détourner le comportement du modèle vers des actions destructrices.\n3. **Comment se positionne cette architecture par rapport aux API traditionnelles ?**\n   - *Réponse :* Elle cible spécifiquement les flux de travail complexes et non structurés qui ne sont pas couverts nativement par les API applicatives traditionnelles.\n\n## Pour aller plus loin\n- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)",
+  "fichier": "2026-12-21-maitriser-l-architecture-des-agents-securises-avec-nvidia-no.md"
+ }
+}

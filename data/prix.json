@@ -217,17 +217,17 @@
   "sortie": 0.294,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.1 / 0.4 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
   "nom": "DeepSeek: DeepSeek V4.1 Flash",
   "fournisseur": "deepseek",
-  "entree": 0.05,
-  "sortie": 0.48,
+  "entree": 0.13,
+  "sortie": 0.59,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.05 / 0.48 $)"
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -333,11 +333,11 @@
   "id": "nvidia/nemotron-3.5-lightning",
   "nom": "NVIDIA: Nemotron 3.5 Lightning",
   "fournisseur": "nvidia",
-  "entree": 0.02,
-  "sortie": 0.096,
+  "entree": 0.025,
+  "sortie": 0.1,
   "contexte": 262144,
   "cree": 1786452751,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.02 / 0.096 $)"
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
