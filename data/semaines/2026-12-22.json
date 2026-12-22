@@ -1,0 +1,480 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0",
+   "categorie": "monitoring",
+   "titre": "Langfuse v4.102.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0",
+   "source": "Langfuse (releases)",
+   "resume": "What's Changed chore(deps): bump the rust-dependencies group across 1 directory with 9 updates by @dependabot [bot] in #22465 fix(web): show API key expiry errors inline and gate forbidden label/member actions (LFE-17647) by @nkabardin in #22455 test(web): anchor topics result windows to now by @nka",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSlNjZlVwT0QxcVNPaW9rb1E2NVZkYThwWHI4dTh4R281c21KN2RURlFfcGVXU3h4Ti1fTGlPajNPakV2aWlyYmRVZG9sRDZUOGh2bldCejVPX193OHpDY9IBXEFVX3lxTE55c29sT3I0MkRnNTZzOF9EVlJwTUx5OHlFZFFDdnlPVi0xUFQ3UGZMakg3SmlWUG0zdHR3V3JMRnFydmc2d1RacXliNTVGbmJrZnV6bkFDR2hyZnE4?oc=5",
+   "categorie": "robotique",
+   "titre": "Humanoid robot struggles in real living room test - Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSlNjZlVwT0QxcVNPaW9rb1E2NVZkYThwWHI4dTh4R281c21KN2RURlFfcGVXU3h4Ti1fTGlPajNPakV2aWlyYmRVZG9sRDZUOGh2bldCejVPX193OHpDY9IBXEFVX3lxTE55c29sT3I0MkRnNTZzOF9EVlJwTUx5OHlFZFFDdnlPVi0xUFQ3UGZMakg3SmlWUG0zdHR3V3JMRnFydmc2d1RacXliNTVGbmJrZnV6bkFDR2hyZnE4?oc=5",
+   "source": "Robots humanoïdes (actualités)",
+   "resume": "Humanoid robot struggles in real living room test &nbsp;&nbsp; Modern Ghana",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5",
+   "categorie": "modele",
+   "titre": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says - Yicai Global",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)",
+   "resume": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says &nbsp;&nbsp; Yicai Global",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1T3loZnZUVmNqdjc0V0w4WlBPQU9iTVZXVmNMbGR2YlI1ZmNHWWR5Q1laUXA1QzNxNktpT2xLOHUzUGR5UW8tNDRBUmd1aUN3YU5EYWQ1WGpWWHVp?oc=5",
+   "categorie": "parsing",
+   "titre": "Best Common Crawl Alternatives: Bright Data & Webz.io - AIMultiple",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1T3loZnZUVmNqdjc0V0w4WlBPQU9iTVZXVmNMbGR2YlI1ZmNHWWR5Q1laUXA1QzNxNktpT2xLOHUzUGR5UW8tNDRBUmd1aUN3YU5EYWQ1WGpWWHVp?oc=5",
+   "source": "Scraping et parsing HTML (actualités)",
+   "resume": "Best Common Crawl Alternatives: Bright Data & Webz.io &nbsp;&nbsp; AIMultiple",
+   "specificites": []
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51002983",
+   "categorie": "pratique",
+   "titre": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "source": "Hacker News — IA (front page)",
+   "resume": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 532 # Comments: 141",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG43Ri1CZ3hBbUJPZmt1T1pieEV2ZDNLTGRFTDF2b0xKeUw3LS03eW0xUUtwSEtSc1BrcmhDR2w4cjVaMjBLYXFMaF9FYWxETXgwelhiUHYxVEFCVXpFX2EwVmJqRjdBNE9BSlZreU9Db25FVWVHWjBndjluNnhiY0ZPWHprUmFGQ3Z6cHpUUEYySDVSVlE?oc=5",
+   "categorie": "comparatif",
+   "titre": "Kunlun Tech Releases Mureka V9.6, Says It Returns to No. 1 on Artificial Analysis Vocal Chart - Pandaily",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG43Ri1CZ3hBbUJPZmt1T1pieEV2ZDNLTGRFTDF2b0xKeUw3LS03eW0xUUtwSEtSc1BrcmhDR2w4cjVaMjBLYXFMaF9FYWxETXgwelhiUHYxVEFCVXpFX2EwVmJqRjdBNE9BSlZreU9Db25FVWVHWjBndjluNnhiY0ZPWHprUmFGQ3Z6cHpUUEYySDVSVlE?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)",
+   "resume": "Kunlun Tech Releases Mureka V9.6, Says It Returns to No. 1 on Artificial Analysis Vocal Chart &nbsp;&nbsp; Pandaily",
+   "specificites": []
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.31455",
+   "categorie": "article",
+   "titre": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+   "url": "https://arxiv.org/abs/2612.31455",
+   "source": "arXiv cs.AI",
+   "resume": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks asse",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTZLOEpFdExXWkczYXhHbkRXNlNDdEtRTFZndWR4YkdBZDhOV3dJUFNtRjFyOXI5a2pDT0U3WFRhc1NjX3MwR014VnVXZE9Gc0QzRUdWM2YwU1ZNdlBLSXdVLVZLUlRhRGE0STZTUkg4TnhLUmxCSllzR3hNaE9PMzc4TU5NazQ2MW5NSTNibHFIVktNVXdtejBGb1dpUGNlbGJyX2x2bU4tVUN0Q0RvNkVKU2ZReXdxd1o5TTMwaw?oc=5",
+   "categorie": "monitoring",
+   "titre": "Can AI-Powered IT Operations Prevent Small Failures from Becoming Global Disruptions? - Nasscom",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTZLOEpFdExXWkczYXhHbkRXNlNDdEtRTFZndWR4YkdBZDhOV3dJUFNtRjFyOXI5a2pDT0U3WFRhc1NjX3MwR014VnVXZE9Gc0QzRUdWM2YwU1ZNdlBLSXdVLVZLUlRhRGE0STZTUkg4TnhLUmxCSllzR3hNaE9PMzc4TU5NazQ2MW5NSTNibHFIVktNVXdtejBGb1dpUGNlbGJyX2x2bU4tVUN0Q0RvNkVKU2ZReXdxd1o5TTMwaw?oc=5",
+   "source": "Observabilité LLM (actualités)",
+   "resume": "Can AI-Powered IT Operations Prevent Small Failures from Becoming Global Disruptions? &nbsp;&nbsp; Nasscom",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzVNVEJvbUJOYzlTTlVPM2RQSlBDN2pXLXNJdzJvWmxBVUgtN3lWMGlLQTJ4cXdMaUJMbmwxdTZsZUdWM1Q2RVJGTkdVZVRnY1UxbF9fRDRsdEN1aS1VUnQwR09nWUprX2ZvR0d5RkpYREZWRGsySzRtQzRDQ0dwUVE3VnFEVU5uTWdZZFh0TWVXSFg4WVhqRUlFQU5GTEhiNmlkWVU5VjZyaE9QV2RMdTZIV1hod3Y0WUE?oc=5",
+   "categorie": "robotique",
+   "titre": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan - AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzVNVEJvbUJOYzlTTlVPM2RQSlBDN2pXLXNJdzJvWmxBVUgtN3lWMGlLQTJ4cXdMaUJMbmwxdTZsZUdWM1Q2RVJGTkdVZVRnY1UxbF9fRDRsdEN1aS1VUnQwR09nWUprX2ZvR0d5RkpYREZWRGsySzRtQzRDQ0dwUVE3VnFEVU5uTWdZZFh0TWVXSFg4WVhqRUlFQU5GTEhiNmlkWVU5VjZyaE9QV2RMdTZIV1hod3Y0WUE?oc=5",
+   "source": "Robots humanoïdes (actualités)",
+   "resume": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan &nbsp;&nbsp; AI Insider",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
+   "categorie": "modele",
+   "titre": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek - Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)",
+   "resume": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek &nbsp;&nbsp; Fello AI",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOExQZDFtX2xXcU5BbXdsdDZhQ29Vdm52NjZ1OVhLYzNqOTc5OFJySkxMWVBNTTJYZFRBQTNHSXVsT2x5STFNU0ZwWVpRRExmWjZMa0dwVnNicGhwd1RBWEhnaTU2RFZxMTVnemdZRk8zal9VS2pJVVhFdGRyV2llT1JSRlk1Q2Q1TF8xdGVTRTBjcjY0S3M2SG1GME9PZ1d3c3dDODlRcmhnV1dEaFZJTERyNThIRGZYeUJfSS1LYzdsRlVW?oc=5",
+   "categorie": "parsing",
+   "titre": "'Sans AI' font: A new digital shield protecting writers from artificial intelligence - وكالة سوا الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOExQZDFtX2xXcU5BbXdsdDZhQ29Vdm52NjZ1OVhLYzNqOTc5OFJySkxMWVBNTTJYZFRBQTNHSXVsT2x5STFNU0ZwWVpRRExmWjZMa0dwVnNicGhwd1RBWEhnaTU2RFZxMTVnemdZRk8zal9VS2pJVVhFdGRyV2llT1JSRlk1Q2Q1TF8xdGVTRTBjcjY0S3M2SG1GME9PZ1d3c3dDODlRcmhnV1dEaFZJTERyNThIRGZYeUJfSS1LYzdsRlVW?oc=5",
+   "source": "Scraping et parsing HTML (actualités)",
+   "resume": "'Sans AI' font: A new digital shield protecting writers from artificial intelligence &nbsp;&nbsp; وكالة سوا الإخبارية",
+   "specificites": []
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51002896",
+   "categorie": "pratique",
+   "titre": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "source": "Hacker News — IA (front page)",
+   "resume": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Th",
+   "specificites": []
+  }
+ ],
+ "comparatif": "",
+ "sans_ia": true,
+ "tendance": "Veille brute : l'IA était indisponible, les extraits viennent directement des sources.",
+ "date": "2026-12-22",
+ "prix": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "nom": "Anthropic: Claude Opus 5.6",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1797877359,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "nom": "Anthropic: Claude Sonnet 5.6",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1797877358,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "nom": "OpenAI: GPT-6.2 Cyber",
+   "fournisseur": "openai",
+   "entree": 40.0,
+   "sortie": 200.0,
+   "contexte": 1050000,
+   "cree": 1797888342,
+   "evolution": "Nouveau"
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.034,
+   "sortie": 0.46,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.034 / 0.6 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.098,
+   "sortie": 0.294,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.13,
+   "sortie": 0.59,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.025,
+   "sortie": 0.1,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}

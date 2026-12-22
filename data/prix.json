@@ -1,5 +1,25 @@
 [
  {
+  "id": "anthropic/claude-opus-5.6",
+  "nom": "Anthropic: Claude Opus 5.6",
+  "fournisseur": "anthropic",
+  "entree": 4.0,
+  "sortie": 20.0,
+  "contexte": 1000000,
+  "cree": 1797877359,
+  "evolution": "Nouveau"
+ },
+ {
+  "id": "anthropic/claude-sonnet-5.6",
+  "nom": "Anthropic: Claude Sonnet 5.6",
+  "fournisseur": "anthropic",
+  "entree": 2.0,
+  "sortie": 10.0,
+  "contexte": 1000000,
+  "cree": 1797877358,
+  "evolution": "Nouveau"
+ },
+ {
   "id": "anthropic/claude-fable-5.2",
   "nom": "Anthropic: Claude Fable 5.2",
   "fournisseur": "anthropic",
@@ -20,24 +40,14 @@
   "evolution": ""
  },
  {
-  "id": "anthropic/claude-mythos-5",
-  "nom": "Anthropic: Claude Mythos 5",
-  "fournisseur": "anthropic",
-  "entree": 10.0,
-  "sortie": 50.0,
-  "contexte": 1000000,
-  "cree": 1793287254,
-  "evolution": ""
- },
- {
-  "id": "anthropic/claude-mythos-5.1",
-  "nom": "Anthropic: Claude Mythos 5.1",
-  "fournisseur": "anthropic",
-  "entree": 10.0,
-  "sortie": 50.0,
-  "contexte": 1000000,
-  "cree": 1793287252,
-  "evolution": ""
+  "id": "openai/gpt-6.2-cyber",
+  "nom": "OpenAI: GPT-6.2 Cyber",
+  "fournisseur": "openai",
+  "entree": 40.0,
+  "sortie": 200.0,
+  "contexte": 1050000,
+  "cree": 1797888342,
+  "evolution": "Nouveau"
  },
  {
   "id": "openai/gpt-6.3-astra",
@@ -67,16 +77,6 @@
   "sortie": 40.0,
   "contexte": 1050000,
   "cree": 1794938423,
-  "evolution": ""
- },
- {
-  "id": "openai/gpt-6.2-sol-pro",
-  "nom": "OpenAI: GPT-6.2 Sol Pro",
-  "fournisseur": "openai",
-  "entree": 2.0,
-  "sortie": 10.0,
-  "contexte": 1050000,
-  "cree": 1794938409,
   "evolution": ""
  },
  {
@@ -204,10 +204,10 @@
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
   "entree": 0.034,
-  "sortie": 0.6,
+  "sortie": 0.46,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.034 / 0.6 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -227,7 +227,7 @@
   "sortie": 0.59,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": "prix modifié (avant 0.05 / 0.48 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -337,7 +337,7 @@
   "sortie": 0.1,
   "contexte": 262144,
   "cree": 1786452751,
-  "evolution": "prix modifié (avant 0.02 / 0.096 $)"
+  "evolution": ""
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
