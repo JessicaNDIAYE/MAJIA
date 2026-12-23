@@ -7,7 +7,7 @@
   "sortie": 20.0,
   "contexte": 1000000,
   "cree": 1797877359,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "anthropic/claude-sonnet-5.6",
@@ -17,7 +17,7 @@
   "sortie": 10.0,
   "contexte": 1000000,
   "cree": 1797877358,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "anthropic/claude-fable-5.2",
@@ -47,7 +47,7 @@
   "sortie": 200.0,
   "contexte": 1050000,
   "cree": 1797888342,
-  "evolution": "Nouveau"
+  "evolution": ""
  },
  {
   "id": "openai/gpt-6.3-astra",
@@ -203,11 +203,11 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.034,
-  "sortie": 0.46,
+  "entree": 0.019,
+  "sortie": 0.13,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.034 / 0.6 $)"
+  "evolution": "prix modifié (avant 0.034 / 0.46 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",

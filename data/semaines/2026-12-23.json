@@ -1,0 +1,527 @@
+{
+ "selection": [
+  {
+   "id": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+   "categorie": "monitoring",
+   "resume": "Langfuse publie la version v4.104.0 de sa plateforme d'observabilité LLM. Cette version ajoute la configuration OpenCode MCP, la découverte automatique de modèles dans l'AI-Gateway et le filtrage des traces sur valeurs manquantes.",
+   "specificites": [
+    "Support d'OpenCode MCP setup et découverte de modèles au niveau de l'AI-Gateway",
+    "Évaluation de code de test sur une session entière (feat evals)",
+    "Correspondance des politiques MCP et règles d'accès au niveau passerelle",
+    "Attente configurable de réplique active (active-replica wait) pour les migrations ClickHouse"
+   ],
+   "pourquoi": "Permet de sécuriser et superviser nos passerelles MCP tout en intégrant des validateurs de code directement au niveau de nos sessions d'agents.",
+   "titre": "Langfuse v4.104.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+   "source": "Langfuse (releases)"
+  },
+  {
+   "id": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+   "categorie": "modele",
+   "resume": "Le SDK Python officiel d'Anthropic passe en v2.25.0 en ajoutant la gestion fine des erreurs de validation de schéma et des mécanismes d'interruption.",
+   "specificites": [
+    "Ajout de `schema_enforcement_failed` dans le type `stop_details` (qui devient une union avec typage explicite)",
+    "Support de l'en-tête bêta `resumption-2026-10-08` et du middleware `BetaAutoResumeMiddleware` pour reprendre une réponse tronquée",
+    "Ajout de `server_timeout_minutes` pour configurer le temps maximal de traitement serveur",
+    "Gestion native des blocs incomplets en mode streaming"
+   ],
+   "pourquoi": "Essentiel pour fiabiliser nos pipelines de tool calling et de text-to-SQL en gérant proprement les échecs de validation de schéma et les reprises de contexte long.",
+   "titre": "Anthropic SDK Python v2.25.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+   "source": "Anthropic SDK Python (releases)"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "categorie": "pratique",
+   "resume": "Simon Willison documente l'instrumentation OpenTelemetry dans Datasette via les plugins d'Alex Garcia pour tracer et optimiser les requêtes SQL lentes sur une base de 7 millions de lignes.",
+   "specificites": [
+    "Visualisation locale des traces SQL avec `datasette-otel-viewer` sans backend lourd",
+    "Export direct des métriques et spans vers des collecteurs standards via `datasette-otel-otlp-exporter`",
+    "Export natif des traces au format JSON et Parquet vers du stockage local ou AWS S3 (`datasette-otel-file-exporter`)"
+   ],
+   "pourquoi": "Donne un pattern concret pour instrumenter nos pipelines text-to-SQL avec OpenTelemetry et analyser la latence d'exécution de nos bases sans dépendance propriétaire.",
+   "titre": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.35696",
+   "categorie": "article",
+   "resume": "Cette étude analyse le post-entraînement des LLM pour l'appel de fonctions (function calling) et démontre que le SFT apporte l'essentiel des gains par rapport à DPO ou GRPO.",
+   "specificites": [
+    "Mise en évidence du piège du faux positif : le modèle appelle un outil en apparence pertinent mais inadapté à la requête",
+    "Démontre que les gains de DPO et GRPO sont marginaux par rapport à un SFT rigoureux axé sur la décision d'abstention d'appel",
+    "Proposition d'un protocole d'entraînement pour apprendre au modèle à rejeter explicitement les outils non qualifiés"
+   ],
+   "pourquoi": "Offre une méthode rigoureuse pour corriger les hallucinations de tool calling dans nos agents sans surcharger le pipeline d'alignement RL.",
+   "titre": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+   "url": "https://arxiv.org/abs/2612.35696",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.35695",
+   "categorie": "article",
+   "resume": "Le papier présente CoPack-Agents, une architecture résolvant les goulets d'étranglement de mémoire et de KV-cache lors du déploiement massif d'agents locaux avec vLLM.",
+   "specificites": [
+    "Identification de la saturation du swap NVMe sous contrainte cgroup v2 (5.0 GiB) dès N=905 microVMs",
+    "Critique de la politique d'éviction LRU de vLLM 0.35.0 qui ignore le cycle de vie réel des agents",
+    "Mise en place d'une planification de cache KV tenant compte des phases d'exécution pour éviter la famine des requêtes à contexte long"
+   ],
+   "pourquoi": "Fournit des solutions concrètes pour optimiser nos infrastructures d'agents locaux multi-tâches sous vLLM et maîtriser l'empreinte mémoire.",
+   "titre": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+   "url": "https://arxiv.org/abs/2612.35695",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.35728",
+   "categorie": "article",
+   "resume": "FinMAS évalue la vulnérabilité des architectures multi-agents face aux injections de prompts indirectes dissimulées dans les données non fiables lues sur le web.",
+   "specificites": [
+    "Benchmark de 57 tâches réalistes couvrant 5 domaines financiers avec altération déterministe d'état",
+    "Modélisation de la séparation des privilèges : agents de scraping/lecture vs agents d'exécution d'actions",
+    "Démontre que la division du travail n'isole pas les agents privilégiés si le contexte transmis est contaminé"
+   ],
+   "pourquoi": "Crucial pour concevoir nos agents de scraping web et d'extraction de données de manière à empêcher l'exécution d'actions non sollicitées via des prompts injectés dans le HTML.",
+   "titre": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.35728",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2603.00084",
+   "categorie": "parsing",
+   "resume": "DeepXiv-SDK propose une interface agentique standardisée pour substituer le parsing brut de pages HTML web et de PDF scientifiques par un accès structuré par API.",
+   "specificites": [
+    "Évite la surconsommation de tokens induite par l'injection directe de code HTML ou de documents bruts dans le contexte",
+    "Réduit la fragilité des extracteurs web causée par les modifications structurelles du DOM",
+    "Fournit aux agents des primitives directes pour l'indexation et la vérification des sources"
+   ],
+   "pourquoi": "Valide l'architecture d'un middleware structuré entre le web brut et l'agent pour réduire drastiquement nos coûts de tokens en extraction.",
+   "titre": "DeepXiv-SDK: An Agentic Data Interface for Scientific Literature",
+   "url": "https://arxiv.org/abs/2603.00084",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zWWZkOVNHekxyT3NlNkpUT01fVC13YVYxSXF3eGtpdGZHdFhWQjNrS3hQRXlFX0dvcktHZ3ViMGJWOENqSGZEUEoyTzNpZnVmRlQ1NHJ4aVFrT21ZeUcxUVlJVDFRdVVfa2kxdFo2STAzbkNHUjZXbzNCSkY?oc=5",
+   "categorie": "comparatif",
+   "resume": "Artificial Analysis révèle une hausse notable des taux de refus (refusal rates) sur les modèles de la famille Claude 5.6 au sein de son Intelligence Index.",
+   "specificites": [
+    "Augmentation mesurée des refus sur des requêtes complexes et techniques par rapport aux versions antérieures",
+    "Impact direct sur les benchmarks synthétiques et les flux de travail automatisés d'ingénierie",
+    "Souligne un compromis accru d'Anthropic en faveur de l'alignement de sécurité au détriment de l'acceptation de tâches borderline"
+   ],
+   "pourquoi": "Alerte technique majeure qui nous incite à surveiller les taux de refus non sollicités de Claude 5.6 sur nos tâches d'extraction web et de fuzzing de requêtes.",
+   "titre": "Artificial Analysis: Claude 5.6 models show higher refusal rates on Intelligence Index - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zWWZkOVNHekxyT3NlNkpUT01fVC13YVYxSXF3eGtpdGZHdFhWQjNrS3hQRXlFX0dvcktHZ3ViMGJWOENqSGZEUEoyTzNpZnVmRlQ1NHJ4aVFrT21ZeUcxUVlJVDFRdVVfa2kxdFo2STAzbkNHUjZXbzNCSkY?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NUExGZ0JoSzNPUlVpV0tkU1R5MkZKSTREUVUwRUt2MU1DaVdrZWlnb24tb2RqTHFndG9GYXpPSXlqOG1WVU56d1BOMVAwUHI4UHdkQXRBSFVrMTFha185WWRvX09URzVxV2FHdl81TDlUMU9uaUFqdTVtZw?oc=5",
+   "categorie": "comparatif",
+   "resume": "Selon Artificial Analysis, les modèles open-weights américains ont réduit leur retard sur les modèles propriétaires de pointe de plus d'un an à environ six mois.",
+   "specificites": [
+    "Amazon Ergo prend la tête des modèles open-weights développés aux États-Unis",
+    "Les modèles open-weights chinois conservent l'avantage global sur les benchmarks",
+    "Écart de performance réduit de moitié depuis mai, renforçant la viabilité de l'auto-hébergement"
+   ],
+   "pourquoi": "Donne des arguments chiffrés pour arbitrer entre hébergement de modèles open-weights locaux et dépendance aux API propriétaires.",
+   "titre": "US open-weight AI models halve gap to frontier, Artificial Analysis says, with Amazon's Ergo leading US models - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NUExGZ0JoSzNPUlVpV0tkU1R5MkZKSTREUVUwRUt2MU1DaVdrZWlnb24tb2RqTHFndG9GYXpPSXlqOG1WVU56d1BOMVAwUHI4UHdkQXRBSFVrMTFha185WWRvX09URzVxV2FHdl81TDlUMU9uaUFqdTVtZw?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://openai.com/index/chatgpt-financial-services-updates",
+   "categorie": "modele",
+   "resume": "OpenAI met à jour son offre financière avec le modèle GPT-6.3 Astra, doté d'outils de recherche financière et de filtrage d'entreprises.",
+   "specificites": [
+    "Fenêtre de contexte portée à 1 050 000 tokens",
+    "Tarification fixée à 8,0 $ / million de tokens en entrée et 40,0 $ / million en sortie",
+    "Optimisation sur le raisonnement numérique, l'analyse d'états financiers et le criblage documentaire"
+   ],
+   "pourquoi": "Permet de comparer les performances et coûts de GPT-6.3 Astra face aux modèles concurrents pour nos tâches complexes de text-to-SQL et d'analyse financière.",
+   "titre": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.35884",
+   "categorie": "robotique",
+   "resume": "Cette recherche étudie précisément les défaillances de quantification d'agents robotiques VLA (Vision-Language-Action) sur le benchmark LIBERO-Spatial.",
+   "specificites": [
+    "Sur Cosmos Policy, la quantification symétrique 4-bit par canal de l'embedder temporel fait chuter le taux de succès de 97/100 à 0/100",
+    "Isolats de couches : quantifier la première projection temporelle donne 0/50 de succès, tandis que quantifier la seconde maintient 50/50",
+    "Démontre la nécessité d'une quantification sélective couche par couche plutôt qu'unifiée sur les modèles d'action"
+   ],
+   "pourquoi": "Illustre les risques de dégradation brutale lors de la quantification agressive (4-bit) des modèles multimodaux déployés sur nos machines locales.",
+   "titre": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial",
+   "url": "https://arxiv.org/abs/2612.35884",
+   "source": "arXiv cs.RO"
+  }
+ ],
+ "tendance": "La tendance actuelle met l'accent sur la robustesse opérationnelle des systèmes multi-agents, notamment la gestion fine de l'état mémoire (gestion du KV-cache sous vLLM), la résilience face aux injections de prompts indirectes via le scraping et la surveillance des passerelles MCP. Parallèlement, la course aux modèles se polarise entre l'ultra-low cost sur de très grandes fenêtres de contexte (DeepSeek, Qwen) et des modèles de frontière au contrôle de sécurité renforcé mais sujets à des refus accrus (Claude 5.6).",
+ "comparatif": "### Analyse comparative des coûts (par million de tokens)\n\n* **Scraping web et extraction HTML haute fréquence (très grand volume)** :\n  * **DeepSeek V4.1 Flash 1214** domine outrageusement le marché avec un tarif de **0,019 $ en entrée** et **0,13 $ en sortie** pour **1 048 576 tokens de contexte**. Il a bénéficié d'une baisse récente majeure (auparavant à 0,034 $ / 0,46 $).\n  * **Qwen4 35B A3B** propose une alternative très proche à **0,02 $ en entrée / 0,15 $ en sortie** (contexte 1M).\n  * **Mistral 5 Nano** constitue la meilleure option européenne à très bas coût : **0,042 $ en entrée / 0,12 $ en sortie** pour 1M de contexte.\n  * Ces tarifs permettent d'ingérer des codes HTML bruts complets sans filtrage préalable sans impacter le budget.\n\n* **Pipelines RAG et routage intermédiaire** :\n  * **Meta Llama 4 Scout** propose le plus grand contexte disponible (**1 310 720 tokens**) pour seulement **0,10 $ en entrée et 0,30 $ en sortie**, ce qui en fait le champion du RAG à documents massifs.\n  * **Mistral Large 4** s'établit à **0,70 $ en entrée et 2,10 $ en sortie** (1M tokens), offrant un excellent compromis souverain/qualité pour le traitement de documents complexes.\n\n* **Agents autonomes, Text-to-SQL complexe et Raisonnement lourd** :\n  * **Claude Sonnet 5.6** (**2,0 $ entrée / 10,0 $ sortie**, 1M contexte) est 2 fois moins cher en entrée et en sortie que **Claude Opus 5.6** (**4,0 $ / 20,0 $**), ce qui en fait le choix rationnel pour les agents de production.\n  * **GPT-6.3 Astra** d'OpenAI s'affiche à un tarif premium de **8,0 $ entrée / 40,0 $ sortie** (1,05M contexte), soit 4 fois le prix d'entrée de Sonnet 5.6, à réserver aux tâches où ses fonctions financières spécialisées font une différence mesurable.\n  * **GPT-6.2 Cyber** atteint un niveau prohibitif (**40,0 $ entrée / 200,0 $ sortie**), à éviter hors cas d'usage ultra-spécifiques.\n\n* **Changements récents constatés** :\n  * Baisse de prix sur **DeepSeek V4.1 Flash 1214** (réduction de près de 44 % en entrée et plus de 70 % en sortie, passant de 0,034 $/0,46 $ à 0,019 $/0,13 $).",
+ "date": "2026-12-23",
+ "prix": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "nom": "Anthropic: Claude Opus 5.6",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1797877359,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "nom": "Anthropic: Claude Sonnet 5.6",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1797877358,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "nom": "OpenAI: GPT-6.2 Cyber",
+   "fournisseur": "openai",
+   "entree": 40.0,
+   "sortie": 200.0,
+   "contexte": 1050000,
+   "cree": 1797888342,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.019,
+   "sortie": 0.13,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.034 / 0.46 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.098,
+   "sortie": 0.294,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.13,
+   "sortie": 0.59,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.025,
+   "sortie": 0.1,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
