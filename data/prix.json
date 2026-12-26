@@ -203,31 +203,31 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.013,
-  "sortie": 0.21,
+  "entree": 0.02,
+  "sortie": 0.1,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.02 / 0.1 $)"
+  "evolution": "prix modifié (avant 0.013 / 0.21 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "fournisseur": "deepseek",
-  "entree": 0.098,
-  "sortie": 0.294,
+  "entree": 0.045,
+  "sortie": 0.25,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.098 / 0.294 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
   "nom": "DeepSeek: DeepSeek V4.1 Flash",
   "fournisseur": "deepseek",
-  "entree": 0.13,
-  "sortie": 0.59,
+  "entree": 0.05,
+  "sortie": 0.24,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.13 / 0.59 $)"
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
