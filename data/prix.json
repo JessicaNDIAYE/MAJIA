@@ -207,17 +207,17 @@
   "sortie": 0.1,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.013 / 0.21 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "fournisseur": "deepseek",
-  "entree": 0.045,
-  "sortie": 0.25,
+  "entree": 0.04,
+  "sortie": 0.3,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.098 / 0.294 $)"
+  "evolution": "prix modifié (avant 0.045 / 0.25 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -227,7 +227,7 @@
   "sortie": 0.24,
   "contexte": 1048576,
   "cree": 1789021285,
-  "evolution": "prix modifié (avant 0.13 / 0.59 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4-flash-vision-exp",
