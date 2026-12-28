@@ -217,7 +217,7 @@
   "sortie": 0.3,
   "contexte": 1048576,
   "cree": 1792225624,
-  "evolution": "prix modifié (avant 0.045 / 0.25 $)"
+  "evolution": ""
  },
  {
   "id": "deepseek/deepseek-v4.1-flash",
@@ -333,11 +333,11 @@
   "id": "nvidia/nemotron-3.5-lightning",
   "nom": "NVIDIA: Nemotron 3.5 Lightning",
   "fournisseur": "nvidia",
-  "entree": 0.025,
-  "sortie": 0.1,
+  "entree": 0.05,
+  "sortie": 0.16,
   "contexte": 262144,
   "cree": 1786452751,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.025 / 0.1 $)"
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",

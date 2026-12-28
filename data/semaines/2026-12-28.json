@@ -1,0 +1,480 @@
+{
+ "selection": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94M0RtTks5U2ZjV29qM3VPNXRNNkRxVjUtWi03WGlRUVJQMlpkZmVPOWFMSEJuWk15SDVuMVFwb2R0amVGa1FXbWZGWk5BWVJucXEtVkFHaUNFbDdjOTZyVEFlNEtwVDZwdEE?oc=5",
+   "categorie": "modele",
+   "titre": "Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later - SQ Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94M0RtTks5U2ZjV29qM3VPNXRNNkRxVjUtWi03WGlRUVJQMlpkZmVPOWFMSEJuWk15SDVuMVFwb2R0amVGa1FXbWZGWk5BWVJucXEtVkFHaUNFbDdjOTZyVEFlNEtwVDZwdEE?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)",
+   "resume": "Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later &nbsp;&nbsp; SQ Magazine",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qRlpIWEdQbFZhc003dmcxcXo4anU3aVNkV2lvX2NqTkI5bk1vTHJDRWxUbzZPZndaQTBJZF8tWmR4TFlKaW5YbUFJRnY1OEZxdmlUYmtXMHIxS19JODhhejhpREVYSmlhTFE4dVowbDYzRXk5UUE?oc=5",
+   "categorie": "robotique",
+   "titre": "China's 50,000 Humanoid Robot Shipments Outpace Tesla's Optimus, Morgan Stanley Sees $25 Trillion Market by 2050 - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qRlpIWEdQbFZhc003dmcxcXo4anU3aVNkV2lvX2NqTkI5bk1vTHJDRWxUbzZPZndaQTBJZF8tWmR4TFlKaW5YbUFJRnY1OEZxdmlUYmtXMHIxS19JODhhejhpREVYSmlhTFE4dVowbDYzRXk5UUE?oc=5",
+   "source": "Robots humanoïdes (actualités)",
+   "resume": "China's 50,000 Humanoid Robot Shipments Outpace Tesla's Optimus, Morgan Stanley Sees $25 Trillion Market by 2050 &nbsp;&nbsp; BigGo Finance",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNS1JWk5OMnJIOUZsRmhuY2FLLUN3T0w0OU1DOVR5WkwxMUVXZkZVQ3hxcTN3cEpNdE9ZdWJiaURhWXN2MlRkd1RzZThnUXBxTVZKLWtkX29HREpPblE3Y0hGaHhpNGRISnFsMmRxbmo5TWlnekdPUW02LUItc1JsWjhZTnlrSm8?oc=5",
+   "categorie": "monitoring",
+   "titre": "LLM Observability Platform Market Size, Share, Growth [2034] - Fortune Business Insights",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNS1JWk5OMnJIOUZsRmhuY2FLLUN3T0w0OU1DOVR5WkwxMUVXZkZVQ3hxcTN3cEpNdE9ZdWJiaURhWXN2MlRkd1RzZThnUXBxTVZKLWtkX29HREpPblE3Y0hGaHhpNGRISnFsMmRxbmo5TWlnekdPUW02LUItc1JsWjhZTnlrSm8?oc=5",
+   "source": "Observabilité LLM (actualités)",
+   "resume": "LLM Observability Platform Market Size, Share, Growth [2034] &nbsp;&nbsp; Fortune Business Insights",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
+   "categorie": "comparatif",
+   "titre": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot - Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)",
+   "resume": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot &nbsp;&nbsp; Wccftech",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80cmZ1Y1V0aVRuazFsNkdRcFRZS2FNU1I0UDRmRGxXN1ZGWWdaa1gyRGhUQXByOFVObDZpUUs5eFNQNG54SFRPbUNNcFlsNGZLX0hXdEoyMDlnMG8yV1BGenZmMDJCYUJZS2NN?oc=5",
+   "categorie": "parsing",
+   "titre": "7 Best Web Scraping Tools and APIs in 2027 - SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80cmZ1Y1V0aVRuazFsNkdRcFRZS2FNU1I0UDRmRGxXN1ZGWWdaa1gyRGhUQXByOFVObDZpUUs5eFNQNG54SFRPbUNNcFlsNGZLX0hXdEoyMDlnMG8yV1BGenZmMDJCYUJZS2NN?oc=5",
+   "source": "Scraping et parsing HTML (actualités)",
+   "resume": "7 Best Web Scraping Tools and APIs in 2027 &nbsp;&nbsp; SSBCrack",
+   "specificites": []
+  },
+  {
+   "id": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "categorie": "pratique",
+   "titre": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "Hacker News — IA (front page)",
+   "resume": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1901 # Comments: 540",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+   "categorie": "modele",
+   "titre": "Mistral AI Discloses Security Breach Affecting Vibe Users - SecurityWeek",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)",
+   "resume": "Mistral AI Discloses Security Breach Affecting Vibe Users &nbsp;&nbsp; SecurityWeek",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3BYcXpjMXZnR0xlbEEwdTduREhyZjdvSVdPZzhpTk5VOW9tTDFyS1JFOXRxc0s5Q2phajFoWmlYZERjZk4wcU0tVXhLSGVOcUxpQTBkeTN0bHNUamlDTHM4TVI5ZldkQkhsZ3lkNDVoenNldV9UX0tMSEdtM1NPa29KSUo0RlliVDMteVBWZ2Q5M2FIbUh2VlR4N20?oc=5",
+   "categorie": "robotique",
+   "titre": "Humanoid robot in the operating room, Korea's first live trial - Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3BYcXpjMXZnR0xlbEEwdTduREhyZjdvSVdPZzhpTk5VOW9tTDFyS1JFOXRxc0s5Q2phajFoWmlYZERjZk4wcU0tVXhLSGVOcUxpQTBkeTN0bHNUamlDTHM4TVI5ZldkQkhsZ3lkNDVoenNldV9UX0tMSEdtM1NPa29KSUo0RlliVDMteVBWZ2Q5M2FIbUh2VlR4N20?oc=5",
+   "source": "Robots humanoïdes (actualités)",
+   "resume": "Humanoid robot in the operating room, Korea's first live trial &nbsp;&nbsp; Pasquale Pillitteri",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdEJxZnJoLTNBeml3aU1CZnp1eWN6RVF6WWpXcVBTVl9Ia1NpT1Jsblo2cHcyXzRpa0dYUXRBaHZmLWxxWlE0Q2tUd2tfa05SYVpQZFZpUDRmUVlackNHa2x0ejIwTUhsbzd5bm9tWHZkMi1IYXNxT3JxUjNsdlJTVXFqWExGRmc1bWE4akR5NGFUZUNqcklPdGJYX2xhYUdFdVVFbkdKcEhwaDVUaGt1LTRzVmppOUNLWnJDMkNqUQ?oc=5",
+   "categorie": "comparatif",
+   "titre": "China’s Ant Group Releases AI Model That Errs Less but Knows Barely More - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdEJxZnJoLTNBeml3aU1CZnp1eWN6RVF6WWpXcVBTVl9Ia1NpT1Jsblo2cHcyXzRpa0dYUXRBaHZmLWxxWlE0Q2tUd2tfa05SYVpQZFZpUDRmUVlackNHa2x0ejIwTUhsbzd5bm9tWHZkMi1IYXNxT3JxUjNsdlJTVXFqWExGRmc1bWE4akR5NGFUZUNqcklPdGJYX2xhYUdFdVVFbkdKcEhwaDVUaGt1LTRzVmppOUNLWnJDMkNqUQ?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)",
+   "resume": "China’s Ant Group Releases AI Model That Errs Less but Knows Barely More &nbsp;&nbsp; Tech Times",
+   "specificites": []
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.989",
+   "categorie": "parsing",
+   "titre": "Firecrawl v2.11.989",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.989",
+   "source": "Firecrawl (releases)",
+   "resume": "Release API image v2.11.989",
+   "specificites": []
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "categorie": "pratique",
+   "titre": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source": "Simon Willison",
+   "resume": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. ",
+   "specificites": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnhmTy1PLXlnV3RUek1mOUJYdlVPR2tWbmNoYmNQWHN3WDdYdUdWRF8zVGxXZ3h1MGZfaU5sckdTbDdVV1BfeGp6ZFkxSzltZWRJV0dUMndUdTYxRmZGTlQ0b2ppRHNKQXZtLWdwd0E4ZEFvc2ltTmRrUWpmSjFodXRmNA?oc=5",
+   "categorie": "modele",
+   "titre": "Mistral AI confirms an intrusion into Vibe sandboxes - Observatorio Blockchain",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnhmTy1PLXlnV3RUek1mOUJYdlVPR2tWbmNoYmNQWHN3WDdYdUdWRF8zVGxXZ3h1MGZfaU5sckdTbDdVV1BfeGp6ZFkxSzltZWRJV0dUMndUdTYxRmZGTlQ0b2ppRHNKQXZtLWdwd0E4ZEFvc2ltTmRrUWpmSjFodXRmNA?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)",
+   "resume": "Mistral AI confirms an intrusion into Vibe sandboxes &nbsp;&nbsp; Observatorio Blockchain",
+   "specificites": []
+  }
+ ],
+ "comparatif": "",
+ "sans_ia": true,
+ "tendance": "Veille brute : l'IA était indisponible, les extraits viennent directement des sources.",
+ "date": "2026-12-28",
+ "prix": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "nom": "Anthropic: Claude Opus 5.6",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1797877359,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "nom": "Anthropic: Claude Sonnet 5.6",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1797877358,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "nom": "OpenAI: GPT-6.2 Cyber",
+   "fournisseur": "openai",
+   "entree": 40.0,
+   "sortie": 200.0,
+   "contexte": 1050000,
+   "cree": 1797888342,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.02,
+   "sortie": 0.1,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.04,
+   "sortie": 0.3,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.05,
+   "sortie": 0.16,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": "prix modifié (avant 0.025 / 0.1 $)"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
