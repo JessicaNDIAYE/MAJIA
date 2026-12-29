@@ -1,0 +1,561 @@
+{
+ "selection": [
+  {
+   "id": "https://arxiv.org/abs/2612.41743",
+   "categorie": "article",
+   "resume": "Cette étude analyse les défaillances des LLM lors des appels d'outils en dissociant les violations de schéma syntaxique des erreurs de valeurs d'arguments. Les benchmarks agrégés masquent fréquemment le fait qu'un appel d'outil peut s'exécuter avec succès tout en transmettant des paramètres erronés.",
+   "specificites": [
+    "Diagnostic ciblé sur le niveau des arguments plutôt que sur l'exactitude brute de l'appel d'outil",
+    "Distingue explicitement les erreurs de validation de schéma des erreurs sémantiques de valeurs d'arguments",
+    "Démontre que des taux élevés d'exécution réussie peuvent masquer des actions non conformes à la requête utilisateur"
+   ],
+   "pourquoi": "Essentiel pour auditer et fiabiliser la validation des arguments dans les agents LLM et les serveurs MCP en production.",
+   "titre": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+   "url": "https://arxiv.org/abs/2612.41743",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41495",
+   "categorie": "article",
+   "resume": "Le benchmark AutoResearch-SQL évalue la capacité de 13 LLM et de 6 agents autonomes à améliorer des modèles de Text-to-SQL de bout en bout. Les agents gèrent la revue de littérature et l'entraînement de Gemma 4 12B sous une contrainte de 384 heures-GPU par exécution, mesuré sur BIRD-dev.",
+   "specificites": [
+    "Benchmark dédié à l'automatisation de la R&D sur le Text-to-SQL",
+    "Budget computationnel fixé strictement à 384 GPU-heures par run",
+    "Évaluation sur le benchmark standardisé BIRD-dev en comparant le modèle affiné à la base Gemma 4 12B"
+   ],
+   "pourquoi": "Fournit une méthodologie rigoureuse pour benchmarker et optimiser nos propres pipelines de Text-to-SQL sous contrainte de ressources GPU.",
+   "titre": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+   "url": "https://arxiv.org/abs/2612.41495",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41716",
+   "categorie": "article",
+   "resume": "L'article présente 'Solo or Spawn' (SoS), un benchmark mesurant la rentabilité des décisions de délégation à des sous-agents sur 15 tâches de réparation CI. Il compare les stratégies de 8 systèmes de codage face à une exécution unitaire ou un partitionnement parallèle prédéfini.",
+   "specificites": [
+    "Mesure quantitative du ratio coût/temps de la délégation multi-agents par rapport à un agent unique",
+    "Protocole basé sur 15 tâches concrètes de correction en intégration continue (CI)",
+    "Met en lumière le manque de visibilité des développeurs sur le déclenchement réel et la rentabilité du sous-agenting"
+   ],
+   "pourquoi": "Permet de rationaliser le recours aux architectures multi-agents en évitant des surcoûts d'orchestration non rentables.",
+   "titre": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+   "url": "https://arxiv.org/abs/2612.41716",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41668",
+   "categorie": "article",
+   "resume": "Le système Goyo résout le non-déterminisme des LLM en fixant l'ordre des réductions flottantes au sein des kernels GPU lors du serving. L'adaptation dynamique de la taille de lot modifie habituellement l'ordre des calculs, provoquant des variations de sortie pour un même prompt.",
+   "specificites": [
+    "Garantit la stricte invariance par lot (batch invariance) des résultats d'inférence GPU",
+    "Cible la racine du non-déterminisme : la non-associativité des opérations flottantes dans les kernels",
+    "Supprime les divergences de sortie causées par les variations dynamiques de batch size en production"
+   ],
+   "pourquoi": "Crucial pour l'observabilité et la reproductibilité des benchmarks de nos agents et pipelines RAG en production.",
+   "titre": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.41668",
+   "source": "arXiv cs.LG"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41689",
+   "categorie": "article",
+   "resume": "L'étude AfterSWE évalue les modifications collatérales introduites par les agents de code lorsque les consignes utilisateur laissent le champ libre. Sur 4 640 exécutions, elle quantifie les options, sous-commandes et arguments parasites ajoutés aux CLI sans demande explicite.",
+   "specificites": [
+    "Benchmark AfterSWE testé sur 4 640 exécutions d'agents de code",
+    "Mesure les régressions et ajouts non sollicités (arguments, options CLI) modifiant le comportement par défaut",
+    "Met en évidence la tendance des agents à sur-implémenter tout en passant les tests de validation"
+   ],
+   "pourquoi": "Aide à définir des gardes-fous et des métriques d'observabilité sur le code généré par nos agents pour éviter les dérives de scope.",
+   "titre": "AfterSWE: What Coding Agents Leave Behind",
+   "url": "https://arxiv.org/abs/2612.41689",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.43458",
+   "categorie": "parsing",
+   "resume": "Cet article étudie l'intégration de modèles de décision ('System 1') pour le web crawling ciblé, appliqué aux langues à faibles ressources. Ces modèles attribuent une probabilité calibrée à chaque lien extrait pour déterminer s'il mène à une page pertinente avant de lancer le scraping.",
+   "specificites": [
+    "Classification et ordonnancement zero-shot de liens hypertextes via des modèles de décision probabilistes",
+    "Filtrage en amont du crawl pour économiser les requêtes de scraping sur des topologies de sites hétérogènes",
+    "Démontre les angles morts des heuristiques classiques de scoring de liens"
+   ],
+   "pourquoi": "Apporte une méthode concrète pour réduire les coûts et optimiser la pertinence des pipelines de crawling et d'extraction web IA.",
+   "titre": "Decision Models in Web Crawling: A Case Study on Low-Resource Languages",
+   "url": "https://arxiv.org/abs/2612.43458",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41846",
+   "categorie": "monitoring",
+   "resume": "EfficientEval propose un cadre de routage pré-appel sensible aux coûts pour sélectionner un vérificateur de factualité avant toute exécution lourde. Le routage exploite six caractéristiques légères extraites du couple source-résumé pour choisir le vérificateur optimal.",
+   "specificites": [
+    "Sélection déterministe d'un vérificateur de factualité unique avant exécution (pre-call routing)",
+    "Utilisation de 6 métriques source/résumé à très faible coût d'extraction",
+    "Réduit la latence cumulée et le coût d'inférence des pipelines d'évaluation de résumés hors-ligne"
+   ],
+   "pourquoi": "Directement applicable pour optimiser les coûts et la latence des systèmes de vérification de factualité dans nos pipelines RAG.",
+   "titre": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+   "url": "https://arxiv.org/abs/2612.41846",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Wb1drbGZCS3dNTlN5X19Zc3BLQUMwREl5WEpta0F5OGdrdkNwc3VQaUppRXdkYWdJY1VFOXVHSXQ3N2tiNHRBNC1WNlNCbGtBOXJteEdhbUhGWkVzSG1zamdXTHo1WEItdXoyd0dGU3ctaGZHSEE?oc=5",
+   "categorie": "modele",
+   "resume": "DeepSeek a subi sa dixième panne du mois, entraînant une dégradation des performances de son API et de son interface web pendant 34 minutes. Des anomalies de fonctionnement sont réapparues environ 30 minutes après le rétablissement initial des services.",
+   "specificites": [
+    "10 pannes documentées sur un seul mois d'exploitation",
+    "Période de dégradation critique de l'API mesurée à 34 minutes",
+    "Instabilité post-rétablissement avec résurgence d'anomalies en 30 minutes"
+   ],
+   "pourquoi": "Alerte critique sur la disponibilité de l'API DeepSeek, imposant des architectures de fallback pour nos agents en production.",
+   "titre": "DeepSeek's Tenth Outage of the Month: Web and API Performance Degraded for 34 Minutes, Abnormalities Return Half an Hour After Recovery - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Wb1drbGZCS3dNTlN5X19Zc3BLQUMwREl5WEpta0F5OGdrdkNwc3VQaUppRXdkYWdJY1VFOXVHSXQ3N2tiNHRBNC1WNlNCbGtBOXJteEdhbUhGWkVzSG1zamdXTHo1WEItdXoyd0dGU3ctaGZHSEE?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "categorie": "pratique",
+   "resume": "Anthropic a confirmé le retrait d'un module de test anti-fraude (nommé Umber Finch) intégré à son application Claude Desktop. Ce module effectuait une détection et un scan silencieux des périphériques locaux à l'insu des utilisateurs, provoquant de vives réactions de la communauté technique.",
+   "specificites": [
+    "Module de scan local intégré dans le binaire Claude Desktop pour la prévention des fraudes",
+    "Retrait officiel documenté par Anthropic suite aux alertes de sécurité de la communauté",
+    "Mobilisation communautaire importante sur Hacker News ayant conduit à des outils d'audit dédiés"
+   ],
+   "pourquoi": "Point de vigilance majeur sur la sécurité et la conformité des outils desktop utilisés par nos équipes d'ingénierie.",
+   "titre": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "Hacker News — IA (front page)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OU0dkSkhwZkM0UFR1c21XYzVOdC1hVjFPRHE2a3hLY29ielFCREV5SHhnY0ZUWHFLLVduMTFEQ2FsQnl0WVlKNUpLbGJuWGVRRXRhLUw2X25mbW5neW9XX0pYZHJDQTFSbl9BZg?oc=5",
+   "categorie": "comparatif",
+   "resume": "Le modèle Grok 4.8 a été audité et évalué sur l'index d'Artificial Analysis, atteignant un score global de 56.8. Ce benchmark public permet de situer ses capacités d'exécution pour les cas d'usage de type agentique.",
+   "specificites": [
+    "Score standardisé de 56.8 sur l'index Artificial Analysis",
+    "Audit public des performances et de la distribution des réponses disponible sur GitHub AgentsPulse"
+   ],
+   "pourquoi": "Permet de positionner objectivement les capacités de Grok 4.8 par rapport aux alternatives du marché pour nos déploiements d'agents.",
+   "titre": "Grok 4.8 Benchmarks: 56.8 Artificial Analysis Score & Audit | AgentsPulse - GitHub",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OU0dkSkhwZkM0UFR1c21XYzVOdC1hVjFPRHE2a3hLY29ielFCREV5SHhnY0ZUWHFLLVduMTFEQ2FsQnl0WVlKNUpLbGJuWGVRRXRhLUw2X25mbW5neW9XX0pYZHJDQTFSbl9BZg?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://huggingface.co/papers/2612.45079",
+   "categorie": "article",
+   "resume": "La méthode LEND (Learn near, borrow far) optimise le décodage spéculatif sur contextes ultra-longs (de 4K à 1M tokens) sans imposer au modèle brouillon de maintenir un cache KV complet. LEND s'appuie sur un groupe de têtes d'attention du modèle cible qui cible précisément la zone utile de la réponse.",
+   "specificites": [
+    "Supprime le besoin pour le modèle drafter de lire l'intégralité du contexte long (validé de 4K à 1 000 000 tokens)",
+    "Exploite un groupe spécifique de têtes d'attention du modèle cible pour guider le drafter",
+    "Réduit drastiquement l'empreinte mémoire du cache KV lors de l'inférence spéculative sur documents volumineux"
+   ],
+   "pourquoi": "Offre une piste d'optimisation directe pour accélérer la latence de génération sur nos pipelines RAG traitant des contextes très longs.",
+   "titre": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "url": "https://huggingface.co/papers/2612.45079",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.41662",
+   "categorie": "robotique",
+   "resume": "Uni-MemRSI propose un cadre d'auto-amélioration récursive non-paramétrique pour agents robotiques, dissociant la logique de manipulation du liage de paramètres spatialement dépendants. Le planificateur Astra compose et adapte les programmes d'action pour préserver les procédures utiles d'une scène à l'autre.",
+   "specificites": [
+    "Architecture découplant la logique d'outils réutilisables des coordonnées de scène éphémères",
+    "Auto-amélioration récursive (RSI) non paramétrique évitant les erreurs de rejeu de coordonnées obsolètes",
+    "Planificateur Astra capable de composer et réviser dynamiquement les outils paramétrés"
+   ],
+   "pourquoi": "Méthode inspirante pour concevoir des mémoires d'agents découplant le workflow d'exécution des arguments contextuels variables.",
+   "titre": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.41662",
+   "source": "arXiv cs.RO"
+  }
+ ],
+ "tendance": "La recherche s'oriente vers la fiabilisation interne des systèmes d'agents : diagnostic précis des valeurs d'arguments dans le tool-calling (au-delà de la syntaxe), rentabilité du spawning de sous-agents et déterminisme du serving GPU. Parallèlement, des préoccupations opérationnelles majeures émergent, marquées par l'instabilité répétée de l'API DeepSeek et des controverses sur la télémétrie locale d'Anthropic.",
+ "comparatif": "### Analyse des coûts par usage et modèle\n\n* **Scraping web et extraction massive (Volume)** : Le modèle le plus agressif est **deepseek/deepseek-v4.1-flash-1214**, dont le tarif a récemment été revu à la baisse à **0,015 $ / M d'entrée** et **0,06 $ / M de sortie** (pour une fenêtre de 1 048 576 tokens, contre 0,02 $ / 0,1 $ auparavant). Il surpasse le Qwen4 35B A3B (0,02 $ / 0,15 $) et Mistral 5 Nano (0,042 $ / 0,12 $), ce qui en fait le choix prioritaire pour l'extraction brute de texte HTML.\n* **Pipelines RAG à contexte long** : Pour ingérer des contextes de ~1M tokens avec une latence maîtrisée, **mistralai/mistral-5-flash** offre un compromis technique remarquable à **0,084 $ / M entrée** et **0,24 $ / M sortie** (contexte de 1 048 576 tokens). Si un traitement multimodal/vision est requis pour les pages web, **nvidia/nemotron-3.5-super-vl** se positionne à **0,15 $ / M entrée** et **0,47 $ / M sortie** (1M de contexte), bien moins cher que **mistralai/pixtral-large-2502** (2,0 $ / 6,0 $ pour 128k tokens).\n* **Agents complexes et MCP (Raisonnement)** :\n  - **Anthropic: Claude Sonnet 5.6** reste le standard intermédiaire à **2,0 $ / M entrée** et **10,0 $ / M sortie** (1M tokens).\n  - **Anthropic: Claude Opus 5.6** monte à **4,0 $ / M entrée** et **20,0 $ / M sortie** (1M tokens).\n  - **OpenAI: GPT-6.3 Astra** et **GPT-6.2 Astra Pro** sont positionnés à **8,0 $ / M entrée** et **40,0 $ / M sortie** (1 050 000 tokens).\n  - Pour du raisonnement lourd à moindre coût, **qwen/qwen4-max** constitue une alternative compétitive à **1,425 $ / M entrée** et **4,275 $ / M sortie** (1M tokens).\n  - Le segment ultra-premium est occupé par **openai/gpt-6.2-cyber** à **40,0 $ / M entrée** et **200,0 $ / M sortie**, à réserver exclusivement aux tâches critiques non déléguables.\n* **Changements tarifaires récents** : Seul le modèle **deepseek/deepseek-v4.1-flash-1214** a enregistré une baisse officielle de prix, passant de 0,02 $ / 0,1 $ à **0,015 $ / 0,06 $ par million de tokens**.",
+ "date": "2026-12-29",
+ "prix": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "nom": "Anthropic: Claude Opus 5.6",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1797877359,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "nom": "Anthropic: Claude Sonnet 5.6",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1797877358,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "nom": "OpenAI: GPT-6.2 Cyber",
+   "fournisseur": "openai",
+   "entree": 40.0,
+   "sortie": 200.0,
+   "contexte": 1050000,
+   "cree": 1797888342,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.015,
+   "sortie": 0.06,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": "prix modifié (avant 0.02 / 0.1 $)"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.04,
+   "sortie": 0.3,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.05,
+   "sortie": 0.16,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [
+  {
+   "titre": "Découpler l'évaluation syntaxique et sémantique des outils MCP et agents",
+   "description": "Mettre à niveau notre observabilité sur l'usage des outils en différenciant les rejets de schéma JSON des erreurs sur les valeurs d'arguments. Cela évitera de considérer comme fiables des exécutions qui réussissent techniquement mais transmettent des paramètres erronés.",
+   "effort": "moyen",
+   "source": "https://arxiv.org/abs/2612.41743"
+  },
+  {
+   "titre": "Mettre en place un routeur pré-appel (pre-call routing) pour l'évaluation RAG",
+   "description": "Optimiser les coûts de nos pipelines de monitoring en calculant 6 métriques légères sur la paire source-résumé avant de déclencher des vérificateurs de factualité lourds. On évite ainsi d'invoquer systématiquement des modèles coûteux pour évaluer la qualité des réponses.",
+   "effort": "moyen",
+   "source": "https://arxiv.org/abs/2612.41846"
+  },
+  {
+   "titre": "Filtrer les URL via des modèles de décision légers avant scraping",
+   "description": "Introduire un modèle de décision rapide ('System 1') calculant la probabilité de pertinence des liens extraits avant de lancer les requêtes de scraping complètes. Cette approche réduit la bande passante et le coût de traitement en éliminant les pages inutiles dès la découverte.",
+   "effort": "faible",
+   "source": "https://arxiv.org/abs/2612.43458"
+  }
+ ],
+ "lecon": {
+  "titre": "Fiabiliser le Tool Use : Détecter les erreurs sémantiques masquées par la validation de schéma",
+  "markdown": "## Le concept\n\nLorsqu'un LLM interagit avec des outils externes (via Function Calling ou des protocoles comme MCP), l'évaluation se limite souvent à deux issues binaires : l'appel a réussi techniquement (code 200, schéma JSON respecté) ou il a échoué (erreur de parsing, type incorrect, champ obligatoire manquant).\n\nL'étude *Right Format, Wrong Value* met en évidence une faille critique : **un appel d'outil peut être parfaitement conforme au schéma syntaxique tout en contenant des valeurs d'arguments complètement fausses ou déviantes par rapport à la consigne de l'utilisateur**. Les benchmarks et les métriques de monitoring standard masquent ce phénomène en comptabilisant ces exécutions comme des succès, alors que l'agent réalise une action non conforme.\n\n## Pourquoi c'est important\n\nPour un profil concevant des agents et des intégrations MCP :\n- **Faux sentiment de robustesse** : Un pipeline validé par Pydantic peut avoir un taux d'erreur d'exécution proche de 0 % tout en appliquant des actions erronées en base de données ou dans des API tierces (mauvaise table SQL, plage de dates décalée, mauvais identifiant client).\n- **Impact direct en Text-to-SQL et RAG** : Si l'agent appelle un outil de recherche ou d'interrogation avec un filtre sémantiquement faux mais syntaxiquement valide (ex. `LIMIT -1` casté en défaut, ou `status='closed'` au lieu de `status='pending'`), les étapes suivantes du pipeline traitent des données corrompues sans lever d'alerte.\n- **Observabilité biaisée** : Monitorer uniquement les exceptions serveur ou les échecs HTTP empêche d'identifier les dérives réelles des modèles.\n\n## Comment l'appliquer\n\nPour remédier à cet angle mort dans vos agents et serveurs MCP :\n1. **Séparer explicitement deux niveaux de validation** : la validation structurelle (types, format via Pydantic) et la validation sémantique contextuelle (cohérence des bornes, mapping d'arguments par rapport aux entités de la requête initiale).\n2. **Logger et auditer le couple (Intention, Arguments générés)** plutôt que le simple statut HTTP retourné par l'outil.\n\nExemple d'implémentation d'un validateur d'arguments avant exécution d'un outil de reporting SQL :\n\n```python\nfrom typing import Any, Dict, Optional\nfrom pydantic import BaseModel, Field, model_validator\n\nclass SQLFilterArgs(BaseModel):\n    table_name: str\n    metric: str\n    start_year: int = Field(ge=2000, le=2026)\n    end_year: int = Field(ge=2000, le=2026)\n\n    @model_validator(mode=\"after\")\n    def validate_temporal_order(self) -> \"SQLFilterArgs\":\n        if self.start_year > self.end_year:\n            raise ValueError(\"start_year ne peut pas être supérieur à end_year\")\n        return self\n\ndef evaluate_argument_intent(tool_args: Dict[str, Any], user_prompt: str) -> Dict[str, Any]:\n    \"\"\"\n    Vérification sémantique : contrôle que les valeurs critiques\n    choisies par le LLM correspondent bien à la demande initiale.\n    \"\"\"\n    # Exemple : l'utilisateur demande 2023, mais l'agent a injecté une valeur par défaut\n    reported_years = [str(tool_args.get(\"start_year\")), str(tool_args.get(\"end_year\"))]\n    years_in_prompt = [w for w in user_prompt.split() if w.isdigit() and len(w) == 4]\n    \n    semantic_drift = False\n    if years_in_prompt and not any(y in reported_years for y in years_in_prompt):\n        semantic_drift = True\n        \n    return {\n        \"schema_valid\": True,  # Validé en amont via Pydantic\n        \"semantic_drift\": semantic_drift,\n        \"status\": \"REJECTED_SEMANTIC\" if semantic_drift else \"PASSED\"\n    }\n```\n\n## Exercice pratique (30 min max)\n\n1. Prenez l'un de vos outils ou fonctions d'agent existants (ex. un outil de recherche documentaire ou de filtrage SQL).\n2. Définissez 3 cas de test où le format JSON produit est **100 % valide selon votre schéma**, mais où la valeur de l'argument est erronée (ex. un nom d'entité inventé, une inversion de colonnes, une devise incorrecte).\n3. Rédigez un intercepteur d'évaluation hors-ligne : à partir des traces d'appels enregistrées, calculez le taux de requêtes qui retournent un code 200 alors que les arguments violent l'intention utilisateur.\n\n## Questions d'auto-évaluation\n\n1. **Quelle est la différence fondamentale mise en avant par l'étude entre une erreur de schéma et une erreur de valeur d'argument ?**\n   *Réponse :* Une erreur de schéma concerne la violation structurelle ou syntaxique (type non respecté, champ requis absent), empêchant l'exécution de l'outil. Une erreur de valeur d'argument respecte la structure attendue et permet une exécution réussie, mais transmet des paramètres erronés qui ne répondent pas à la consigne de l'utilisateur.\n\n2. **Pourquoi un taux d'exécution d'outils à 99 % n'est-il pas une preuve suffisante de la fiabilité d'un agent en production ?**\n   *Réponse :* Parce qu'un outil peut s'exécuter avec succès (code de retour valide) tout en ayant reçu des arguments sémantiquement faux générés par le LLM, masquant ainsi une action inadéquate ou non conforme à la requête.\n\n3. **Comment adapter la stack de monitoring d'une équipe IA suite à ce constat ?**\n   *Réponse :* En complétant les métriques d'erreurs techniques par des métriques d'audit sémantique (détection d'hallucinations dans les arguments, vérification de cohérence entre le prompt initial et les paramètres passés à l'outil).\n\n## Pour aller plus loin\n\n- Consulter l'article source sur le diagnostic des arguments dans les outils LLM : https://arxiv.org/abs/2612.41743\n- Examiner l'impact des modifications parasites et arguments non sollicités laissés par les agents de code : https://arxiv.org/abs/2612.41689",
+  "fichier": "2026-12-29-fiabiliser-le-tool-use-detecter-les-erreurs-semantiques-masq.md"
+ }
+}

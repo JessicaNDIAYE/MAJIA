@@ -203,11 +203,11 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.02,
-  "sortie": 0.1,
+  "entree": 0.015,
+  "sortie": 0.06,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": ""
+  "evolution": "prix modifié (avant 0.02 / 0.1 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -337,7 +337,7 @@
   "sortie": 0.16,
   "contexte": 262144,
   "cree": 1786452751,
-  "evolution": "prix modifié (avant 0.025 / 0.1 $)"
+  "evolution": ""
  },
  {
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
