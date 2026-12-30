@@ -203,11 +203,11 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "fournisseur": "deepseek",
-  "entree": 0.015,
-  "sortie": 0.06,
+  "entree": 0.15,
+  "sortie": 0.6,
   "contexte": 1048576,
   "cree": 1797250980,
-  "evolution": "prix modifié (avant 0.02 / 0.1 $)"
+  "evolution": "prix modifié (avant 0.015 / 0.06 $)"
  },
  {
   "id": "deepseek/deepseek-v4.1-flash-1017",
