@@ -1,0 +1,528 @@
+{
+ "selection": [
+  {
+   "id": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "categorie": "pratique",
+   "resume": "Un récapitulatif technique des avancées de l'IA en 2026 et des perspectives pour 2027 par Sebastian Raschka.",
+   "specificites": [
+    "Analyse technique des tendances majeures de l'année 2026.",
+    "Prévisions ciblées sur l'évolution des architectures de modèles pour 2027."
+   ],
+   "pourquoi": "Permet d'aligner notre feuille de route technique sur les standards de l'industrie pour 2027.",
+   "titre": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "source": "Ahead of AI (Sebastian Raschka)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sZUxqaU1ydW1jdnUwclZtc05ETFdIM3hsUkthZEVRZVJyMVl1SkszUGF0bFViWWdWS3UwZ2JtVC1BRS1kWWw1RUVGLVpvNE4yVThNa01JLVZIQzhOdHlPNUV0WkN2LWxPWDVIZmF0dkNtTFZ2a0lVU3Z3?oc=5",
+   "categorie": "modele",
+   "resume": "Comparatif entre le Xing4.1-Flash et le DeepSeek V4.1 Flash abordant le problème '1017' sur OrcaRouter.",
+   "specificites": [
+    "Confrontation de deux modèles orientés vitesse et faible coût (DeepSeek V4.1 Flash 1017 à 0.04$ l'entrée / 0.30$ la sortie).",
+    "Analyse des performances de routage sur des requêtes complexes."
+   ],
+   "pourquoi": "Fournit des métriques concrètes pour optimiser le choix des modèles légers dans nos pipelines d'agents.",
+   "titre": "Xing4.1-Flash vs DeepSeek V4.1 Flash: The 1017 Problem - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sZUxqaU1ydW1jdnUwclZtc05ETFdIM3hsUkthZEVRZVJyMVl1SkszUGF0bFViWWdWS3UwZ2JtVC1BRS1kWWw1RUVGLVpvNE4yVThNa01JLVZIQzhOdHlPNUV0WkN2LWxPWDVIZmF0dkNtTFZ2a0lVU3Z3?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0NCMUFKV1c5bUNIei1PWTFDUHE1RktOYkFraWdLMXExVW9NS2FZUkNoUTFQcnhMZWd4c1ZhVnNCNjRHX2J2ZWZhR2NJMDhyOU13TkJRVHViUHQwUkhXX1BpS040ZjZwSEN1RWpudWhsMUQtRDFHYmtVb1FoU3pySDZIYnFWNDl3MUYxUS1fRkUtS0xqcUtlOGxR?oc=5",
+   "categorie": "modele",
+   "resume": "Alibaba Qwen Audio 4 Live Alpha se positionne en tête des tests de service client et atteint la 5e place sur l'indice Artificial Analysis.",
+   "specificites": [
+    "Modèle audio multimodal avec capacités full-duplex et gestion de tâches en arrière-plan.",
+    "Classé 5e sur l'index speech-to-speech d'Artificial Analysis."
+   ],
+   "pourquoi": "Élargit nos options pour intégrer des interfaces vocales réactives dans nos architectures d'agents conversationnels.",
+   "titre": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test - The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0NCMUFKV1c5bUNIei1PWTFDUHE1RktOYkFraWdLMXExVW9NS2FZUkNoUTFQcnhMZWd4c1ZhVnNCNjRHX2J2ZWZhR2NJMDhyOU13TkJRVHViUHQwUkhXX1BpS040ZjZwSEN1RWpudWhsMUQtRDFHYmtVb1FoU3pySDZIYnFWNDl3MUYxUS1fRkUtS0xqcUtlOGxR?oc=5",
+   "source": "Mistral, DeepSeek, Qwen, Llama (actualités)"
+  },
+  {
+   "id": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.1000",
+   "categorie": "parsing",
+   "resume": "Publication de la version v2.11.1000 de Firecrawl, incluant la mise à jour de l'image API.",
+   "specificites": [
+    "Itération majeure sur un outil de scraping et conversion HTML orienté IA.",
+    "Assure la stabilité des pipelines d'extraction structurée de données web."
+   ],
+   "pourquoi": "Essentiel pour maintenir nos agents de scraping web et notre parsing HTML à jour avec les derniers correctifs de Firecrawl.",
+   "titre": "Firecrawl v2.11.1000",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.1000",
+   "source": "Firecrawl (releases)"
+  },
+  {
+   "id": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "categorie": "pratique",
+   "resume": "Dépôt GitHub 'Claude Sift Beacon Evidence' cumulant 534 points sur Hacker News avec 199 commentaires.",
+   "specificites": [
+    "Focus sur l'analyse de preuves et le filtrage contextuel avec les modèles Claude.",
+    "Retours d'expérience de la communauté sur l'ingestion de données textuelles."
+   ],
+   "pourquoi": "Offre des patterns d'implémentation pratiques pour affiner notre filtrage de documents dans nos pipelines RAG.",
+   "titre": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "source": "Hacker News — IA (front page)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVdUFZa1UybTlRT29KMTVTNk5pZ0hoN3NNeXpCR2E2U1pmMkkyMTJFc3Jmb2Zvb3VleVJmN3pRYlkxRVh0QnZaSg?oc=5",
+   "categorie": "comparatif",
+   "resume": "Elon Musk annonce que le prochain modèle Grok 5 surpasse tous les modèles publics sur certains benchmarks Tesla/SpaceX.",
+   "specificites": [
+    "Comparaison interne sur des benchmarks exigeants en robotique et ingénierie (Tesla/SpaceX).",
+    "Positionnement haut de gamme face aux frontières actuelles (Grok 4.7 facturé à 2.00$ d'entrée / 6.00$ de sortie)."
+   ],
+   "pourquoi": "Permet de suivre la progression de xAI dans l'évaluation des capacités de raisonnement complexe et d'ingénierie.",
+   "titre": "New Grok Model To Be Called Grok 5, Elon Musk Says It's Beating All Publicly Released Models On Some Tesla/SpaceX Benchmarks - OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVdUFZa1UybTlRT29KMTVTNk5pZ0hoN3NNeXpCR2E2U1pmMkkyMTJFc3Jmb2Zvb3VleVJmN3pRYlkxRVh0QnZaSg?oc=5",
+   "source": "Benchmarks et comparatifs (actualités)"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.47207",
+   "categorie": "article",
+   "resume": "Introduction d'AMLbench (165 questions) et de Guideline2Action pour évaluer la fidélité des LLMs dans la leucémie myéloïde aiguë.",
+   "specificites": [
+    "Évaluation de 7 LLMs sous 5 workflows incluant le RAG et des graphes de directives exécutables.",
+    "Sépare explicitement les constatations cliniques, les règles de décision et les actions."
+   ],
+   "pourquoi": "Propose une architecture rigoureuse de séparation des règles logiques pour nos pipelines RAG critiques.",
+   "titre": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+   "url": "https://arxiv.org/abs/2612.47207",
+   "source": "arXiv cs.AI"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.47551",
+   "categorie": "article",
+   "resume": "DECAF coordonne la planification d'agents dynamiques basée sur les coûts sous contraintes budgétaires strictes.",
+   "specificites": [
+    "Réserve des fonds pour l'exécution avant l'expansion du graphe de plan et tarifie les chemins réalisables.",
+    "Testé sur 5 benchmarks avec facturation de chaque appel en ligne."
+   ],
+   "pourquoi": "Fournit une méthodologie mathématique pour l'observabilité financière et l'optimisation des coûts de nos agents LLM.",
+   "titre": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+   "url": "https://arxiv.org/abs/2612.47551",
+   "source": "arXiv cs.CL"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.47304",
+   "categorie": "article",
+   "resume": "Analyse de MemProp, une attaque par propagation de mémoire multi-hop dans les systèmes multi-agents.",
+   "specificites": [
+    "Démontre les surfaces d'attaque introduites par l'utilisation de mémoires persistantes partagées entre agents collaboratifs.",
+    "Met en lumière les risques de sécurité d'une injection indirecte de prompt inter-agents."
+   ],
+   "pourquoi": "Crucial pour auditer la sécurité de nos architectures d'agents multi-collaborateurs utilisant une mémoire partagée.",
+   "titre": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.47304",
+   "source": "arXiv cs.LG"
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.47797",
+   "categorie": "parsing",
+   "resume": "BrowSA introduit une attention sparse consciente de la sémantique pour les agents web avec compression du KV cache.",
+   "specificites": [
+    "Exploite les structures HTML, les system prompts et l'historique d'actions pour définir des limites sémantiques.",
+    "Réduit la pression matérielle liée au traitement de dizaines de milliers de tokens de DOM sérialisé."
+   ],
+   "pourquoi": "Optimise drastiquement la vitesse et réduit les coûts de tokens pour nos agents de navigation web et scraping.",
+   "titre": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+   "url": "https://arxiv.org/abs/2612.47797",
+   "source": "arXiv cs.IR / cs.CL (web)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTUycVlyY3B1aWZyTm5ZaXZWWXlvR2xWcm5VQWFXLVBvOEhyd1VEcjI1OFB1emJDNHVSaV95X3piR1NFR1NuZGc5c2J3Nnd6SkRLS2JoOEQzSjJsZ3RHcnZiX0dEOU1nb0F2QW9wUHFRcDFyYktQV3VqNTVzTjdvMHZUMWlHZE9XV2hMS2RHUDZBT0I3WmY0YU9Mc0NiaDh6UXBpaVdTU21iQ25sU3d3OTlGWEYtblRjWTVmQ2FuQkxjNGJ3ZmllT2pR?oc=5",
+   "monitoring": "monitoring",
+   "resume": "CrowdStrike présente des solutions de défense contre les frameworks offensifs orientés agents sur la plateforme Falcon.",
+   "specificites": [
+    "Intégration de la télémétrie pour contrer l'utilisation d'agents d'attaque autonomes.",
+    "Couvre l'observabilité des comportements anormaux au niveau des infrastructures logicielles."
+   ],
+   "pourquoi": "Améliore notre compréhension des outils de monitoring de sécurité pour superviser le comportement de nos agents.",
+   "categorie": "monitoring",
+   "titre": "Defend Against Agentic Offensive Frameworks with the Falcon Platform | Video | Tech Hub - CrowdStrike",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTUycVlyY3B1aWZyTm5ZaXZWWXlvR2xWcm5VQWFXLVBvOEhyd1VEcjI1OFB1emJDNHVSaV95X3piR1NFR1NuZGc5c2J3Nnd6SkRLS2JoOEQzSjJsZ3RHcnZiX0dEOU1nb0F2QW9wUHFRcDFyYktQV3VqNTVzTjdvMHZUMWlHZE9XV2hMS2RHUDZBT0I3WmY0YU9Mc0NiaDh6UXBpaVdTU21iQ25sU3d3OTlGWEYtblRjWTVmQ2FuQkxjNGJ3ZmllT2pR?oc=5",
+   "source": "Observabilité LLM (actualités)"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+   "categorie": "robotique",
+   "resume": "Résolution du différend entre SpaceX et Anthropic concernant l'accès aux modèles.",
+   "specificites": [
+    "Rétablissement de l'accès aux modèles Anthropic après une suspension liée à des politiques de distillation.",
+    "Rappelle les contraintes d'utilisation des API et les contrôles stricts de conformité des fournisseurs."
+   ],
+   "pourquoi": "Fournit un rappel réglementaire sur les clauses de non-distillation lors de l'utilisation de modèles tiers pour l'entraînement.",
+   "titre": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+   "source": "Anthropic / Claude (actualités)"
+  }
+ ],
+ "tendance": "La période est marquée par l'optimisation extrême des agents web et des modèles multimodaux (audio/vision), avec un focus prononcé sur la gestion des coûts (DECAF, architectures sparse attention comme BrowSA) et l'autonomie des systèmes d'agents face aux risques de sécurité persistants (attaques multi-hop sur la mémoire).",
+ "comparatif": "- **Modèles les moins chers (Volume / Scraping / Tâches simples) :**\n  - `qwen/qwen4-35b-a3b` : Entrée à 0.02$ / Sortie à 0.15$ (Contexte de 1 048 576 tokens).\n  - `deepseek/deepseek-v4.1-flash-1017` : Entrée à 0.04$ / Sortie à 0.30$ (Contexte de 1 048 576 tokens).\n  - `mistralai/mistral-5-nano` : Entrée à 0.042$ / Sortie à 0.12$ (Contexte de 1 048 576 tokens).\n\n- **Meilleur rapport qualité/prix pour les Agents et RAG (Fenêtre large et équilibre) :**\n  - `deepseek/deepseek-v4.1-flash-1214` : Entrée à 0.15$ / Sortie à 0.60$ pour 1 048 576 tokens.\n  - `meta-llama/llama-4-scout` : Entrée à 0.10$ / Sortie à 0.30$ pour 1 310 720 tokens.\n  - `mistralai/mistral-5-flash` : Entrée à 0.084$ / Sortie à 0.24$ pour 1 048 576 tokens.\n\n- **Modèles haut de gamme / Raisonnement lourd :**\n  - `openai/gpt-6.2-cyber` : Entrée à 40.00$ / Sortie à 200.00$ (Le plus cher du marché, contexte de 1 050 000 tokens).\n  - `anthropic/claude-mythos-5.2` / `anthropic/claude-fable-5.2` : Entrée à 8.00$ / Sortie à 40.00$ (Contexte de 1 000 000 tokens).\n  - `openai/gpt-6.3-astra` : Entrée à 8.00$ / Sortie à 40.00$ (Contexte de 1 050 000 tokens).",
+ "date": "2026-12-31",
+ "prix": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "nom": "Anthropic: Claude Opus 5.6",
+   "fournisseur": "anthropic",
+   "entree": 4.0,
+   "sortie": 20.0,
+   "contexte": 1000000,
+   "cree": 1797877359,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "nom": "Anthropic: Claude Sonnet 5.6",
+   "fournisseur": "anthropic",
+   "entree": 2.0,
+   "sortie": 10.0,
+   "contexte": 1000000,
+   "cree": 1797877358,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "nom": "Anthropic: Claude Fable 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794253781,
+   "evolution": ""
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "nom": "Anthropic: Claude Mythos 5.2",
+   "fournisseur": "anthropic",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1000000,
+   "cree": 1794189415,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "nom": "OpenAI: GPT-6.2 Cyber",
+   "fournisseur": "openai",
+   "entree": 40.0,
+   "sortie": 200.0,
+   "contexte": 1050000,
+   "cree": 1797888342,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "nom": "OpenAI: GPT-6.3 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1796996550,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "nom": "OpenAI: GPT-6.2 Astra Pro",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938432,
+   "evolution": ""
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "nom": "OpenAI: GPT-6.2 Astra",
+   "fournisseur": "openai",
+   "entree": 8.0,
+   "sortie": 40.0,
+   "contexte": 1050000,
+   "cree": 1794938423,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-helium",
+   "nom": "Google: Gemini Helium",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1797612338,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "nom": "Google: Nano Banana 3",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 131072,
+   "cree": 1796749366,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "nom": "Google: Gemini 4 Neon",
+   "fournisseur": "google",
+   "entree": 3.0,
+   "sortie": 15.0,
+   "contexte": 1048576,
+   "cree": 1795006977,
+   "evolution": ""
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "nom": "Google: Gemini 4 Hydrogen",
+   "fournisseur": "google",
+   "entree": 1.5,
+   "sortie": 7.5,
+   "contexte": 1048576,
+   "cree": 1794506460,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "nom": "Mistral: Mistral 5 Flash",
+   "fournisseur": "mistralai",
+   "entree": 0.084,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "nom": "Mistral: Mistral 5 Nano",
+   "fournisseur": "mistralai",
+   "entree": 0.042,
+   "sortie": 0.12,
+   "contexte": 1048576,
+   "cree": 1797522689,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "nom": "Mistral: Pixtral Large 2502",
+   "fournisseur": "mistralai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 128000,
+   "cree": 1795135865,
+   "evolution": ""
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "nom": "Mistral: Mistral Large 4",
+   "fournisseur": "mistralai",
+   "entree": 0.7,
+   "sortie": 2.1,
+   "contexte": 1048576,
+   "cree": 1791294122,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "nom": "Meta: Llama Guard 4 12B",
+   "fournisseur": "meta-llama",
+   "entree": 0.18,
+   "sortie": 0.18,
+   "contexte": 163840,
+   "cree": 1745975193,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "nom": "Meta: Llama 4 Maverick",
+   "fournisseur": "meta-llama",
+   "entree": 0.35,
+   "sortie": 1.0,
+   "contexte": 524288,
+   "cree": 1743881822,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "nom": "Meta: Llama 4 Scout",
+   "fournisseur": "meta-llama",
+   "entree": 0.1,
+   "sortie": 0.3,
+   "contexte": 1310720,
+   "cree": 1743881519,
+   "evolution": ""
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "nom": "Meta: Llama 3.3 70B Instruct",
+   "fournisseur": "meta-llama",
+   "entree": 0.59,
+   "sortie": 0.79,
+   "contexte": 131072,
+   "cree": 1733506137,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "fournisseur": "deepseek",
+   "entree": 0.15,
+   "sortie": 0.6,
+   "contexte": 1048576,
+   "cree": 1797250980,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "fournisseur": "deepseek",
+   "entree": 0.04,
+   "sortie": 0.3,
+   "contexte": 1048576,
+   "cree": 1792225624,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nom": "DeepSeek: DeepSeek V4.1 Flash",
+   "fournisseur": "deepseek",
+   "entree": 0.05,
+   "sortie": 0.24,
+   "contexte": 1048576,
+   "cree": 1789021285,
+   "evolution": ""
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "nom": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "fournisseur": "deepseek",
+   "entree": 0.216,
+   "sortie": 0.647,
+   "contexte": 1048576,
+   "cree": 1787311563,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "nom": "Qwen: Qwen4 35B A3B",
+   "fournisseur": "qwen",
+   "entree": 0.02,
+   "sortie": 0.15,
+   "contexte": 1048576,
+   "cree": 1796350868,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "nom": "Qwen: Qwen4 Max",
+   "fournisseur": "qwen",
+   "entree": 1.425,
+   "sortie": 4.275,
+   "contexte": 1000000,
+   "cree": 1794795526,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "nom": "Qwen: Qwen3.8 Max Prime",
+   "fournisseur": "qwen",
+   "entree": 4.0,
+   "sortie": 12.0,
+   "contexte": 1000000,
+   "cree": 1790191228,
+   "evolution": ""
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "nom": "Qwen: Qwen3.8 Omni Flash",
+   "fournisseur": "qwen",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1000000,
+   "cree": 1789959954,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "nom": "SpaceXSI: Grok 4.7",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1790007541,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "nom": "SpaceXSI: Grok 4.6",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1786548957,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "nom": "SpaceXSI: Grok 4.5",
+   "fournisseur": "x-ai",
+   "entree": 2.0,
+   "sortie": 6.0,
+   "contexte": 500000,
+   "cree": 1783523154,
+   "evolution": ""
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "nom": "SpaceXSI: Grok 4.3",
+   "fournisseur": "x-ai",
+   "entree": 1.25,
+   "sortie": 2.5,
+   "contexte": 1000000,
+   "cree": 1777591821,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "nom": "NVIDIA: Nemotron 3.5 Super VL",
+   "fournisseur": "nvidia",
+   "entree": 0.15,
+   "sortie": 0.47,
+   "contexte": 1048576,
+   "cree": 1792076662,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nom": "NVIDIA: Nemotron 3.5 Lightning",
+   "fournisseur": "nvidia",
+   "entree": 0.05,
+   "sortie": 0.16,
+   "contexte": 262144,
+   "cree": 1786452751,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nom": "NVIDIA: Nemotron 3 Ultra",
+   "fournisseur": "nvidia",
+   "entree": 0.3,
+   "sortie": 1.2,
+   "contexte": 262144,
+   "cree": 1780551208,
+   "evolution": ""
+  },
+  {
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "nom": "NVIDIA: Nemotron 3 Super",
+   "fournisseur": "nvidia",
+   "entree": 0.075,
+   "sortie": 0.4,
+   "contexte": 262144,
+   "cree": 1773245239,
+   "evolution": ""
+  }
+ ],
+ "idees": [],
+ "lecon": null
+}
